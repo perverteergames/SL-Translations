@@ -1,8 +1,8 @@
-﻿# TODO: Translation updated at 2020-05-18 12:29
+﻿# TODO: Translation updated at 2023-07-09 23:29
 
 translate chinese strings:
 
     # game/options.rpy:15
     old "SL"
-    new ""
+    new "姐妹欲望"
 

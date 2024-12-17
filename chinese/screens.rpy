@@ -1,476 +1,602 @@
-﻿# TODO: Translation updated at 2020-05-18 12:29
+﻿# TODO: Translation updated at 2023-07-09 23:29
+translate chinese python:
+    gui.text_font = "NotoSansSC-Regular.ttf"
+    gui.name_text_font = "NotoSansSC-Bold.ttf"
+    gui.choice_button_text_font = "NotoSansSC-Regular.ttf"
+    gui.button_text_font = "NotoSansSC-Regular.ttf"
+    gui.interface_text_font = "NotoSansSC-Regular.ttf"
+    gui.text_size = 30
 
 translate chinese strings:
 
-    # game/screens.rpy:149
-    old "Yes"
-    new ""
-
-    # game/screens.rpy:149
-    old "No"
-    new ""
-
     # game/screens.rpy:151
     old "Yes (Dominant)"
-    new ""
+    new "是（主导）"
 
     # game/screens.rpy:153
     old "Yes (Love)"
-    new ""
+    new "是（爱）"
 
     # game/screens.rpy:159
     old "Yes (Discreet & Love)"
-    new ""
+    new "是的（谨慎和爱）"
 
     # game/screens.rpy:161
     old "Yes (Discreet)"
-    new ""
+    new "是（谨慎）"
 
     # game/screens.rpy:180
     old "[[x] Close"
-    new ""
+    new "[[x] 关闭"
 
     # game/screens.rpy:198
     old "{b}{size=+5}[r_name]"
-    new ""
+    new "{b}{size=+5}[r_name]"
 
     # game/screens.rpy:199
     old "Edit"
-    new ""
+    new "编辑"
+
+    # game/screens.rpy:203
+    old "Rename girl"
+    new "给女孩改名"
 
     # game/screens.rpy:204
     old "Trust: {b}[r_trust]"
-    new ""
+    new "信任：{b}[r_trust]"
 
     # game/screens.rpy:205
     old "Corruption: {b}[r_corruption]"
-    new ""
+    new "腐败：{b}[r_corruption]"
 
     # game/screens.rpy:206
     old "Relationship: {b}[r_relationship_label]"
-    new ""
+    new "关系：{b}[r_relationship_label]"
 
     # game/screens.rpy:207
     old "Pregnant: {b}[r_pregnancy_label]"
-    new ""
+    new "怀孕：{b}[r_pregnancy_label]"
 
     # game/screens.rpy:215
     old "{b}{size=+5}[b_name]"
-    new ""
+    new "{b}{size=+5}[b_name]"
 
     # game/screens.rpy:221
     old "Trust: {b}[b_trust]"
-    new ""
+    new "信任：{b}[b_trust]"
 
     # game/screens.rpy:222
     old "Corruption: {b}[b_corruption]"
-    new ""
+    new "腐败：{b}[b_corruption]"
 
     # game/screens.rpy:223
     old "Relationship: {b}[b_relationship_label]"
-    new ""
+    new "关系：{b}[b_relationship_label]"
 
     # game/screens.rpy:224
     old "Pregnant: {b}[b_pregnancy_label]"
-    new ""
+    new "怀孕：{b}[b_pregnancy_label]"
 
     # game/screens.rpy:232
     old "{b}{size=+5}[l_name]"
-    new ""
+    new "{b}{size=+5}[l_name]"
 
     # game/screens.rpy:238
     old "Trust: {b}[l_trust]"
-    new ""
+    new "信任：{b}[l_trust]"
 
     # game/screens.rpy:239
     old "Corruption: {b}[l_corruption]"
-    new ""
+    new "腐败：{b}[l_corruption]"
 
     # game/screens.rpy:240
     old "Relationship: {b}[l_relationship_label]"
-    new ""
+    new "关系：{b}[l_relationship_label]"
 
     # game/screens.rpy:241
     old "Pregnant: {b}[l_pregnancy_label]"
-    new ""
+    new "怀孕：{b}[l_pregnancy_label]"
 
     # game/screens.rpy:249
     old "{b}{size=+5}[m_name]"
-    new ""
+    new "{b}{size=+5}[m_name]"
 
     # game/screens.rpy:255
     old "Trust: {b}[m_trust]"
-    new ""
+    new "信任：{b}[m_trust]"
 
     # game/screens.rpy:256
     old "Corruption: {b}[m_corruption]"
-    new ""
+    new "腐败：{b}[m_corruption]"
 
     # game/screens.rpy:257
     old "Relationship: {b}[m_relationship_label]"
-    new ""
+    new "关系：{b}[m_relationship_label]"
 
     # game/screens.rpy:258
     old "Pregnant: {b}[m_pregnancy_label]"
-    new ""
+    new "怀孕：{b}[m_pregnancy_label]"
 
     # game/screens.rpy:463
     old "Back"
-    new ""
+    new "后退"
 
     # game/screens.rpy:464
     old "History"
-    new ""
+    new "历史"
 
     # game/screens.rpy:465
     old "Skip"
-    new ""
+    new "跳过"
 
     # game/screens.rpy:466
     old "Auto"
-    new ""
+    new "自动"
 
     # game/screens.rpy:467
     old "Save"
-    new ""
+    new "保存"
 
     # game/screens.rpy:468
     old "Q.Save"
-    new ""
+    new "Q.保存"
 
     # game/screens.rpy:469
     old "Q.Load"
-    new ""
+    new "Q.载入"
 
     # game/screens.rpy:470
     old "Prefs"
-    new ""
+    new "首选项"
 
     # game/screens.rpy:511
     old "Start"
-    new ""
+    new "开始"
 
     # game/screens.rpy:519
     old "Load"
-    new ""
+    new "加载"
 
     # game/screens.rpy:521
     old "Preferences"
-    new ""
+    new "设置"
 
     # game/screens.rpy:525
     old "End Replay"
-    new ""
+    new "结束重播"
 
     # game/screens.rpy:529
     old "Main Menu"
-    new ""
+    new "主菜单"
 
-    # game/screens.rpy:537
+    # game/screens.rpy:535
+    old "Bonus"
+    new "奖金"
+
+    # game/screens.rpy:540
     old "Credits"
-    new ""
-
-    # game/screens.rpy:542
-    old "Help"
-    new ""
+    new "制作人员"
 
     # game/screens.rpy:545
+    old "Help"
+    new "帮助"
+
+    # game/screens.rpy:548
     old "Quit"
-    new ""
+    new "退出"
 
-    # game/screens.rpy:695
+    # game/screens.rpy:698
     old "Return"
-    new ""
+    new "返回"
 
-    # game/screens.rpy:778
+    # game/screens.rpy:781
     old "{size=-5}Version [config.version!t]\n{/size}"
-    new ""
+    new "{size=-5}版本 [config.version!t]\n{/size}"
 
-    # game/screens.rpy:784
+    # game/screens.rpy:787
     old "{size=-8}Made with {a=https://www.renpy.org/}Ren'Py{/a} [renpy.version_only].\n\n[renpy.license!t]{/size}"
-    new ""
+    new "{size=-8}使用 {a=https://www.renpy.org/}Ren'Py{/a} [renpy.version_only] 制作。\n\n[renpy.license!t]{/size}"
 
-    # game/screens.rpy:823
+    # game/screens.rpy:826
     old "Page {}"
-    new ""
+    new "页 {}"
 
-    # game/screens.rpy:823
+    # game/screens.rpy:826
     old "Automatic saves"
-    new ""
+    new "自动保存"
 
-    # game/screens.rpy:823
+    # game/screens.rpy:826
     old "Quick saves"
-    new ""
+    new "快速保存"
 
-    # game/screens.rpy:872
+    # game/screens.rpy:875
     old "{#file_time}%A, %B %d %Y, %H:%M"
-    new ""
+    new "{#file_time}%A, %B %d %Y, %H:%M"
 
-    # game/screens.rpy:872
+    # game/screens.rpy:875
     old "empty slot"
-    new ""
-
-    # game/screens.rpy:895
-    old "<"
-    new ""
+    new "空位"
 
     # game/screens.rpy:898
-    old "{#auto_page}A"
-    new ""
+    old "<"
+    new "<"
 
     # game/screens.rpy:901
+    old "{#auto_page}A"
+    new "{#auto_page}A"
+
+    # game/screens.rpy:904
     old "{#quick_page}Q"
-    new ""
+    new "{#quick_page}Q"
 
-    # game/screens.rpy:907
+    # game/screens.rpy:910
     old ">"
-    new ""
+    new ">"
 
-    # game/screens.rpy:954
+    # game/screens.rpy:957
     old "Please name your save:"
-    new ""
+    new "请为您的保存命名："
 
-    # game/screens.rpy:965
+    # game/screens.rpy:968
     old "Save game"
-    new ""
+    new "保存游戏"
 
-    # game/screens.rpy:1016
+    # game/screens.rpy:1019
     old "Display"
-    new ""
+    new "展示"
 
-    # game/screens.rpy:1017
+    # game/screens.rpy:1020
     old "Window"
-    new ""
+    new "窗户"
 
-    # game/screens.rpy:1018
+    # game/screens.rpy:1021
     old "Fullscreen"
-    new ""
-
-    # game/screens.rpy:1022
-    old "Rollback Side"
-    new ""
-
-    # game/screens.rpy:1023
-    old "Disable"
-    new ""
-
-    # game/screens.rpy:1024
-    old "Left"
-    new ""
+    new "全屏"
 
     # game/screens.rpy:1025
+    old "Rollback Side"
+    new "回滚端"
+
+    # game/screens.rpy:1026
+    old "Disable"
+    new "禁用"
+
+    # game/screens.rpy:1027
+    old "Left"
+    new "左边"
+
+    # game/screens.rpy:1028
     old "Right"
-    new ""
+    new "右边"
 
-    # game/screens.rpy:1030
+    # game/screens.rpy:1033
     old "Unseen Text"
-    new ""
+    new "未读的文本"
 
-    # game/screens.rpy:1031
+    # game/screens.rpy:1034
     old "After Choices"
-    new ""
+    new "选择之后"
 
-    # game/screens.rpy:1032
+    # game/screens.rpy:1035
     old "Transitions"
-    new ""
+    new "过渡"
 
-    # game/screens.rpy:1036
+    # game/screens.rpy:1039
     old "Statistics"
-    new ""
+    new "统计数据"
 
-    # game/screens.rpy:1037
+    # game/screens.rpy:1040
     old "Show"
-    new ""
+    new "展示"
 
-    # game/screens.rpy:1038
+    # game/screens.rpy:1041
     old "Hide"
-    new ""
+    new "隐藏"
 
-    # game/screens.rpy:1042
+    # game/screens.rpy:1045
     old "Language"
-    new ""
+    new "语言"
 
-    # game/screens.rpy:1058
+    # game/screens.rpy:1046
+    old "English"
+    new "英语"
+
+    # game/screens.rpy:1047
+    old "French"
+    new "法语"
+
+    # game/screens.rpy:1048
+    old "Italian"
+    new "意大利语"
+
+    # game/screens.rpy:1049
+    old "Spanish"
+    new "西班牙语"
+
+    # game/screens.rpy:1050
+    old "Polish"
+    new "葡萄牙"
+
+    # game/screens.rpy:1051
+    old "Russian"
+    new "俄语"
+
+    # game/screens.rpy:1052
+    old "German"
+    new "德语"
+
+    # game/screens.rpy:1065
     old "Text Speed"
-    new ""
-
-    # game/screens.rpy:1062
-    old "Auto-Forward Time"
-    new ""
+    new "文本速度"
 
     # game/screens.rpy:1069
-    old "Music Volume"
-    new ""
+    old "Auto-Forward Time"
+    new "自动转发时间"
 
     # game/screens.rpy:1076
+    old "Music Volume"
+    new "音乐音量"
+
+    # game/screens.rpy:1083
     old "Sound Volume"
-    new ""
+    new "音量"
 
-    # game/screens.rpy:1082
+    # game/screens.rpy:1089
     old "Test"
-    new ""
+    new "测试"
 
-    # game/screens.rpy:1086
+    # game/screens.rpy:1093
     old "Voice Volume"
-    new ""
+    new "语音音量"
 
-    # game/screens.rpy:1097
+    # game/screens.rpy:1104
     old "Mute All"
-    new ""
+    new "全部静音"
 
-    # game/screens.rpy:1212
+    # game/screens.rpy:1219
     old "The dialogue history is empty."
-    new ""
+    new "对话历史记录为空。"
 
-    # game/screens.rpy:1277
+    # game/screens.rpy:1284
     old "Keyboard"
-    new ""
+    new "键盘"
 
-    # game/screens.rpy:1278
+    # game/screens.rpy:1285
     old "Mouse"
-    new ""
+    new "鼠标"
 
-    # game/screens.rpy:1281
+    # game/screens.rpy:1288
     old "Gamepad"
-    new ""
+    new "游戏手柄"
 
-    # game/screens.rpy:1294
+    # game/screens.rpy:1301
     old "Enter"
-    new ""
-
-    # game/screens.rpy:1295
-    old "Advances dialogue and activates the interface."
-    new ""
-
-    # game/screens.rpy:1298
-    old "Space"
-    new ""
-
-    # game/screens.rpy:1299
-    old "Advances dialogue without selecting choices."
-    new ""
+    new "进入"
 
     # game/screens.rpy:1302
-    old "Arrow Keys"
-    new ""
+    old "Advances dialogue and activates the interface."
+    new "推进对话并激活界面。"
 
-    # game/screens.rpy:1303
-    old "Navigate the interface."
-    new ""
+    # game/screens.rpy:1305
+    old "Space"
+    new "空间"
 
     # game/screens.rpy:1306
-    old "Escape"
-    new ""
+    old "Advances dialogue without selecting choices."
+    new "无需选择即可推进对话。"
 
-    # game/screens.rpy:1307
-    old "Accesses the game menu."
-    new ""
+    # game/screens.rpy:1309
+    old "Arrow Keys"
+    new "方向键"
 
     # game/screens.rpy:1310
-    old "Ctrl"
-    new ""
+    old "Navigate the interface."
+    new "导航界面。"
 
-    # game/screens.rpy:1311
-    old "Skips dialogue while held down."
-    new ""
+    # game/screens.rpy:1313
+    old "Escape"
+    new "逃脱"
 
     # game/screens.rpy:1314
-    old "Tab"
-    new ""
+    old "Accesses the game menu."
+    new "访问游戏菜单。"
 
-    # game/screens.rpy:1315
-    old "Toggles dialogue skipping."
-    new ""
+    # game/screens.rpy:1317
+    old "Ctrl"
+    new "控制键"
 
     # game/screens.rpy:1318
-    old "Page Up"
-    new ""
+    old "Skips dialogue while held down."
+    new "按住时跳过对话。"
 
-    # game/screens.rpy:1319
-    old "Rolls back to earlier dialogue."
-    new ""
+    # game/screens.rpy:1321
+    old "Tab"
+    new "标签"
 
     # game/screens.rpy:1322
+    old "Toggles dialogue skipping."
+    new "切换对话跳过。"
+
+    # game/screens.rpy:1325
+    old "Page Up"
+    new "向上翻页"
+
+    # game/screens.rpy:1326
+    old "Rolls back to earlier dialogue."
+    new "回滚到之前的对话。"
+
+    # game/screens.rpy:1329
     old "Page Down"
-    new ""
+    new "向下翻页"
 
-    # game/screens.rpy:1323
+    # game/screens.rpy:1330
     old "Rolls forward to later dialogue."
-    new ""
+    new "前进到稍后的对话。"
 
-    # game/screens.rpy:1327
+    # game/screens.rpy:1334
     old "Hides the user interface."
-    new ""
+    new "隐藏用户界面。"
 
-    # game/screens.rpy:1331
+    # game/screens.rpy:1338
     old "Takes a screenshot."
-    new ""
+    new "截取屏幕截图。"
 
-    # game/screens.rpy:1335
+    # game/screens.rpy:1342
     old "Toggles assistive {a=https://www.renpy.org/l/voicing}self-voicing{/a}."
-    new ""
+    new "切换辅助{a=https://www.renpy.org/l/voicing}自我发声{/a}。"
 
-    # game/screens.rpy:1341
+    # game/screens.rpy:1348
     old "Left Click"
-    new ""
+    new "左键点击"
 
-    # game/screens.rpy:1345
+    # game/screens.rpy:1352
     old "Middle Click"
-    new ""
+    new "中键点击"
 
-    # game/screens.rpy:1349
+    # game/screens.rpy:1356
     old "Right Click"
-    new ""
+    new "右键点击"
 
-    # game/screens.rpy:1353
+    # game/screens.rpy:1360
     old "Mouse Wheel Up\nClick Rollback Side"
-    new ""
-
-    # game/screens.rpy:1357
-    old "Mouse Wheel Down"
-    new ""
+    new "鼠标滚轮向上\n单击回滚侧"
 
     # game/screens.rpy:1364
+    old "Mouse Wheel Down"
+    new "鼠标滚轮向下"
+
+    # game/screens.rpy:1371
     old "Right Trigger\nA/Bottom Button"
-    new ""
+    new "右触发器\nA/底部按钮"
 
-    # game/screens.rpy:1368
+    # game/screens.rpy:1375
     old "Left Trigger\nLeft Shoulder"
-    new ""
+    new "左扳机\n左肩"
 
-    # game/screens.rpy:1372
+    # game/screens.rpy:1379
     old "Right Shoulder"
-    new ""
+    new "右肩"
 
-    # game/screens.rpy:1376
+    # game/screens.rpy:1383
     old "D-Pad, Sticks"
-    new ""
-
-    # game/screens.rpy:1380
-    old "Start, Guide"
-    new ""
-
-    # game/screens.rpy:1384
-    old "Y/Top Button"
-    new ""
+    new "方向键、摇杆"
 
     # game/screens.rpy:1387
+    old "Start, Guide"
+    new "开始、引导"
+
+    # game/screens.rpy:1391
+    old "Y/Top Button"
+    new "Y/顶部按钮"
+
+    # game/screens.rpy:1394
     old "Calibrate"
-    new ""
+    new "校准"
 
-    # game/screens.rpy:1532
+    # game/screens.rpy:1539
     old "Scene Gallery"
-    new ""
+    new "场景画廊"
 
-    # game/screens.rpy:1590
+    # game/screens.rpy:1597
     old "Extra Scenes"
-    new ""
+    new "额外场景"
 
-    # game/screens.rpy:1716
+    # game/screens.rpy:1723
     old "Skipping"
-    new ""
+    new "快进"
 
-    # game/screens.rpy:1935
+    # game/screens.rpy:1942
     old "Menu"
-    new ""
+    new "菜单"
+# TODO: Translation updated at 2024-12-03 14:19
+
+translate chinese strings:
+
+    # game/screens.rpy:181
+    old "[[b] Close"
+    new "[[b] 关闭"
+
+    # game/screens.rpy:540
+    old "Achievements"
+    new "成就"
+
+    # game/screens.rpy:842
+    old "Achievements Unlocked: %d / %d"
+    new "已解锁的成就: %d / %d"
+
+    # game/screens.rpy:874
+    old "Version "
+    new "版本"
+
+    # game/screens.rpy:874
+    old "[config.version!t]\n"
+    new "[config.version!t]\n"
+
+    # game/screens.rpy:880
+    old "Translations"
+    new "翻译"
+
+    # game/screens.rpy:883
+    old "Voice Acting"
+    new "配音"
+
+    # game/screens.rpy:886
+    old "Music"
+    new "音乐"
+
+    # game/screens.rpy:908
+    old "{a=[track[website]]}[track[website]]{/a}"
+    new "{a=[track[website]]}[track[website]]{/a}"
+
+    # game/screens.rpy:909
+    old "License: "
+    new "许可证: "
+
+    # game/screens.rpy:909
+    old "{a=[track[license_url]]}[track[license]]{/a}"
+    new "{a=[track[license_url]]}[track[license]]{/a}"
+
+    # game/screens.rpy:911
+    old "Website: "
+    new "网站:"
+
+    # game/screens.rpy:911
+    old "{a=[track[composer_website]]}[track[composer_website]]{/a}"
+    new "{a=[track[composer_website]]}[track[composer_website]]{/a}"
+
+    # game/screens.rpy:915
+    old "Sound Effects"
+    new "音效"
+
+    # game/screens.rpy:1189
+    old "Lovense"
+    new "成人用品"
+
+    # game/screens.rpy:1190
+    old "Connect your toy"
+    new "连接你的玩具"
+
+    # game/screens.rpy:1206
+    old "Portuguese"
+    new "葡萄牙语"
+
+    # game/screens.rpy:1209
+    old "Turkish"
+    new "土耳其语"
+
+    # game/screens.rpy:1210
+    old "Chinese (Simplified)"
+    new "中文（简体）"
+
+    # game/screens.rpy:1641
+    old "View by: "
+    new "查看者: "
+
+    # game/screens.rpy:1643
+    old "Days"
+    new "天数"
+
+    # game/screens.rpy:1645
+    old "Character"
+    new "性格"
 

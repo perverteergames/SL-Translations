@@ -1,5974 +1,4235 @@
-﻿# TODO: Translation updated at 2020-05-18 12:29
-
+﻿
+# TODO: Translation updated at 2023-07-09 23:29
 # game/day38.rpy:25
 translate chinese day38_3ecb79d8:
-
     # "{i}The dream you have is rather weird and vivid, like someone is punching you hard in the side."
-    ""
-
+    "{i}你的梦很奇怪，也很生动，就像有人在你的侧面重重地打了一拳。"
 # game/day38.rpy:26
 translate chinese day38_1d416cc5:
-
     # "{i}A woman is calling your name in hushed tones, she sounds panicked..."
-    ""
-
+    "{i}一个女人正在小声呼唤你的名字，她听起来很惊慌……"
 # game/day38.rpy:27
 translate chinese day38_defd4068:
-
     # l "[p_name]!"
-    l ""
-
+    l "[p_name]！"
 # game/day38.rpy:29
 translate chinese day38_baeb0822:
-
     # p "Wuh... wah?"
-    p ""
-
+    p "呃……哇？"
 # game/day38.rpy:30
 translate chinese day38_defd4068_1:
-
     # l "[p_name]!"
-    l ""
-
+    l "[p_name]！"
 # game/day38.rpy:31
 translate chinese day38_3c54f4dd:
-
     # l "Oh..."
-    l ""
-
+    l "哦..."
 # game/day38.rpy:32
 translate chinese day38_1c277469:
-
     # p "What's the matter?"
-    p ""
-
+    p "怎么了？"
 # game/day38.rpy:33
 translate chinese day38_c53d1689:
-
     # l "Oh [p_name], we made a mistake!"
-    l ""
-
+    l "哦[p_name]，我们犯了一个错误！"
 # game/day38.rpy:34
 translate chinese day38_b2491090:
-
     # p "{i}(What the hell, I thought we both agreed that we didn't...)"
-    p ""
-
+    p "{i}(什么鬼，我以为我们都同意我们没有……)"
 # game/day38.rpy:35
 translate chinese day38_e34b6aa5:
-
     # p "We did?"
-    p ""
-
+    p "我们做到了？"
 # game/day38.rpy:36
 translate chinese day38_dbefb871:
-
     # l "I should have realized..."
-    l ""
-
+    l "我早该意识到..."
 # game/day38.rpy:37
 translate chinese day38_8c0789ed:
-
     # l "I should have warned you before..."
-    l ""
-
+    l "我早该警告你的..."
 # game/day38.rpy:38
 translate chinese day38_1269574c:
-
     # p "Please calm down [l_name], you're not making any sense."
-    p ""
-
+    p "请冷静下来[l_name]，你没有任何意义。"
 # game/day38.rpy:40
 translate chinese day38_fee6450b:
-
     # l "Sorry..."
-    l ""
-
+    l "对不起..."
 # game/day38.rpy:41
 translate chinese day38_b844992f:
-
     # "{i}After [l_name] takes a couple of deep breaths she seems reasonably calm again."
-    ""
-
+    "{i}[l_name]深呼吸几次后，她似乎又恢复了相当平静。"
 # game/day38.rpy:42
 translate chinese day38_11f6f59f:
-
     # l "When we had sex we didn't use any protection."
-    l ""
-
+    l "当我们发生性行为时，我们没有使用任何保护措施。"
 # game/day38.rpy:43
 translate chinese day38_9e62e135:
-
     # p "No... I assumed you were on the pill."
-    p ""
-
+    p "不...我以为你正在服用避孕药。"
 # game/day38.rpy:45
 translate chinese day38_dae64272:
-
     # p "I thought [m_name] made you get a prescription."
-    p ""
-
+    p "我以为[m_name]让你拿到了处方。"
 # game/day38.rpy:47
 translate chinese day38_db6c02e8:
-
     # l "[m_name] made us get a prescription, that's true."
-    l ""
-
+    l "[m_name] 让我们拿到了处方，这是事实。"
 # game/day38.rpy:48
 translate chinese day38_a463f04c:
-
     # l "But you know I haven't been sexually active until... you know... recently..."
-    l ""
-
+    l "但你知道我一直没有性活跃直到...你知道...最近..."
 # game/day38.rpy:49
 translate chinese day38_925d2232:
-
     # l "So a couple of years ago I decided to stop taking the pill, gathered I didn't need all those extra hormones."
-    l ""
-
+    l "所以几年前，我决定停止服用避孕药，因为我不需要所有这些额外的激素。"
 # game/day38.rpy:50
 translate chinese day38_02c25366:
-
     # l "And then I kinda forgot about it, even when we were together."
-    l ""
-
+    l "然后我就忘记了这件事，即使我们在一起的时候。"
 # game/day38.rpy:52
 translate chinese day38_4edc1612:
-
     # l "I could get pregnant, [p_name]!"
-    l ""
-
+    l "我可能会怀孕，[p_name]！"
 # game/day38.rpy:57
 translate chinese day38_2d0c3824:
-
     # p "Really? That's wonderful!"
-    p ""
-
+    p "真的吗？那好极了！"
 # game/day38.rpy:59
 translate chinese day38_012dc232:
-
     # l "Wonderful, what are you talking about?"
-    l ""
-
+    l "太棒了，你在说什么？"
 # game/day38.rpy:60
 translate chinese day38_45b5be09:
-
     # p "It would be a little soon, but still..."
-    p ""
-
+    p "虽然会有点快，但还是……"
 # game/day38.rpy:61
 translate chinese day38_3cbda3f4:
-
     # l "Are you joking, [p_name]? I'm really not in the mood."
-    l ""
-
+    l "你在开玩笑吗，[p_name]？我实在没心情。"
 # game/day38.rpy:62
 translate chinese day38_e65db352:
-
     # p "No, I'm not joking, I'm very serious."
-    p ""
-
+    p "不，我不是在开玩笑，我是很认真的。"
 # game/day38.rpy:63
 translate chinese day38_1068d078:
-
     # p "I very much want this for us."
-    p ""
-
+    p "我非常希望我们能得到这个。"
 # game/day38.rpy:64
 translate chinese day38_0f898b88:
-
     # l "You do?"
-    l ""
-
+    l "你做？"
 # game/day38.rpy:65
 translate chinese day38_31bf279a:
-
     # p "You don't?"
-    p ""
-
+    p "你不这么认为吗？"
 # game/day38.rpy:67
 translate chinese day38_c4aa9fb9:
-
     # l "I don't know."
-    l ""
-
+    l "我不知道。"
 # game/day38.rpy:69
 translate chinese day38_417fa41f:
-
     # l "You haven't been back for that long."
-    l ""
-
+    l "你已经很久没有回来了。"
 # game/day38.rpy:71
 translate chinese day38_f346a420:
-
     # l "We haven't known each other for that long."
-    l ""
-
+    l "我们认识还没有那么久。"
 # game/day38.rpy:72
 translate chinese day38_6751f8e1:
-
     # l "And I've never really thought of becoming a mother."
-    l ""
-
+    l "我从来没有真正想过要成为一名母亲。"
 # game/day38.rpy:73
 translate chinese day38_93f92256:
-
     # l "I mean, I thought about it, of course, as something far away."
-    l ""
-
+    l "我的意思是，我当然把它视为遥远的事情。"
 # game/day38.rpy:74
 translate chinese day38_3e18844e:
-
     # p "I don't care. I want to be with you the rest of my life."
-    p ""
-
+    p "我不在乎。我想和你一起度过余生。"
 # game/day38.rpy:75
 translate chinese day38_008c440b:
-
     # p "I agree, it's early, but having children with you would be a dream come true."
-    p ""
-
+    p "我同意，现在还早，但和你一起生孩子将是梦想成真。"
 # game/day38.rpy:77
 translate chinese day38_049b32b7:
-
     # l "But my god, [p_name], we're brother and sister..."
-    l ""
-
+    l "但天哪，[p_name]，我们是兄弟姐妹......"
 # game/day38.rpy:79
 translate chinese day38_ea22c4b4:
-
     # l "But my god, [p_name], we're so young..."
-    l ""
-
+    l "但天啊，[p_name]，我们还这么年轻……"
 # game/day38.rpy:80
 translate chinese day38_4050beb1:
-
     # p "So what? I don't care."
-    p ""
-
+    p "所以呢？我不在乎。"
 # game/day38.rpy:81
 translate chinese day38_9ea42775:
-
     # p "I love you, that's all that matters."
-    p ""
-
+    p "我爱你，这才是最重要的。"
 # game/day38.rpy:82
 translate chinese day38_1243d1c1:
-
     # l "How would we explain it to the others? They won't just accept it."
-    l ""
-
+    l "我们该如何向其他人解释呢？他们不会只是接受它。"
 # game/day38.rpy:84
 translate chinese day38_eb8f7ea9:
-
     # p "{i}([b_name] might...)"
-    p ""
-
+    p "{i}([b_name] 可能...)"
 # game/day38.rpy:85
 translate chinese day38_b5b8e8a9:
-
     # p "We'll try to make them understand anyway and if they don't, there's nobody keeping us here."
-    p ""
-
+    p "无论如何，我们都会尽力让他们理解，如果他们不理解，就没有人把我们留在这里。"
 # game/day38.rpy:87
 translate chinese day38_14298e11:
-
     # p "{i}(Well, that's not really true of course...)"
-    p ""
-
+    p "{i}(嗯，这当然不是真的……)"
 # game/day38.rpy:88
 translate chinese day38_70038865:
-
     # l "We'd run away?"
-    l ""
-
+    l "我们会逃跑吗？"
 # game/day38.rpy:89
 translate chinese day38_3b88c420:
-
     # p "Yes."
-    p ""
-
+    p "是的。"
 # game/day38.rpy:90
 translate chinese day38_0c075c58:
-
     # l "I don't know, [p_name], leaving everyone..."
-    l ""
-
+    l "我不知道，[p_name]，离开大家......"
 # game/day38.rpy:91
 translate chinese day38_a94b3b96:
-
     # p "I wouldn't be happy either, but I'm prepared to do so, if that's what it takes."
-    p ""
-
+    p "我也不会高兴，但如果需要的话，我准备这样做。"
 # game/day38.rpy:92
 translate chinese day38_c79cb5ea:
-
     # p "But I'm convinced that if we make the right argument, everyone in the house will be delighted for us."
-    p ""
-
+    p "但我相信，如果我们提出正确的论点，家里的每个人都会为我们感到高兴。"
 # game/day38.rpy:93
 translate chinese day38_4f98ccd1:
-
     # p "You don't have to decide right away."
-    p ""
-
+    p "你不必立即做出决定。"
 # game/day38.rpy:94
 translate chinese day38_49f05f5c:
-
     # p "Sleep on it and let me know in the morning."
-    p ""
-
+    p "睡吧，早上告诉我。"
 # game/day38.rpy:95
 translate chinese day38_4bc6da35:
-
     # p "We can get a morning-after pill, if that's your decision."
-    p ""
-
+    p "如果你决定的话，我们可以服用事后避孕药。"
 # game/day38.rpy:96
 translate chinese day38_79f5c653:
-
     # l "Me... a mother?"
-    l ""
-
+    l "我……是母亲？"
 # game/day38.rpy:98
 translate chinese day38_b4915d46:
-
     # l "I'm so confused right now."
-    l ""
-
+    l "我现在很困惑。"
 # game/day38.rpy:99
 translate chinese day38_a55e9de3:
-
     # p "I know."
-    p ""
-
+    p "我知道。"
 # game/day38.rpy:101
 translate chinese day38_59c05e86:
-
     # p "Don't worry about it."
-    p ""
-
+    p "别担心。"
 # game/day38.rpy:102
 translate chinese day38_29bb2f66:
-
     # p "We'll get a morning-after pill tomorrow."
-    p ""
-
+    p "明天我们会吃事后避孕药。"
 # game/day38.rpy:104
 translate chinese day38_80bf81a1:
-
     # l "Will that help?"
-    l ""
-
+    l "这会有帮助吗？"
 # game/day38.rpy:105
 translate chinese day38_7bbf188f:
-
     # p "I'm sure of it."
-    p ""
-
+    p "我敢肯定。"
 # game/day38.rpy:106
 translate chinese day38_1ce22035:
-
     # p "We'll go to sleep and I'll go with you to the pharmacy."
-    p ""
-
+    p "我们去睡觉吧，我陪你去药房。"
 # game/day38.rpy:107
 translate chinese day38_f1a4d38c:
-
     # l "No, there's no need, I'll do it myself."
-    l ""
-
+    l "不，不用了，我自己来吧。"
 # game/day38.rpy:108
 translate chinese day38_49ae06e9:
-
     # l "I should have thought of it in the first place."
-    l ""
-
+    l "我一开始就应该想到这一点。"
 # game/day38.rpy:109
 translate chinese day38_8b771009:
-
     # p "Don't beat yourself up over it, I could have asked you."
-    p ""
-
+    p "别为此自责，我本来可以问你的。"
 # game/day38.rpy:110
 translate chinese day38_b72c54a0:
-
     # l "I'll make sure to get on the pill again."
-    l ""
-
+    l "我会确保再次服用避孕药。"
 # game/day38.rpy:111
 translate chinese day38_d6d758a9:
-
     # p "That might be a good idea."
-    p ""
-
+    p "这可能是个好主意。"
 # game/day38.rpy:113
 translate chinese day38_ca219ca2:
-
     # p "For now, just try to get some sleep."
-    p ""
-
+    p "现在，试着睡一会儿吧。"
 # game/day38.rpy:114
 translate chinese day38_1751d83e:
-
     # l "I'll try."
-    l ""
-
+    l "我会尽力。"
 # game/day38.rpy:115
 translate chinese day38_3dc9d776:
-
     # p "It's going to be alright."
-    p ""
-
+    p "一切都会好起来的。"
 # game/day38.rpy:118
 translate chinese day38_7206f4d1:
-
     # "{i}Your sister doesn't reply and despite her worries falls asleep very quickly, you follow suit."
-    ""
-
+    "{i}你姐姐没有回答，尽管她很担心，但很快就睡着了，你也跟着睡了。"
 # game/day38.rpy:120
 translate chinese day38_0a544dba:
-
     # "{i}Your girlfriend doesn't reply and despite her worries falls asleep very quickly, you follow suit."
-    ""
-
+    "{i}你的女朋友没有回复，尽管她很担心，但很快就睡着了，你也跟着睡了。"
 # game/day38.rpy:123
 translate chinese day38_abcd6166:
-
     # centered "DAY {b}38"
-    centered ""
-
+    centered "天数 {b}38"
 # game/day38.rpy:127
 translate chinese day38_ddeb4a68:
-
     # "{i}When you wake up you notice [l_name] looking at you."
-    ""
-
+    "{i}当你醒来时，你注意到[l_name]在看着你。"
 # game/day38.rpy:128
 translate chinese day38_a190fee7:
-
     # p "Hey beautiful."
-    p ""
-
+    p "你好美女。"
 # game/day38.rpy:129
 translate chinese day38_4e312ac7:
-
     # l "Good morning, love."
-    l ""
-
+    l "早上好，亲爱的。"
 # game/day38.rpy:130
 translate chinese day38_c7a3b128:
-
     # p "Have you been awake for a while?"
-    p ""
-
+    p "你已经醒了一段时间了吗？"
 # game/day38.rpy:133
 translate chinese day38_306eb98e:
-
     # l "Yes... I keep thinking about what you said last night, about getting pregnant."
-    l ""
-
+    l "是的...我一直在想你昨晚说的关于怀孕的事。"
 # game/day38.rpy:134
 translate chinese day38_95286773:
-
     # l "You really want to be a father?"
-    l ""
-
+    l "你真的想当父亲吗？"
 # game/day38.rpy:135
 translate chinese day38_c83ee3b6:
-
     # p "I really want it, yes."
-    p ""
-
+    p "我真的想要它，是的。"
 # game/day38.rpy:136
 translate chinese day38_1a353aa3:
-
     # l "I already said I'd thought about it in the past, when I was still with... uhm... Brody."
-    l ""
-
+    l "我已经说过我过去就想过这个问题，当时我还和……呃……布罗迪在一起。"
 # game/day38.rpy:137
 translate chinese day38_ed5bd2ac:
-
     # l "In my head I always figured it would go like this: engagement, marriage, kids."
-    l ""
-
+    l "在我的脑海里，我一直认为事情会是这样的：订婚、结婚、孩子。"
 # game/day38.rpy:138
 translate chinese day38_9a10fad5:
-
     # l "And then you happened."
-    l ""
-
+    l "然后你发生了。"
 # game/day38.rpy:139
 translate chinese day38_506f55dd:
-
     # p "Sorry..."
-    p ""
-
+    p "对不起..."
 # game/day38.rpy:141
 translate chinese day38_03f626f7:
-
     # l "No silly, you're wonderful."
-    l ""
-
+    l "不傻，你很棒。"
 # game/day38.rpy:142
 translate chinese day38_92442a83:
-
     # l "It's all just gone a little faster than I'd anticipated."
-    l ""
-
+    l "一切都比我预想的要快一点。"
 # game/day38.rpy:143
 translate chinese day38_f47eabc5:
-
     # l "But I realized that it doesn't matter, I still want the same things."
-    l ""
-
+    l "但我意识到这并不重要，我仍然想要同样的东西。"
 # game/day38.rpy:144
 translate chinese day38_2931dcac:
-
     # p "I guess I'll have to work on my marriage proposal."
-    p ""
-
+    p "我想我得去处理我的求婚事宜了。"
 # game/day38.rpy:146
 translate chinese day38_db025b9a:
-
     # l "That's really sweet, but you know we can't marry, we're brother and sister!"
-    l ""
-
+    l "这真的很甜蜜，但你知道我们不能结婚，我们是兄妹！"
 # game/day38.rpy:148
 translate chinese day38_75deef58:
-
     # l "And that's why the idea of pregnancy scares me as well, people just won't accept it."
-    l ""
-
+    l "这就是为什么怀孕的想法也让我感到害怕，人们就是不会接受它。"
 # game/day38.rpy:149
 translate chinese day38_d4e5801c:
-
     # l "Mom won't accept it, [b_name] and [r_name] won't either."
-    l ""
-
+    l "妈妈不会接受，[b_name] 和 [r_name] 也不会。"
 # game/day38.rpy:150
 translate chinese day38_f80824d9:
-
     # p "I'm not so sure about that."
-    p ""
-
+    p "我对此不太确定。"
 # game/day38.rpy:151
 translate chinese day38_8ed44b36:
-
     # l "You keep saying that."
-    l ""
-
+    l "你一直这么说。"
 # game/day38.rpy:152
 translate chinese day38_aa242b76:
-
     # p "Because I believe it."
-    p ""
-
+    p "因为我相信。"
 # game/day38.rpy:153
 translate chinese day38_2821db06:
-
     # l "I wish I had your confidence."
-    l ""
-
+    l "我希望我能得到你的信任。"
 # game/day38.rpy:155
 translate chinese day38_1648c38a:
-
     # l "That's really sweet!"
-    l ""
-
+    l "真是太甜了！"
 # game/day38.rpy:157
 translate chinese day38_b8c7becf:
-
     # l "But that brings me to the really big problem, we have to tell the others at some point."
-    l ""
-
+    l "但这给我带来了一个真正大的问题，我们必须在某个时候告诉其他人。"
 # game/day38.rpy:158
 translate chinese day38_e375fb7b:
-
     # p "Yes, I think that's wise."
-    p ""
-
+    p "是的，我认为这是明智的。"
 # game/day38.rpy:159
 translate chinese day38_8512bd54:
-
     # p "It's important that we choose the right moment."
-    p ""
-
+    p "重要的是我们选择正确的时机。"
 # game/day38.rpy:160
 translate chinese day38_9302216a:
-
     # l "I agree."
-    l ""
-
+    l "我同意。"
 # game/day38.rpy:161
 translate chinese day38_7c13b1fd:
-
     # p "But other than that... does that mean you..."
-    p ""
-
+    p "但除此之外……这是否意味着你……"
 # game/day38.rpy:163
 translate chinese day38_9507647c:
-
     # l "Yes..."
-    l ""
-
+    l "是的..."
 # game/day38.rpy:164
 translate chinese day38_984f9943:
-
     # l "Yes, [p_name], I want to be the mother of your child."
-    l ""
-
+    l "是的，[p_name]，我想成为你孩子的母亲。"
 # game/day38.rpy:165
 translate chinese day38_af4c06ba:
-
     # p "That makes me so happy!"
-    p ""
-
+    p "这让我很高兴！"
 # game/day38.rpy:166
 translate chinese day38_5bcc8d34:
-
     # p "Though we shouldn't get our hopes up, most couples don't conceive on the first try."
-    p ""
-
+    p "尽管我们不应该抱太大希望，但大多数夫妇在第一次尝试时都不会怀孕。"
 # game/day38.rpy:167
 translate chinese day38_eb7d8f1b:
-
     # l "Hehe, but I do like your enthusiasm."
-    l ""
-
+    l "呵呵，不过我很喜欢你的热情。"
 # game/day38.rpy:168
 translate chinese day38_bdbbb088:
-
     # l "And I wouldn't mind trying again..."
-    l ""
-
+    l "而且我不介意再试一次..."
 # game/day38.rpy:169
 translate chinese day38_49c4f7cb:
-
     # l "It felt so amazing, in fact I still feel great!"
-    l ""
-
+    l "感觉太棒了，事实上我仍然感觉很棒！"
 # game/day38.rpy:171
 translate chinese day38_3546e441:
-
     # l "Yes... I keep worrying about what we did last night..."
-    l ""
-
+    l "是的...我一直在担心我们昨晚做了什么..."
 # game/day38.rpy:172
 translate chinese day38_1633890b:
-
     # l "Not the sex, I mean! That was wonderful."
-    l ""
-
+    l "我的意思是说，不是指性爱! 那很精彩。"
 # game/day38.rpy:173
 translate chinese day38_b19b6236:
-
     # l "But because it wasn't safe."
-    l ""
-
+    l "但因为不安全。"
 # game/day38.rpy:174
 translate chinese day38_acc1d05b:
-
     # p "So the whole experience hasn't left a sour taste?"
-    p ""
-
+    p "那么整个经历没有留下酸味吗？"
 # game/day38.rpy:176
 translate chinese day38_f8f67847:
-
     # l "Not at all, it felt amazing, in fact I still feel great!"
-    l ""
-
+    l "一点也不，感觉很棒，事实上我仍然感觉很棒！"
 # game/day38.rpy:178
 translate chinese day38_a29d3a4d:
-
     # l "Not long and I really should hop into the shower, but I kept looking at you."
-    l ""
-
+    l "不久之后，我真的应该跳进淋浴间，但我一直看着你。"
 # game/day38.rpy:179
 translate chinese day38_4636c98d:
-
     # p "I'm that addictive?"
-    p ""
-
+    p "我就这么上瘾吗？"
 # game/day38.rpy:181
 translate chinese day38_b175f19b:
-
     # l "That must be it!"
-    l ""
-
+    l "一定是这样！"
 # game/day38.rpy:182
 translate chinese day38_dede3fd9:
-
     # l "But seriously, last night felt so amazing, in fact I still feel great!"
-    l ""
-
+    l "但说真的，昨晚感觉太棒了，事实上我仍然感觉很棒！"
 # game/day38.rpy:184
 translate chinese day38_c8659bfd:
-
     # l "Have you ever felt so fantastic?"
-    l ""
-
+    l "你有没有感觉如此美妙？"
 # game/day38.rpy:185
 translate chinese day38_35375b5a:
-
     # p "It's a special feeling, isn't it?"
-    p ""
-
+    p "这是一种特别的感觉，不是吗？"
 # game/day38.rpy:186
 translate chinese day38_55091be4:
-
     # l "It is, very much."
-    l ""
-
+    l "确实如此。"
 # game/day38.rpy:188
 translate chinese day38_7cfad63e:
-
     # l "But now I really want to hop into the shower and run to the pharmacy, if you don't mind."
-    l ""
-
+    l "但现在我真的很想冲个澡然后跑去药房，如果你不介意的话。"
 # game/day38.rpy:190
 translate chinese day38_08b52bb2:
-
     # l "But now I'm really going to get that shower, if you don't mind."
-    l ""
-
+    l "但现在我真的要去洗个澡，如果你不介意的话。"
 # game/day38.rpy:193
 translate chinese day38_15ff389d:
-
     # p "{i}(Shit... Look at her... I have to tell her.)"
-    p ""
-
+    p "{i}(妈的……看看她……我得告诉她。)"
 # game/day38.rpy:198
 translate chinese day38_fc7dede9:
-
     # p "Wait, [l_name], I have to tell you something."
-    p ""
-
+    p "等等，[l_name]，我必须告诉你一件事。"
 # game/day38.rpy:201
 translate chinese day38_09362f1e:
-
     # p "I don't want to destroy this happy moment, but I have to be honest with you."
-    p ""
-
+    p "我不想破坏这个幸福的时刻，但我必须对你说实话。"
 # game/day38.rpy:203
 translate chinese day38_068bc838:
-
     # p "I don't want to pile onto your problems, but I have to be honest with you."
-    p ""
-
+    p "我不想堆积你的问题，但我必须对你诚实。"
 # game/day38.rpy:205
 translate chinese day38_32dc5d65:
-
     # p "I don't want to start our relationship with dishonesty, so I'm going to be frank with you."
-    p ""
-
+    p "我不想以不诚实的方式开始我们的关系，所以我要对你坦白。"
 # game/day38.rpy:207
 translate chinese day38_dd9ee0ef:
-
     # l "What do you want to tell me, you're looking very serious?"
-    l ""
-
+    l "你看起来很严肃，你想告诉我什么？"
 # game/day38.rpy:209
 translate chinese day38_7a137676:
-
     # p "{i}(I can't tell her everything... About [m_name]... Not yet...)"
-    p ""
-
+    p "{i}(我不能告诉她一切...关于[m_name]...还没有...)"
 # game/day38.rpy:210
 translate chinese day38_8e359313:
-
     # p "I feel we have a very deep bond."
-    p ""
-
+    p "我觉得我们的感情非常深厚。"
 # game/day38.rpy:212
 translate chinese day38_c0432217:
-
     # p "Probably because we're brother and sister."
-    p ""
-
+    p "可能因为我们是兄妹吧。"
 # game/day38.rpy:213
 translate chinese day38_d7fe6e81:
-
     # l "Yes, I feel it too, the way you integrated into our family again is uncanny."
-    l ""
-
+    l "是的，我也感觉到了，你再次融入我们家庭的方式是不可思议的。"
 # game/day38.rpy:215
 translate chinese day38_75531391:
-
     # l "Yes, I think we have a connection that goes deeper than normal."
-    l ""
-
+    l "是的，我认为我们之间的联系比平常更深入。"
 # game/day38.rpy:216
 translate chinese day38_b3263672:
-
     # p "In any case, you're very special to me, but I've felt that bond with [r_name] and [b_name] too."
-    p ""
-
+    p "无论如何，你对我来说都很特别，但我也感受到了与 [r_name] 和 [b_name] 的联系。"
 # game/day38.rpy:217
 translate chinese day38_46846934:
-
     # l "You have..."
-    l ""
-
+    l "你有..."
 # game/day38.rpy:218
 translate chinese day38_ace8c34c:
-
     # l "Are you saying that you...?"
-    l ""
-
+    l "你是说你……？"
 # game/day38.rpy:219
 translate chinese day38_07075505:
-
     # p "I am, [r_name], [b_name] and I are lovers."
-    p ""
-
+    p "我是，[r_name]，[b_name]，我和我是恋人。"
 # game/day38.rpy:220
 translate chinese day38_3c54f4dd_1:
-
     # l "Oh..."
-    l ""
-
+    l "哦..."
 # game/day38.rpy:221
 translate chinese day38_304af663:
-
     # p "{i}(And...)"
-    p ""
-
+    p "{i}(还有...)"
 # game/day38.rpy:222
 translate chinese day38_91dc83a6:
-
     # p "{i}(Come on [l_name], say something!)"
-    p ""
-
+    p "{i}(来吧[l_name]，说点什么！)"
 # game/day38.rpy:225
 translate chinese day38_1f3a9f92:
-
     # l "It's a lot to take in..."
-    l ""
-
+    l "有很多东西需要吸收..."
 # game/day38.rpy:227
 translate chinese day38_be86fdfe:
-
     # l "But I have my own confession to make."
-    l ""
-
+    l "但我有自己的坦白。"
 # game/day38.rpy:228
 translate chinese day38_10c7e3df:
-
     # p "{i}(What?! [l_name]?)"
-    p ""
-
+    p "{i}(什么？！[l_name]？)"
 # game/day38.rpy:229
 translate chinese day38_ea2798d2:
-
     # l "[b_name] and I..."
-    l ""
-
+    l "[b_name] 和我..."
 # game/day38.rpy:230
 translate chinese day38_bd5e50da:
-
     # l "We did some things together."
-    l ""
-
+    l "我们一起做了一些事情。"
 # game/day38.rpy:232
 translate chinese day38_d6e08eca:
-
     # l "I tried to tell you during our dinner together, but I didn't."
-    l ""
-
+    l "我想在我们共进晚餐时告诉你，但我没有。"
 # game/day38.rpy:233
 translate chinese day38_4bbe8bab:
-
     # p "Recently?"
-    p ""
-
+    p "最近？"
 # game/day38.rpy:234
 translate chinese day38_b8cb187c:
-
     # l "Yes, after you told me to talk to [r_name] or [b_name]."
-    l ""
-
+    l "是的，在你告诉我与 [r_name] 或 [b_name] 交谈之后。"
 # game/day38.rpy:235
 translate chinese day38_05553d0a:
-
     # l "One thing led to another, sort of."
-    l ""
-
+    l "某种程度上，一件事导致了另一件事。"
 # game/day38.rpy:236
 translate chinese day38_4445c476:
-
     # l "And I felt something for [b_name], something more..."
-    l ""
-
+    l "我对[b_name]有某种感觉，还有更多……"
 # game/day38.rpy:238
 translate chinese day38_4949bf99:
-
     # l "You're mad, aren't you?"
-    l ""
-
+    l "你很生气，不是吗？"
 # game/day38.rpy:239
 translate chinese day38_83252411:
-
     # p "Why would I be... I've just confessed something similar."
-    p ""
-
+    p "为什么我会……我刚刚承认了类似的事情。"
 # game/day38.rpy:241
 translate chinese day38_bfcda0ef:
-
     # l "That's true."
-    l ""
-
+    l "这是真的。"
 # game/day38.rpy:242
 translate chinese day38_9b312c48:
-
     # l "Do [r_name] and [b_name] know that you're in a relationship with them both?"
-    l ""
-
+    l "[r_name] 和 [b_name] 知道你与他们都有恋爱关系吗？"
 # game/day38.rpy:243
 translate chinese day38_c56b7f0c:
-
     # p "No, not at first, but we're together now, completely."
-    p ""
-
+    p "不，一开始不是，但我们现在完全在一起了。"
 # game/day38.rpy:245
 translate chinese day38_f9767517:
-
     # p "Are you angry?"
-    p ""
-
+    p "你在生气吗？"
 # game/day38.rpy:246
 translate chinese day38_9aa3a59f:
-
     # l "No I'm not, I find it a little hard to believe that I won't be the only girl in your life."
-    l ""
-
+    l "不，我不是，我觉得有点难以相信我不会是你生命中唯一的女孩。"
 # game/day38.rpy:248
 translate chinese day38_a4420d23:
-
     # l "I find it a little hard to believe that I won't be the only girl in your life."
-    l ""
-
+    l "我觉得有点难以相信我不会是你生命中唯一的女孩。"
 # game/day38.rpy:250
 translate chinese day38_7ec4cc49:
-
     # l "But I want to be in your life."
-    l ""
-
+    l "但我想出现在你的生活中。"
 # game/day38.rpy:251
 translate chinese day38_5fb20e42:
-
     # l "I love you too much for that."
-    l ""
-
+    l "我太爱你了。"
 # game/day38.rpy:252
 translate chinese day38_44d1a8c8:
-
     # p "Would you be willing to be with [b_name] and [r_name], like you are with me?"
-    p ""
-
+    p "你愿意和[b_name]和[r_name]在一起，就像和我在一起一样吗？"
 # game/day38.rpy:254
 translate chinese day38_0964721f:
-
     # l "As long as you're there..."
-    l ""
-
+    l "只要你在..."
 # game/day38.rpy:255
 translate chinese day38_72b14bf1:
-
     # l "Yes, I want to."
-    l ""
-
+    l "是的我要。"
 # game/day38.rpy:256
 translate chinese day38_3becdc6b:
-
     # p "I love you, [l_name]!"
-    p ""
-
+    p "我爱你，[l_name]！"
 # game/day38.rpy:257
 translate chinese day38_cf441057:
-
     # l "I love you too!"
-    l ""
-
+    l "我也爱你！"
 # game/day38.rpy:260
 translate chinese day38_30aa3b0c:
-
     # l "I have to think about that."
-    l ""
-
+    l "我必须考虑一下。"
 # game/day38.rpy:261
 translate chinese day38_e582a2b8:
-
     # l "It's a lot to take in."
-    l ""
-
+    l "有很多东西需要吸收。"
 # game/day38.rpy:262
 translate chinese day38_25b788da:
-
     # p "I understand, take your time."
-    p ""
-
+    p "我明白了，慢慢来。"
 # game/day38.rpy:265
 translate chinese day38_2b1c9361:
-
     # l "I'm going to get that shower now and clear my head."
-    l ""
-
+    l "我现在要去洗个澡，清醒一下头脑。"
 # game/day38.rpy:266
 translate chinese day38_aa4b2ca1:
-
     # p "Of course!"
-    p ""
-
+    p "当然！"
 # game/day38.rpy:268
 translate chinese day38_18b8e2c7:
-
     # p "{i}(No, it would break her heart, better keep silent.)"
-    p ""
-
+    p "{i}(不行，这样会伤她的心，最好保持沉默。)"
 # game/day38.rpy:269
 translate chinese day38_f1c98617:
-
     # p "Not at all."
-    p ""
-
+    p "一点也不。"
 # game/day38.rpy:271
 translate chinese day38_f1c98617_1:
-
     # p "Not at all."
-    p ""
-
+    p "一点也不。"
 # game/day38.rpy:274
 translate chinese day38_be00f5b3:
-
     # l "Speak soon, love you!"
-    l ""
-
+    l "快说吧，爱你！"
 # game/day38.rpy:275
 translate chinese day38_a114b462:
-
     # p "{i}(God, I love that girl!)"
-    p ""
-
+    p "{i}(天哪，我爱那个女孩！)"
 # game/day38.rpy:278
 translate chinese day38_4535aaa3:
-
     # "{i}After your sister leaves, you sneak back to your room and get dressed."
-    ""
-
+    "{i}姐姐离开后，你偷偷溜回自己的房间穿好衣服。"
 # game/day38.rpy:280
 translate chinese day38_acb2339b:
-
     # "{i}After your girlfriend leaves the room, you sneak back to your room and get dressed."
-    ""
-
+    "{i}女朋友离开房间后，你偷偷溜回房间穿衣服。"
 # game/day38.rpy:287
 translate chinese day38_4955ac63:
-
     # "{i}You're just about to check your laptop when there's a knock on your door."
-    ""
-
+    "{i}你正要检查你的笔记本电脑，这时有人敲门。"
 # game/day38.rpy:289
 translate chinese day38_68a2fd0e:
-
     # m "Hey sweetie."
-    m ""
-
+    m "嘿亲爱的。"
 # game/day38.rpy:290
 translate chinese day38_af4d8c3b:
-
     # p "Hey [m_name]."
-    p ""
-
+    p "嘿[m_name]。"
 # game/day38.rpy:291
 translate chinese day38_3478b0e7:
-
     # m "Slept okay?"
-    m ""
-
+    m "睡得好吗？"
 # game/day38.rpy:292
 translate chinese day38_5d0947d8:
-
     # p "I did, thank you."
-    p ""
-
+    p "我做到了，谢谢。"
 # game/day38.rpy:293
 translate chinese day38_bcc09027:
-
     # m "Adriana and I were wondering if you'd like to come to Discreet today."
-    m ""
-
+    m "阿德里安娜和我想知道你今天是否愿意来“谨慎”。"
 # game/day38.rpy:294
 translate chinese day38_df381f61:
-
     # p "{i}(Finally, is this the first taste of the special treatment at Discreet?)"
-    p ""
-
+    p "{i}(最后，这是第一次尝到“谨慎”的特殊待遇吗？)"
 # game/day38.rpy:295
 translate chinese day38_294ebe08:
-
     # p "I'd love to."
-    p ""
-
+    p "我喜欢。"
 # game/day38.rpy:296
 translate chinese day38_18bdc970:
-
     # p "Are you sure Adriana won't be weirded out?"
-    p ""
-
+    p "你确定阿德里安娜不会感到奇怪吗？"
 # game/day38.rpy:298
 translate chinese day38_863d5fef:
-
     # m "I told her everything and she didn't bat an eye."
-    m ""
-
+    m "我把一切都告诉了她，她连眼睛都没眨一下。"
 # game/day38.rpy:299
 translate chinese day38_af62328e:
-
     # m "Adriana is a very kinky girl."
-    m ""
-
+    m "阿德里安娜是一个非常淫荡的女孩。"
 # game/day38.rpy:300
 translate chinese day38_d5e8de14:
-
     # p "So I've noticed."
-    p ""
-
+    p "所以我注意到了。"
 # game/day38.rpy:301
 translate chinese day38_05a443f1:
-
     # p "By the way, I was just coming to see you."
-    p ""
-
+    p "顺便说一句，我只是来看你的。"
 # game/day38.rpy:302
 translate chinese day38_1f41a3b3:
-
     # m "Oh?"
-    m ""
-
+    m "哦？"
 # game/day38.rpy:303
 translate chinese day38_2be33448:
-
     # p "I wondered if you'd like to come with me to the forest for a nice romantic walk."
-    p ""
-
+    p "我想知道你是否愿意和我一起到森林里来一次浪漫的散步。"
 # game/day38.rpy:305
 translate chinese day38_ddd7150c:
-
     # m "Are you sure, after our previous hiking trip?"
-    m ""
-
+    m "在我们上次的徒步旅行之后，你确定吗？"
 # game/day38.rpy:306
 translate chinese day38_0aa17e58:
-
     # p "Ha, I'm sure we won't get lost in this forest, it's tiny."
-    p ""
-
+    p "哈，我相信我们不会在这片森林里迷路的，它很小。"
 # game/day38.rpy:307
 translate chinese day38_d1232199:
-
     # m "If you say so."
-    m ""
-
+    m "如果你这么说的话。"
 # game/day38.rpy:308
 translate chinese day38_93c2da8e:
-
     # m "A walk through the forest actually sounds lovely."
-    m ""
-
+    m "穿过森林散步听起来确实很美好。"
 # game/day38.rpy:310
 translate chinese day38_ba767d47:
-
     # m "That sounds lovely!"
-    m ""
-
+    m "听起来很可爱！"
 # game/day38.rpy:311
 translate chinese day38_6c39e764:
-
     # p "Shall I come find you after our session at Discreet?"
-    p ""
-
+    p "在 “谨慎” 的会议结束后我可以来找你吗？"
 # game/day38.rpy:312
 translate chinese day38_aa9acc14:
-
     # m "Sure, if you're able to walk, that is."
-    m ""
-
+    m "当然，如果你能走路的话。"
 # game/day38.rpy:313
 translate chinese day38_332da633:
-
     # p "That sounds ominous."
-    p ""
-
+    p "这听起来很不祥。"
 # game/day38.rpy:314
 translate chinese day38_44d51558:
-
     # m "I'll promise to be somewhat gentle."
-    m ""
-
+    m "我保证会温和一些。"
 # game/day38.rpy:315
 translate chinese day38_4c680624:
-
     # p "Very reassuring!"
-    p ""
-
+    p "很让人放心！"
 # game/day38.rpy:318
 translate chinese day38_4955ac63_1:
-
     # "{i}You're just about to check your laptop when there's a knock on your door."
-    ""
-
+    "{i}你正要检查你的笔记本电脑，这时有人敲门。"
 # game/day38.rpy:320
 translate chinese day38_68a2fd0e_1:
-
     # m "Hey sweetie."
-    m ""
-
+    m "嘿亲爱的。"
 # game/day38.rpy:321
 translate chinese day38_af4d8c3b_1:
-
     # p "Hey [m_name]."
-    p ""
-
+    p "嘿[m_name]。"
 # game/day38.rpy:322
 translate chinese day38_3478b0e7_1:
-
     # m "Slept okay?"
-    m ""
-
+    m "睡得好吗？"
 # game/day38.rpy:323
 translate chinese day38_5d0947d8_1:
-
     # p "I did, thank you."
-    p ""
-
+    p "我做到了，谢谢。"
 # game/day38.rpy:324
 translate chinese day38_d6aa7e90:
-
     # m "I thought you were already downstairs."
-    m ""
-
+    m "我以为你已经下楼了"
 # game/day38.rpy:325
 translate chinese day38_0e75dc61:
-
     # p "No, I was about to open my laptop."
-    p ""
-
+    p "不，我正要打开我的笔记本电脑。"
 # game/day38.rpy:326
 translate chinese day38_8b5f42e3:
-
     # m "About to play those games of yours again?"
-    m ""
-
+    m "又要玩你的那些游戏了吗？"
 # game/day38.rpy:327
 translate chinese day38_deaba2f3:
-
     # p "Possibly..."
-    p ""
-
+    p "可能..."
 # game/day38.rpy:328
 translate chinese day38_7293d827:
-
     # m "Don't get cooped up in your room all day!"
-    m ""
-
+    m "别整天关在房间里了！"
 # game/day38.rpy:329
 translate chinese day38_43bbea31:
-
     # p "I love it when you do that stern matronly thing."
-    p ""
-
+    p "我喜欢你做那种严肃的主妇事。"
 # game/day38.rpy:331
 translate chinese day38_c22a6b88:
-
     # m "It isn't a thing and you make me sound like an old woman!"
-    m ""
-
+    m "这不是什么大事，你让我听起来像个老太婆！"
 # game/day38.rpy:332
 translate chinese day38_8a397d27:
-
     # p "A beautiful old woman!"
-    p ""
-
+    p "一个美丽的老妇人！"
 # game/day38.rpy:333
 translate chinese day38_407f56f3:
-
     # m "Sweet-talking again, young man?"
-    m ""
-
+    m "年轻人又说甜言蜜语了？"
 # game/day38.rpy:334
 translate chinese day38_2f77fb1e:
-
     # p "I wouldn't dare."
-    p ""
-
+    p "我不敢。"
 # game/day38.rpy:335
 translate chinese day38_dbe2d548:
-
     # p "But, would you like to save me from staying indoors for the rest of the day?"
-    p ""
-
+    p "但是，你愿意让我这一天剩下的时间都呆在室内吗？"
 # game/day38.rpy:336
 translate chinese day38_d13efd24:
-
     # m "Maybe..."
-    m ""
-
+    m "或许..."
 # game/day38.rpy:337
 translate chinese day38_2be33448_1:
-
     # p "I wondered if you'd like to come with me to the forest for a nice romantic walk."
-    p ""
-
+    p "我想知道你是否愿意和我一起到森林里来一次浪漫的散步。"
 # game/day38.rpy:339
 translate chinese day38_ddd7150c_1:
-
     # m "Are you sure, after our previous hiking trip?"
-    m ""
-
+    m "在我们上次的徒步旅行之后，你确定吗？"
 # game/day38.rpy:340
 translate chinese day38_0aa17e58_1:
-
     # p "Ha, I'm sure we won't get lost in this forest, it's tiny."
-    p ""
-
+    p "哈，我相信我们不会在这片森林里迷路的，它很小。"
 # game/day38.rpy:341
 translate chinese day38_d1232199_1:
-
     # m "If you say so."
-    m ""
-
+    m "如果你这么说的话。"
 # game/day38.rpy:342
 translate chinese day38_93c2da8e_1:
-
     # m "A walk through the forest actually sounds lovely."
-    m ""
-
+    m "穿过森林散步听起来确实很美好。"
 # game/day38.rpy:344
 translate chinese day38_ba767d47_1:
-
     # m "That sounds lovely!"
-    m ""
-
+    m "听起来很可爱！"
 # game/day38.rpy:345
 translate chinese day38_4364904f:
-
     # p "Great, I'll pick you up as soon as I'm ready."
-    p ""
-
+    p "太好了，我一准备好就去接你。"
 # game/day38.rpy:350
 translate chinese day38_80be0e86:
-
     # "{i}[m_name] has just left when the door slams open."
-    ""
-
+    "{i}[m_name]刚离开，门就猛地打开了。"
 # game/day38.rpy:352
 translate chinese day38_de551066:
-
     # "{i}You're just about to check your laptop when the door slams open."
-    ""
-
+    "{i}你正要检查你的笔记本电脑，门突然打开了。"
 # game/day38.rpy:354
 translate chinese day38_46bfb905:
-
     # r "[p_name] you have to take me out, I'm super-bored!"
-    r ""
-
+    r "[p_name]你必须带我出去，我太无聊了！"
 # game/day38.rpy:355
 translate chinese day38_2e81539e:
-
     # p "Morning, [r_name]."
-    p ""
-
+    p "早上好，[r_name]。"
 # game/day38.rpy:356
 translate chinese day38_a9eeca15:
-
     # p "Where would you like to go?"
-    p ""
-
+    p "你想去哪里？"
 # game/day38.rpy:357
 translate chinese day38_0dacd97a:
-
     # r "I don't know. Out."
-    r ""
-
+    r "我不知道。出去。"
 # game/day38.rpy:359
 translate chinese day38_64535c7d:
-
     # p "{i}(Damn, I thought I could have a quiet afternoon with [m_name], but I'd rather not disappoint [r_name].)"
-    p ""
-
+    p "{i}(该死，我以为我可以和[m_name]度过一个安静的下午，但我不想让[r_name]失望。)"
 # game/day38.rpy:360
 translate chinese day38_fec28017:
-
     # p "I've just promised [m_name] we'd go to the forest."
-    p ""
-
+    p "我刚刚答应[m_name]我们会去森林。"
 # game/day38.rpy:362
 translate chinese day38_422bae67:
-
     # p "{i}(And do something else entirely beforehand...)"
-    p ""
-
+    p "{i}(并且提前做一些其他的事情......)"
 # game/day38.rpy:363
 translate chinese day38_cec857f2:
-
     # r "The forest?"
-    r ""
-
+    r "森林？"
 # game/day38.rpy:364
 translate chinese day38_c4dc30ff:
-
     # r "But that's trees and stones... You know, boring stuff."
-    r ""
-
+    r "但那是树木和石头……你知道，无聊的东西。"
 # game/day38.rpy:365
 translate chinese day38_b8f36c92:
-
     # p "Opinions differ on the matter."
-    p ""
-
+    p "对此事的看法不同。"
 # game/day38.rpy:366
 translate chinese day38_1b901495:
-
     # p "But you're welcome to come along."
-    p ""
-
+    p "但欢迎你一起来。"
 # game/day38.rpy:368
 translate chinese day38_df66b9ff:
-
     # r "I just want to be with you, boring trees or not."
-    r ""
-
+    r "我只想和你在一起，不管树是否无聊。"
 # game/day38.rpy:369
 translate chinese day38_3bd15c9c:
-
     # r "So count me in."
-    r ""
-
+    r "所以算我一个吧。"
 # game/day38.rpy:371
 translate chinese day38_1c1f477b:
-
     # p "We could go to the forest?"
-    p ""
-
+    p "我们可以去森林吗？"
 # game/day38.rpy:372
 translate chinese day38_cec857f2_1:
-
     # r "The forest?"
-    r ""
-
+    r "森林？"
 # game/day38.rpy:373
 translate chinese day38_c4dc30ff_1:
-
     # r "But that's trees and stones... You know, boring stuff."
-    r ""
-
+    r "但那是树木和石头……你知道，无聊的东西。"
 # game/day38.rpy:374
 translate chinese day38_b8f36c92_1:
-
     # p "Opinions differ on the matter."
-    p ""
-
+    p "对此事的看法不同。"
 # game/day38.rpy:375
 translate chinese day38_ad683ffa:
-
     # p "It could be very romantic."
-    p ""
-
+    p "这可能会非常浪漫。"
 # game/day38.rpy:376
 translate chinese day38_ecd6b262:
-
     # p "Us, together walking hand in hand, kissing underneath an ancient tree."
-    p ""
-
+    p "我们，手牵着手，在古树下接吻。"
 # game/day38.rpy:378
 translate chinese day38_87113851:
-
     # r "Well, if you put it like that... Count me in!"
-    r ""
-
+    r "好吧，如果你这么说的话……算我一个吧！"
 # game/day38.rpy:379
 translate chinese day38_5fee0da2:
-
     # p "Good, I'll come pick you up when I'm ready."
-    p ""
-
+    p "好的，等我准备好了就来接你。"
 # game/day38.rpy:380
 translate chinese day38_ecc58108:
-
     # r "Yay!"
-    r ""
-
+    r "耶！"
 # game/day38.rpy:388
 translate chinese day38_choices_a8f461a1:
-
     # "{i}The journey to Discreet seems to take forever, because you can't wait to see [m_name] and Adriana again."
-    ""
-
+    "{i}去“谨慎”的旅程似乎要花很长时间，因为你迫不及待地想再次见到[m_name]和阿德里安娜。"
 # game/day38.rpy:390
 translate chinese day38_choices_b74d472e:
-
     # ad "Good day, Mr. Holmes."
-    ad ""
-
+    ad "美好的一天，福尔摩斯先生。"
 # game/day38.rpy:391
 translate chinese day38_choices_8e6bb7cd:
-
     # ad "Or should I use your real name?"
-    ad ""
-
+    ad "或者我应该使用你的真实姓名吗？"
 # game/day38.rpy:392
 translate chinese day38_choices_367efd22:
-
     # p "That's all right."
-    p ""
-
+    p "没关系。"
 # game/day38.rpy:394
 translate chinese day38_choices_cead2c33:
-
     # ad "You are even more depraved than me, [p_name]."
-    ad ""
-
+    ad "你比我还堕落，[p_name]。"
 # game/day38.rpy:395
 translate chinese day38_choices_f4db5143:
-
     # ad "Lusting after your mother like that."
-    ad ""
-
+    ad "像那样渴望你的母亲。"
 # game/day38.rpy:396
 translate chinese day38_choices_11d9e710:
-
     # p "It doesn't sound like you disapprove."
-    p ""
-
+    p "听起来你并不反对。"
 # game/day38.rpy:397
 translate chinese day38_choices_e7a0ebcb:
-
     # ad "I don't."
-    ad ""
-
+    ad "我不。"
 # game/day38.rpy:398
 translate chinese day38_choices_b08fe61f:
-
     # ad "Though I must confess that I always thought nothing could surprise me anymore, but you've proven me wrong."
-    ad ""
-
+    ad "虽然我必须承认我一直认为没有什么可以让我感到惊讶，但你已经证明我错了。"
 # game/day38.rpy:399
 translate chinese day38_choices_f41ab2e6:
-
     # p "Glad to be of service."
-    p ""
-
+    p "很高兴为你服务。"
 # game/day38.rpy:400
 translate chinese day38_choices_1e0bc980:
-
     # ad "Good [p_name], please follow me."
-    ad ""
-
+    ad "好的[p_name]，请关注我。"
 # game/day38.rpy:402
 translate chinese day38_choices_6f12ca37:
-
     # "{i}Adriana takes you to the room where you met [m_name] for the first time, a bundle of clothes is lying on the sofa."
-    ""
-
+    "{i}阿德里安娜带你来到你第一次见到[m_name]的房间，沙发上放着一捆衣服。"
 # game/day38.rpy:403
 translate chinese day38_choices_fc29115c:
-
     # ad "Please put these on."
-    ad ""
-
+    ad "请把这些戴上。"
 # game/day38.rpy:404
 translate chinese day38_choices_20a4643e:
-
     # ad "The mask won't be necessary any longer."
-    ad ""
-
+    ad "面具就不再需要了。"
 # game/day38.rpy:408
 translate chinese day38_choices_2f9e7b5b:
-
     # "{i}After putting on your regular clothes you head towards the lobby where [m_name] is already waiting."
-    ""
-
+    "{i}穿上平常的衣服后，你前往大厅，[m_name]已经在那里等候了。"
 # game/day38.rpy:410
 translate chinese day38_choices_60bf8b90:
-
     # p "Is Adriana still recuperating?"
-    p ""
-
+    p "阿德里安娜还在康复吗？"
 # game/day38.rpy:412
 translate chinese day38_choices_6c3d14ed:
-
     # m "She doesn't get such an extreme enema every day."
-    m ""
-
+    m "她可不是每天都接受如此剧烈的灌肠。"
 # game/day38.rpy:413
 translate chinese day38_choices_d0ad2102:
-
     # p "I'm sure she doesn't."
-    p ""
-
+    p "我确信她不会。"
 # game/day38.rpy:415
 translate chinese day38_choices_b0db710a:
-
     # m "She is."
-    m ""
-
+    m "她是。"
 # game/day38.rpy:416
 translate chinese day38_choices_978cc4b1:
-
     # m "I just wanted to say I really enjoyed our session."
-    m ""
-
+    m "我只是想说我真的很喜欢我们的会议。"
 # game/day38.rpy:417
 translate chinese day38_choices_c9163620:
-
     # m "Not wearing that mask, knowing who you are, it's liberating."
-    m ""
-
+    m "不戴面具，知道自己是谁，这是一种解放。"
 # game/day38.rpy:418
 translate chinese day38_choices_de4b5472:
-
     # p "I feel the same way."
-    p ""
-
+    p "我有同样的感觉。"
 # game/day38.rpy:419
 translate chinese day38_choices_183963a7:
-
     # p "Besides, that mask was so sweaty."
-    p ""
-
+    p "而且，那个面具太出汗了。"
 # game/day38.rpy:420
 translate chinese day38_choices_8499f704:
-
     # m "Ha, I know."
-    m ""
-
+    m "哈，我知道。"
 # game/day38.rpy:421
 translate chinese day38_choices_4432df4b:
-
     # m "I'll see you later."
-    m ""
-
+    m "一会儿见。"
 # game/day38.rpy:428
 translate chinese day38_choices_fbb3504c:
-
     # p "Ready to go [r_name]?"
-    p ""
-
+    p "准备好出发了吗[r_name]？"
 # game/day38.rpy:429
 translate chinese day38_choices_37f6a5ea:
-
     # p "Why are you looking so glum, [r_name]?"
-    p ""
-
+    p "你为什么看起来这么闷闷不乐，[r_name]？"
 # game/day38.rpy:430
 translate chinese day38_choices_f7d1ff54:
-
     # r "I did something stupid."
-    r ""
-
+    r "我做了一件蠢事。"
 # game/day38.rpy:431
 translate chinese day38_choices_382b0ab2:
-
     # p "Oh?"
-    p ""
-
+    p "哦？"
 # game/day38.rpy:432
 translate chinese day38_choices_20ff3e1f:
-
     # r "I told [m_name] we were going to the forest and now she wants to come with us."
-    r ""
-
+    r "我告诉[m_name]我们要去森林，现在她想和我们一起去。"
 # game/day38.rpy:433
 translate chinese day38_choices_f315d3e5:
-
     # r "I tried get her to back out of it, but she said it was a great opportunity to spend some time with the both of us."
-    r ""
-
+    r "我试图让她退出，但她说这是一个与我们俩共度时光的好机会。"
 # game/day38.rpy:435
 translate chinese day38_choices_efe4fefa:
-
     # r "And of course I couldn't tell her we wanted to have a romantic time together."
-    r ""
-
+    r "当然，我不能告诉她我们想一起度过一段浪漫的时光。"
 # game/day38.rpy:436
 translate chinese day38_choices_caade6f9:
-
     # r "Sorry for ruining everything."
-    r ""
-
+    r "抱歉毁了一切。"
 # game/day38.rpy:437
 translate chinese day38_choices_e4bfa5e2:
-
     # p "Don't worry, we'll make it work!"
-    p ""
-
+    p "别担心，我们会让它发挥作用！"
 # game/day38.rpy:439
 translate chinese day38_choices_0ddbdce1:
-
     # r "Really?"
-    r ""
-
+    r "真的吗？"
 # game/day38.rpy:440
 translate chinese day38_choices_397052ab:
-
     # r "You're always so positive about everything!"
-    r ""
-
+    r "你总是对一切都那么积极！"
 # game/day38.rpy:441
 translate chinese day38_choices_0115fb4d:
-
     # r "Let's go then."
-    r ""
-
+    r "那我们走吧。"
 # game/day38.rpy:442
 translate chinese day38_choices_b679dd97:
-
     # r "I'm sure [m_name] is waiting downstairs."
-    r ""
-
+    r "我确定[m_name]正在楼下等着。"
 # game/day38.rpy:445
 translate chinese day38_choices_fbb3504c_1:
-
     # p "Ready to go [r_name]?"
-    p ""
-
+    p "准备好出发了吗[r_name]？"
 # game/day38.rpy:446
 translate chinese day38_choices_ef478e12:
-
     # r "Yes I am!"
-    r ""
-
+    r "我是！"
 # game/day38.rpy:447
 translate chinese day38_choices_e78367a1:
-
     # p "Good, [m_name] is waiting downstairs."
-    p ""
-
+    p "好的，[m_name] 在楼下等着。"
 # game/day38.rpy:451
 translate chinese day38_choices_d921cf09:
-
     # p "Hey, I hope you don't mind, but I've invited [r_name] to come along too."
-    p ""
-
+    p "嘿，我希望你不介意，但我也邀请了 [r_name] 一起来。"
 # game/day38.rpy:452
 translate chinese day38_choices_0dd89ef2:
-
     # m "Oh... Yes... Not at all!"
-    m ""
-
+    m "哦……是的……一点也不！"
 # game/day38.rpy:453
 translate chinese day38_choices_ead45fb8:
-
     # p "{i}(She hesitated for a moment there, I hope she isn't too disappointed.)"
-    p ""
-
+    p "{i}(她犹豫了一下，希望她不要太失望。)"
 # game/day38.rpy:455
 translate chinese day38_choices_fb208b61:
-
     # p "[r_name] told me you wanted to come too?"
-    p ""
-
+    p "[r_name] 告诉我你也想来？"
 # game/day38.rpy:456
 translate chinese day38_choices_261f07ee:
-
     # m "Yes, if you don't mind."
-    m ""
-
+    m "是的，如果你不介意的话。"
 # game/day38.rpy:457
 translate chinese day38_choices_55bb6ab1:
-
     # p "Of course not!"
-    p ""
-
+    p "当然不是！"
 # game/day38.rpy:459
 translate chinese day38_choices_954042d2:
-
     # "{i}When you come downstairs you see [m_name] and [r_name] together."
-    ""
-
+    "{i}当你下楼时，你会看到[m_name]和[r_name]在一起。"
 # game/day38.rpy:461
 translate chinese day38_choices_e1d8e900:
-
     # "{i}Your mother looks a little pained, as if she's just had some bad news."
-    ""
-
+    "{i}你妈妈看起来有点痛苦，好像刚刚听到了一些坏消息。"
 # game/day38.rpy:463
 translate chinese day38_choices_ea61a071:
-
     # "{i}[m_name] looks a little pained, as if she's just had some bad news."
-    ""
-
+    "{i}[m_name]看起来有点痛苦，好像她刚刚得到了一些坏消息。"
 # game/day38.rpy:464
 translate chinese day38_choices_534d0a0d:
-
     # m "[r_name] would really like to come with us to the forest."
-    m ""
-
+    m "[r_name] 真的很想和我们一起去森林。"
 # game/day38.rpy:465
 translate chinese day38_choices_86c77999:
-
     # p "{i}(Ah, that explains the long face, [r_name] has just ruined our romantic afternoon.)"
-    p ""
-
+    p "{i}(啊，这解释了长脸，[r_name]刚刚毁了我们浪漫的下午。)"
 # game/day38.rpy:466
 translate chinese day38_choices_c58db3d4:
-
     # p "Of course, no problem."
-    p ""
-
+    p "当然没问题。"
 # game/day38.rpy:467
 translate chinese day38_choices_9cd191a8:
-
     # "{i}[r_name] smiles and is oblivious to the looks you and [m_name] exchange."
-    ""
-
+    "{i}[r_name]微笑着，没有注意到你和[m_name]交换的眼神。"
 # game/day38.rpy:470
 translate chinese day38_choices_dcb66134:
-
     # "{i}After a short car ride you arrive at the forest."
-    ""
-
+    "{i}经过一小段车程，你到达了森林。"
 # game/day38.rpy:472
 translate chinese day38_choices_423eaaea:
-
     # m "Amazing, do you hear all the birds? Weather is nice too."
-    m ""
-
+    m "太棒了，你听到所有的鸟叫声了吗？天气也很好。"
 # game/day38.rpy:473
 translate chinese day38_choices_d650b3d7:
-
     # r "We're not going hiking for hours, are we?"
-    r ""
-
+    r "我们不会徒步几个小时，是吗？"
 # game/day38.rpy:474
 translate chinese day38_choices_20cf9258:
-
     # m "We haven't even begun walking!"
-    m ""
-
+    m "我们还没开始走路呢！"
 # game/day38.rpy:475
 translate chinese day38_choices_fc9dc401:
-
     # r "Yes, but it's always nice to know these things beforehand."
-    r ""
-
+    r "是的，但提前了解这些事情总是好的。"
 # game/day38.rpy:478
 translate chinese day38_choices_23e6896d:
-
     # "{i}Despite [r_name]'s protests, you begin your walk through the forest and your sister seems to gradually enjoy the outdoors."
-    ""
-
+    "{i}不顾[r_name]的抗议，你开始步行穿过森林，你的妹妹似乎逐渐喜欢上了户外活动。"
 # game/day38.rpy:480
 translate chinese day38_choices_1478586b:
-
     # "{i}Despite [r_name]'s protests, you begin your walk through the forest and your girlfriend seems to gradually enjoy the outdoors."
-    ""
-
+    "{i}不顾[r_name]的抗议，你开始步行穿过森林，你的女朋友似乎逐渐喜欢上了户外活动。"
 # game/day38.rpy:488
 translate chinese day38_r_m_forest_conversation_c9467132:
-
     # p "So are Ana and Alina still flunking every class?"
-    p ""
-
+    p "那么安娜和阿丽娜仍然每门课都不及格吗？"
 # game/day38.rpy:490
 translate chinese day38_r_m_forest_conversation_8b0f24c5:
-
     # r "What are you on about, they're doing fine."
-    r ""
-
+    r "你在忙什么，他们过得很好。"
 # game/day38.rpy:492
 translate chinese day38_r_m_forest_conversation_2d357f58:
-
     # r "Hah no, they're doing pretty good."
-    r ""
-
+    r "哈哈，不，他们做得很好。"
 # game/day38.rpy:493
 translate chinese day38_r_m_forest_conversation_6b41334a:
-
     # m "And you?"
-    m ""
-
+    m "你呢？"
 # game/day38.rpy:495
 translate chinese day38_r_m_forest_conversation_e6bafc6f:
-
     # r "I'm doing fine mom, don't worry."
-    r ""
-
+    r "我很好妈妈，不用担心。"
 # game/day38.rpy:497
 translate chinese day38_r_m_forest_conversation_8dad8bae:
-
     # r "I'm doing fine [m_name], don't worry."
-    r ""
-
+    r "我很好[m_name]，别担心。"
 # game/day38.rpy:499
 translate chinese day38_r_m_forest_conversation_0a1c9fe2:
-
     # r "I do have an appointment with the Bitch from Hell though."
-    r ""
-
+    r "不过我确实和地狱婊子有个约会。"
 # game/day38.rpy:500
 translate chinese day38_r_m_forest_conversation_97c4e50d:
-
     # m "[r_name]..."
-    m ""
-
+    m "[r_name]..."
 # game/day38.rpy:501
 translate chinese day38_r_m_forest_conversation_83ae82ec:
-
     # r "What? She's a bitch and I'm sure she lives in a house made out of brimstone."
-    r ""
-
+    r "什么？她是个婊子，我确信她住在硫磺做的房子里。"
 # game/day38.rpy:502
 translate chinese day38_r_m_forest_conversation_95e5932c:
-
     # p "{i}(I'm not sure that's actually possible.)"
-    p ""
-
+    p "{i}(我不确定这是否真的可能。)"
 # game/day38.rpy:503
 translate chinese day38_r_m_forest_conversation_88b58fe8:
-
     # r "My grades are fine, I don't know what she wants to complain about now."
-    r ""
-
+    r "我的成绩还好，不知道她现在还想抱怨什么。"
 # game/day38.rpy:505
 translate chinese day38_r_m_forest_conversation_64cc5b92:
-
     # p "Just stay strong when talking with that woman, don't let her get you down."
-    p ""
-
+    p "与那个女人交谈时要保持坚强，不要让她让你失望。"
 # game/day38.rpy:506
 translate chinese day38_r_m_forest_conversation_9d85d43a:
-
     # r "I won't."
-    r ""
-
+    r "我不会。"
 # game/day38.rpy:508
 translate chinese day38_r_m_forest_conversation_4a3285fe:
-
     # m "Don't let her get you down, sweetie."
-    m ""
-
+    m "别让她让你失望，亲爱的。"
 # game/day38.rpy:509
 translate chinese day38_r_m_forest_conversation_9d85d43a_1:
-
     # r "I won't."
-    r ""
-
+    r "我不会。"
 # game/day38.rpy:510
 translate chinese day38_r_m_forest_conversation_e0d31e84:
-
     # r "But I'm not looking forward to it, I can tell you."
-    r ""
-
+    r "但我可以告诉你，我并不期待它。"
 # game/day38.rpy:511
 translate chinese day38_r_m_forest_conversation_fad78c6b:
-
     # r "I really don't know why she singled me out."
-    r ""
-
+    r "我真的不知道她为什么单单找我。"
 # game/day38.rpy:513
 translate chinese day38_r_m_forest_conversation_b42cc5f0:
-
     # p "Spite, maybe?"
-    p ""
-
+    p "尽管，也许吧？"
 # game/day38.rpy:514
 translate chinese day38_r_m_forest_conversation_3a60bc49:
-
     # r "But why, I've done nothing wrong?"
-    r ""
-
+    r "但为什么，我又没有做错什么？"
 # game/day38.rpy:516
 translate chinese day38_r_m_forest_conversation_105f7bc1:
-
     # p "Maybe she didn't like me talking back to her."
-    p ""
-
+    p "也许她不喜欢我跟她顶嘴。"
 # game/day38.rpy:517
 translate chinese day38_r_m_forest_conversation_bf890a58:
-
     # r "Then you should go to that appointment!"
-    r ""
-
+    r "那你就应该去赴那个约会！"
 # game/day38.rpy:518
 translate chinese day38_r_m_forest_conversation_9af2277d:
-
     # p "Gladly, but I'm sure she'd throw me out in a second."
-    p ""
-
+    p "很高兴，但我确信她很快就会把我赶出去。"
 # game/day38.rpy:519
 translate chinese day38_r_m_forest_conversation_cd74e1cc:
-
     # r "Myeah."
-    r ""
-
+    r "嗯。"
 # game/day38.rpy:521
 translate chinese day38_r_m_forest_conversation_243e8155:
-
     # m "I guess we'll never know."
-    m ""
-
+    m "我想我们永远不会知道。"
 # game/day38.rpy:525
 translate chinese day38_r_m_forest_conversation_90cdff4d:
-
     # m "We used to go to the forest a lot, you know."
-    m ""
-
+    m "你知道，我们过去常常去森林。"
 # game/day38.rpy:526
 translate chinese day38_r_m_forest_conversation_c4d88680:
-
     # r "I thought we went to the park often?"
-    r ""
-
+    r "我以为我们经常去公园？"
 # game/day38.rpy:528
 translate chinese day38_r_m_forest_conversation_eaa3e8d2:
-
     # m "That was your dad, sweetie."
-    m ""
-
+    m "那是你的爸爸，亲爱的。"
 # game/day38.rpy:529
 translate chinese day38_r_m_forest_conversation_acda6480:
-
     # p "I've been meaning to ask you, but were you happy when we were little?"
-    p ""
-
+    p "我一直想问你，我们小时候你幸福吗？"
 # game/day38.rpy:531
 translate chinese day38_r_m_forest_conversation_c9953b38:
-
     # m "You liked the forest better, sweetie."
-    m ""
-
+    m "你更喜欢森林，亲爱的。"
 # game/day38.rpy:532
 translate chinese day38_r_m_forest_conversation_9b7b7a80:
-
     # p "{i}(A lot has changed since then...)"
-    p ""
-
+    p "{i}(从那时起发生了很多变化......)"
 # game/day38.rpy:533
 translate chinese day38_r_m_forest_conversation_1033a39a:
-
     # p "I've been meaning to ask you, but were you happy before the girls came to live with you?"
-    p ""
-
+    p "我一直想问你，但是在女孩们来和你住之前你幸福吗？"
 # game/day38.rpy:535
 translate chinese day38_r_m_forest_conversation_ad5f4c27:
-
     # m "That's some question to ask, [p_name]."
-    m ""
-
+    m "这是一个要问的问题，[p_name]。"
 # game/day38.rpy:536
 translate chinese day38_r_m_forest_conversation_aad19cfd:
-
     # p "Sorry, I guess it's the forest air making me ask profound questions, I didn't mean to pry."
-    p ""
-
+    p "抱歉，我想是森林的空气让我提出了深刻的问题，我不是故意要打探的。"
 # game/day38.rpy:537
 translate chinese day38_r_m_forest_conversation_79c73bcc:
-
     # m "No, it's okay."
-    m ""
-
+    m "不，没关系。"
 # game/day38.rpy:539
 translate chinese day38_r_m_forest_conversation_ef03148c:
-
     # m "There were some very happy moments, but there was a lot of bad, mostly related to your father."
-    m ""
-
+    m "有一些非常快乐的时刻，但也有很多不好的时刻，大部分与你的父亲有关。"
 # game/day38.rpy:540
 translate chinese day38_r_m_forest_conversation_cd053f9d:
-
     # m "Becoming a mother for the first time was one of the most emotional moments in my life."
-    m ""
-
+    m "第一次成为母亲是我一生中最激动人心的时刻之一。"
 # game/day38.rpy:541
 translate chinese day38_r_m_forest_conversation_2bb65913:
-
     # m "Holding [l_name] for the first time after carrying her for so long, nothing else mattered for a long while."
-    m ""
-
+    m "抱着[l_name]这么久之后第一次抱她，很长一段时间里其他的一切都不再重要了。"
 # game/day38.rpy:542
 translate chinese day38_r_m_forest_conversation_c5fe9268:
-
     # p "Did you have that feeling with every one of us?"
-    p ""
-
+    p "我们每个人都有这种感觉吗？"
 # game/day38.rpy:543
 translate chinese day38_r_m_forest_conversation_45543756:
-
     # m "[l_name] was the first, but I wouldn't say she was the most special, every time was completely unique."
-    m ""
-
+    m "[l_name] 是第一个，但我不会说她是最特别的，每次都是完全独特的。"
 # game/day38.rpy:544
 translate chinese day38_r_m_forest_conversation_e5055fa7:
-
     # r "That's kinda beautiful, mom."
-    r ""
-
+    r "这有点漂亮，妈妈。"
 # game/day38.rpy:546
 translate chinese day38_r_m_forest_conversation_a50c23d3:
-
     # m "There were happy moments, but a lot of times it felt empty."
-    m ""
-
+    m "有过快乐的时刻，但很多时候却感到空虚。"
 # game/day38.rpy:547
 translate chinese day38_r_m_forest_conversation_16fa15ff:
-
     # m "When the girls came to live with me, I finally felt complete."
-    m ""
-
+    m "当女孩们搬来和我住在一起时，我终于感到完整了。"
 # game/day38.rpy:548
 translate chinese day38_r_m_forest_conversation_0c03423f:
-
     # p "They were the children you never had?"
-    p ""
-
+    p "他们是你从未有过的孩子？"
 # game/day38.rpy:549
 translate chinese day38_r_m_forest_conversation_cd02649f:
-
     # m "Yes, I guess you could say that."
-    m ""
-
+    m "是的，我想你可以这么说。"
 # game/day38.rpy:550
 translate chinese day38_r_m_forest_conversation_b5fbadd5:
-
     # r "That's kinda beautiful, [m_name]."
-    r ""
-
+    r "这有点漂亮，[m_name]。"
 # game/day38.rpy:551
 translate chinese day38_r_m_forest_conversation_d473012c:
-
     # m "I'm glad you think so."
-    m ""
-
+    m "我很高兴你是这么想的。"
 # game/day38.rpy:553
 translate chinese day38_r_m_forest_conversation_89e56447:
-
     # m "Now, could we talk about something else before I get all teary-eyed?"
-    m ""
-
+    m "现在，在我热泪盈眶之前我们可以谈谈别的事情吗？"
 # game/day38.rpy:557
 translate chinese day38_r_m_forest_conversation_081cf3d7:
-
     # "{i}You walk further through the forest, occasionally passing a fellow hiker on the path, but other than that everything is quiet."
-    ""
-
+    "{i}你在森林里走得更远，路上偶尔会遇到一个徒步旅行者，但除此之外一切都很安静。"
 # game/day38.rpy:560
 translate chinese day38_r_m_forest_conversation_a9dcac99:
-
     # r "There's no public toilets nearby, right?"
-    r ""
-
+    r "附近没有公共厕所吧？"
 # game/day38.rpy:561
 translate chinese day38_r_m_forest_conversation_729520c2:
-
     # m "I'm afraid not."
-    m ""
-
+    m "恐怕不是。"
 # game/day38.rpy:562
 translate chinese day38_r_m_forest_conversation_05f3b505:
-
     # r "I really need to pee."
-    r ""
-
+    r "我真的需要尿尿。"
 # game/day38.rpy:563
 translate chinese day38_r_m_forest_conversation_e351fb20:
-
     # m "Then go, the trees don't have eyes."
-    m ""
-
+    m "那就走吧，树没有眼睛。"
 # game/day38.rpy:564
 translate chinese day38_r_m_forest_conversation_5608e06b:
-
     # m "We'll wait here on this bench."
-    m ""
-
+    m "我们就在这个长凳上等。"
 # game/day38.rpy:565
 translate chinese day38_r_m_forest_conversation_7c04f28f:
-
     # r "Okay! Back in a sec."
-    r ""
-
+    r "好的！一秒钟后回来。"
 # game/day38.rpy:567
 translate chinese day38_r_m_forest_conversation_fd92490d:
-
     # "{i}[r_name] rushes off to find a suitable tree to hide behind and you sit in silence with [m_name] for a while."
-    ""
-
+    "{i}[r_name]跑去寻找一棵合适的树躲在后面，你和[m_name]沉默地坐了一会儿。"
 # game/day38.rpy:568
 translate chinese day38_r_m_forest_conversation_a49bcf1f:
-
     # p "Everything okay, [m_name]?"
-    p ""
-
+    p "一切都好吗，[m_name]？"
 # game/day38.rpy:569
 translate chinese day38_r_m_forest_conversation_32b39d82:
-
     # m "Yes, I just keep thinking about what we talked about earlier."
-    m ""
-
+    m "是的，我只是一直在想我们之前讨论过的事情。"
 # game/day38.rpy:571
 translate chinese day38_r_m_forest_conversation_1e8cbf47:
-
     # p "About becoming a mother?"
-    p ""
-
+    p "关于成为母亲？"
 # game/day38.rpy:572
 translate chinese day38_r_m_forest_conversation_8cb62253:
-
     # m "Yes."
-    m ""
-
+    m "是的。"
 # game/day38.rpy:573
 translate chinese day38_r_m_forest_conversation_823f4879:
-
     # m "You know I really wanted a fifth, back in the day?"
-    m ""
-
+    m "你知道我当时真的想要第五个吗？"
 # game/day38.rpy:574
 translate chinese day38_r_m_forest_conversation_f9f9c72f:
-
     # p "Another child?"
-    p ""
-
+    p "另一个孩子？"
 # game/day38.rpy:576
 translate chinese day38_r_m_forest_conversation_179922ab:
-
     # m "Yes, but then all that stupid shit with Chris happened."
-    m ""
-
+    m "是的，但是克里斯的那些愚蠢的事情发生了。"
 # game/day38.rpy:577
 translate chinese day38_r_m_forest_conversation_35f7052a:
-
     # m "And I never found the right man afterwards."
-    m ""
-
+    m "然后我就再也没有找到合适的人。"
 # game/day38.rpy:579
 translate chinese day38_r_m_forest_conversation_fcebb59d:
-
     # p "About the girls becoming your children?"
-    p ""
-
+    p "关于女孩成为你的孩子？"
 # game/day38.rpy:580
 translate chinese day38_r_m_forest_conversation_8cb62253_1:
-
     # m "Yes."
-    m ""
-
+    m "是的。"
 # game/day38.rpy:581
 translate chinese day38_r_m_forest_conversation_aff0d1ea:
-
     # m "You know I really wanted children back in the day."
-    m ""
-
+    m "你知道我当时真的很想要孩子。"
 # game/day38.rpy:582
 translate chinese day38_r_m_forest_conversation_7346989f:
-
     # m "But I never found the right man."
-    m ""
-
+    m "但我一直没有找到合适的人。"
 # game/day38.rpy:587
 translate chinese day38_r_m_forest_conversation_5a8056f8:
-
     # p "I thought you just found him..."
-    p ""
-
+    p "我以为你刚刚找到他..."
 # game/day38.rpy:589
 translate chinese day38_r_m_forest_conversation_de238c83:
-
     # m "What?!"
-    m ""
-
+    m "什么？！"
 # game/day38.rpy:590
 translate chinese day38_r_m_forest_conversation_0bc5f334:
-
     # m "You don't mean...?"
-    m ""
-
+    m "你不是说……？"
 # game/day38.rpy:591
 translate chinese day38_r_m_forest_conversation_4489c529:
-
     # p "Why not?"
-    p ""
-
+    p "为什么不？"
 # game/day38.rpy:593
 translate chinese day38_r_m_forest_conversation_c5063d8d:
-
     # m "I'm your mother, [p_name]!"
-    m ""
-
+    m "我是你的母亲，[p_name]！"
 # game/day38.rpy:594
 translate chinese day38_r_m_forest_conversation_7b5d073d:
-
     # p "So?"
-    p ""
-
+    p "所以？"
 # game/day38.rpy:595
 translate chinese day38_r_m_forest_conversation_cb0be1fc:
-
     # p "We're in love. We are happy."
-    p ""
-
+    p "在恋爱。我们很开心。"
 # game/day38.rpy:597
 translate chinese day38_r_m_forest_conversation_af235857:
-
     # p "Me loving you should be enough reason for you to know that I don't care about what's normal or not."
-    p ""
-
+    p "我爱你应该足以让你知道我不在乎什么是正常的或不正常的。"
 # game/day38.rpy:598
 translate chinese day38_r_m_forest_conversation_b7b4c22a:
-
     # p "I've always wanted kids and if now's the time, why not go for it?"
-    p ""
-
+    p "我一直想要孩子，如果现在是时候，为什么不去生呢？"
 # game/day38.rpy:600
 translate chinese day38_r_m_forest_conversation_eb1914d8:
-
     # m "I'm far too old."
-    m ""
-
+    m "我太老了。"
 # game/day38.rpy:601
 translate chinese day38_r_m_forest_conversation_13604670:
-
     # p "Trust me, you're not."
-    p ""
-
+    p "相信我，你不是。"
 # game/day38.rpy:602
 translate chinese day38_r_m_forest_conversation_0b62ffb1:
-
     # p "I know we just started dating, but if you still have that wish, I'd like to be the one to share it with you."
-    p ""
-
+    p "我知道我们刚刚开始约会，但如果你仍然有这个愿望，我愿意与你分享。"
 # game/day38.rpy:603
 translate chinese day38_r_m_forest_conversation_3c8e055f:
-
     # m "I..."
-    m ""
-
+    m "我..."
 # game/day38.rpy:604
 translate chinese day38_r_m_forest_conversation_087acbfa:
-
     # p "Just think about it, I love you no matter what you decide."
-    p ""
-
+    p "想想吧，无论你做什么决定，我都爱你。"
 # game/day38.rpy:605
 translate chinese day38_r_m_forest_conversation_159ca93f:
-
     # m "I... I will."
-    m ""
-
+    m "我...我会的。"
 # game/day38.rpy:607
 translate chinese day38_r_m_forest_conversation_5142c89c:
-
     # m "You're very special, you know that?"
-    m ""
-
+    m "你很特别，你知道吗？"
 # game/day38.rpy:608
 translate chinese day38_r_m_forest_conversation_a8b2656c:
-
     # p "I don't know about that, but I know that I love you and that's enough for me."
-    p ""
-
+    p "我不知道，但我知道我爱你，这对我来说就足够了。"
 # game/day38.rpy:609
 translate chinese day38_r_m_forest_conversation_00b5dd86:
-
     # m "Maybe a quick kiss would..."
-    m ""
-
+    m "也许一个快速的吻会..."
 # game/day38.rpy:610
 translate chinese day38_r_m_forest_conversation_be6458e9:
-
     # m "Oh no, there's [r_name]. She looks angry."
-    m ""
-
+    m "哦不，有[r_name]。她看起来很生气。"
 # game/day38.rpy:612
 translate chinese day38_r_m_forest_conversation_a9f070d5:
-
     # p "That's a shame."
-    p ""
-
+    p "太可惜了。"
 # game/day38.rpy:613
 translate chinese day38_r_m_forest_conversation_b468bf95:
-
     # m "It is, luckily I've found you."
-    m ""
-
+    m "是的，幸运的是我找到了你。"
 # game/day38.rpy:614
 translate chinese day38_r_m_forest_conversation_0c3c78b9:
-
     # m "Oh look, there's [r_name]. She looks angry."
-    m ""
-
+    m "哦，看，那儿有[r_name]。她看起来很生气。"
 # game/day38.rpy:616
 translate chinese day38_r_m_forest_conversation_0a7286e9:
-
     # r "Stupid forest... Prickly branches... Trees everywhere..."
-    r ""
-
+    r "愚蠢的森林……带刺的树枝……到处都是树木……"
 # game/day38.rpy:617
 translate chinese day38_r_m_forest_conversation_2f217561:
-
     # m "I believe that's why it's called a forest."
-    m ""
-
+    m "我相信这就是它被称为森林的原因。"
 # game/day38.rpy:618
 translate chinese day38_r_m_forest_conversation_bee85553:
-
     # r "Harhar..."
-    r ""
-
+    r "哈哈……"
 # game/day38.rpy:619
 translate chinese day38_r_m_forest_conversation_4977ad5b:
-
     # r "I got lost finding my way back, so I had to make a detour."
-    r ""
-
+    r "我迷路了，只好绕道回去。"
 # game/day38.rpy:620
 translate chinese day38_r_m_forest_conversation_4b209cf4:
-
     # r "Anything interesting happen in the meantime?"
-    r ""
-
+    r "这期间有什么有趣的事情发生吗？"
 # game/day38.rpy:621
 translate chinese day38_r_m_forest_conversation_64c51633:
-
     # p "Nope, just talking about the birds and bees buzzing around us."
-    p ""
-
+    p "不，只是谈论我们周围嗡嗡作响的鸟类和蜜蜂。"
 # game/day38.rpy:623
 translate chinese day38_r_m_forest_conversation_bcd596e6:
-
     # p "{i}(And some very serious talk about the future of [m_name] and me, but that's none of her business.)"
-    p ""
-
+    p "{i}(还有一些关于[m_name]和我的未来的非常严肃的谈话，但这不关她的事。)"
 # game/day38.rpy:624
 translate chinese day38_r_m_forest_conversation_2a9147ac:
-
     # "{i}[m_name] tries to unsuccessfully hide her giggle by covering her mouth with her hand."
-    ""
-
+    "{i}[m_name]试图用手捂住嘴来掩饰自己的笑声，但没有成功。"
 # game/day38.rpy:625
-translate chinese day38_r_m_forest_conversation_f72603de:
-
-    # r "What so funny?"
-    r ""
-
+translate chinese day38_r_m_forest_conversation_ae4c0255:
+    # r "What's so funny?"
+    r "有什么好笑的？"
 # game/day38.rpy:626
 translate chinese day38_r_m_forest_conversation_36d041dc:
-
     # m "Nothing, dear, just something I remembered."
-    m ""
-
+    m "没什么，亲爱的，只是我想起了一些事情。"
 # game/day38.rpy:630
 translate chinese day38_r_m_forest_conversation_d96e552f:
-
     # "{i}As [m_name] stands up from the bench she suddenly realizes something."
-    ""
-
+    "{i}当[m_name]从长凳上站起来时，她突然意识到了一件事。"
 # game/day38.rpy:631
 translate chinese day38_r_m_forest_conversation_95eada8f:
-
     # m "I think I forgot my phone in the car."
-    m ""
-
+    m "我想我把手机忘在车里了。"
 # game/day38.rpy:632
 translate chinese day38_r_m_forest_conversation_c0842ccd:
-
     # r "Why would you need your phone?"
-    r ""
-
+    r "你为什么需要你的手机？"
 # game/day38.rpy:633
 translate chinese day38_r_m_forest_conversation_1c27ff38:
-
     # p "I'm sure the reception is pretty poor here."
-    p ""
-
+    p "我确信这里的接待情况很差。"
 # game/day38.rpy:634
 translate chinese day38_r_m_forest_conversation_46ae515d:
-
     # m "I'm expecting an important phone call."
-    m ""
-
+    m "我正在等一个重要的电话。"
 # game/day38.rpy:636
 translate chinese day38_r_m_forest_conversation_fea076b4:
-
     # m "My business partner could call."
-    m ""
-
+    m "我的商业伙伴可以打电话。"
 # game/day38.rpy:637
 translate chinese day38_r_m_forest_conversation_b4627917:
-
     # p "{i}(Adriana, why would she call, something important going down?)"
-    p ""
-
+    p "{i}(阿德里安娜，她为什么打电话来，有重要的事情发生吗？)"
 # game/day38.rpy:638
 translate chinese day38_r_m_forest_conversation_d4455ca4:
-
     # p "{i}(Or maybe she needs to check-in, to say she's okay after what we did just a while ago.)"
-    p ""
-
+    p "{i}(或者也许她需要登记一下，说在我们刚才所做的事情之后她还好。)"
 # game/day38.rpy:640
 translate chinese day38_r_m_forest_conversation_94dde836:
-
     # p "Things are still hectic at work?"
-    p ""
-
+    p "工作上还很忙吗？"
 # game/day38.rpy:641
 translate chinese day38_r_m_forest_conversation_b35f7568:
-
     # m "Yes, pretty much."
-    m ""
-
+    m "是的，差不多。"
 # game/day38.rpy:642
 translate chinese day38_r_m_forest_conversation_12855921:
-
     # p "Just remember you're not the one to solve it all."
-    p ""
-
+    p "请记住，你不是解决所有问题的人。"
 # game/day38.rpy:644
 translate chinese day38_r_m_forest_conversation_4afb57ab:
-
     # m "I said that, didn't I?"
-    m ""
-
+    m "我说过了，不是吗？"
 # game/day38.rpy:645
 translate chinese day38_r_m_forest_conversation_f5d2668f:
-
     # p "Yup and I remembered!"
-    p ""
-
+    p "是的，我记得！"
 # game/day38.rpy:646
 translate chinese day38_r_m_forest_conversation_45992bfb:
-
     # m "Well, I'll hurry back, could you guys wait here?"
-    m ""
-
+    m "嗯，我这就赶紧回去，你们可以在这里等一下吗？"
 # game/day38.rpy:647
 translate chinese day38_r_m_forest_conversation_1839cd61:
-
     # r "Sure."
-    r ""
-
+    r "当然。"
 # game/day38.rpy:648
 translate chinese day38_r_m_forest_conversation_15678785:
-
     # p "No problem."
-    p ""
-
+    p "没问题。"
 # game/day38.rpy:655
 translate chinese day38_r_m_forest_conversation_2b4f39c4:
-
     # "{i}You'd like to spend the rest your time gaming to take your mind off things, but then you notice a heady argument about the alleged non-existence of cats on one of the boards and decide to plunge in for a moment, which turns into several hours."
-    ""
-
+    "{i}你想把剩下的时间花在玩游戏上，以分散你的注意力，但随后你注意到其中一个棋盘上据称不存在猫的令人兴奋的争论，并决定暂时投入其中，这变成了几个小时。"
 # game/day38.rpy:657
 translate chinese day38_r_m_forest_conversation_78713dd6:
-
     # "{i}You'd like to spend your time gaming, but notice a heady argument about the alleged non-existence of cats on one of the boards and decide to plunge in for a moment, which turns into several hours."
-    ""
-
+    "{i}你想花时间玩游戏，但注意到其中一个棋盘上据称不存在猫的令人兴奋的争论，并决定投入一会儿，这变成了几个小时。"
 # game/day38.rpy:661
 translate chinese day38_r_m_forest_conversation_858ed0c5:
-
     # "{i}Suddenly your door opens."
-    ""
-
+    "{i}突然你的门打开了。"
 # game/day38.rpy:663
 translate chinese day38_r_m_forest_conversation_19959397:
-
     # b "She found out your dirty little secret, didn't she?"
-    b ""
-
+    b "她发现了你肮脏的小秘密，不是吗？"
 # game/day38.rpy:664
 translate chinese day38_r_m_forest_conversation_f27539f5:
-
     # p "She saw something."
-    p ""
-
+    p "她看到了一些东西。"
 # game/day38.rpy:665
 translate chinese day38_r_m_forest_conversation_38dff0fe:
-
     # p "Have you come to gloat? I suggest you don't, because this could have consequences for you too."
-    p ""
-
+    p "你是来幸灾乐祸的吗？我建议你不要这样做，因为这也可能会给你带来后果。"
 # game/day38.rpy:666
 translate chinese day38_r_m_forest_conversation_b37372bd:
-
     # b "No... I..."
-    b ""
-
+    b "不……我……"
 # game/day38.rpy:667
 translate chinese day38_r_m_forest_conversation_f72de9cb:
-
     # b "I didn't come to gloat."
-    b ""
-
+    b "我并不是来幸灾乐祸的。"
 # game/day38.rpy:668
 translate chinese day38_r_m_forest_conversation_10394ded:
-
     # p "Why have you come then?"
-    p ""
-
+    p "那你为什么来了？"
 # game/day38.rpy:670
 translate chinese day38_r_m_forest_conversation_a3c6230b:
-
     # p "[b_name]?"
-    p ""
-
+    p "[b_name]？"
 # game/day38.rpy:671
 translate chinese day38_r_m_forest_conversation_1177c4d2:
-
     # p "Do you need something?"
-    p ""
-
+    p "你需要什么东西吗？"
 # game/day38.rpy:673
 translate chinese day38_r_m_forest_conversation_c644b901:
-
     # b "I don't know."
-    b ""
-
+    b "我不知道。"
 # game/day38.rpy:674
 translate chinese day38_r_m_forest_conversation_b01475df:
-
     # b "I'll leave."
-    b ""
-
+    b "我会离开。"
 # game/day38.rpy:675
 translate chinese day38_r_m_forest_conversation_e9b4d1d5:
-
     # p "No, I'd like an answer first."
-    p ""
-
+    p "不，我想先得到答案。"
 # game/day38.rpy:676
 translate chinese day38_r_m_forest_conversation_95ce92e6:
-
     # b "I have none."
-    b ""
-
+    b "我没有。"
 # game/day38.rpy:677
 translate chinese day38_r_m_forest_conversation_985ddadf:
-
     # p "Yes you do."
-    p ""
-
+    p "是的你是。"
 # game/day38.rpy:678
 translate chinese day38_r_m_forest_conversation_2c5c5444:
-
     # p "Have you come to complain how I treat you?"
-    p ""
-
+    p "你是来抱怨我对待你的方式吗？"
 # game/day38.rpy:679
 translate chinese day38_r_m_forest_conversation_df44d03d:
-
     # b "No!"
-    b ""
-
+    b "不！"
 # game/day38.rpy:680
 translate chinese day38_r_m_forest_conversation_d51b5eab:
-
     # p "{i}(That's a resounding 'no' if I every heard one.)"
-    p ""
-
+    p "{i}（如果我每个人都听到过的话，那是一个响亮的“不”。）"
 # game/day38.rpy:681
 translate chinese day38_r_m_forest_conversation_31e307ec:
-
     # p "You enjoy it then?"
-    p ""
-
+    p "那你享受吗？"
 # game/day38.rpy:682
 translate chinese day38_r_m_forest_conversation_01f75c9c:
-
     # b "Look, [p_name], I don't know what got into me, I'll just leave."
-    b ""
-
+    b "听着，[p_name]，我不知道我怎么了，我就离开。"
 # game/day38.rpy:683
 translate chinese day38_r_m_forest_conversation_69c99618:
-
     # p "Close the door."
-    p ""
-
+    p "关门。"
 # game/day38.rpy:685
 translate chinese day38_r_m_forest_conversation_d3aadee0:
-
     # "{i}Your words have an immediate effect on [b_name], she closes the door silently and sits down on your bed."
-    ""
-
+    "{i}你的话对[b_name]产生了立竿见影的影响，她默默地关上门，坐在你的床上。"
 # game/day38.rpy:686
 translate chinese day38_r_m_forest_conversation_67951ff9:
-
     # p "Now, answer my question."
-    p ""
-
+    p "现在，回答我的问题。"
 # game/day38.rpy:687
 translate chinese day38_r_m_forest_conversation_a7f535f3:
-
     # b "Pfff..."
-    b ""
-
+    b "噗……"
 # game/day38.rpy:688
 translate chinese day38_r_m_forest_conversation_fb452964:
-
     # b "Just treat me like shit and fuck me already."
-    b ""
-
+    b "把我当狗屎一样对待，然后操我。"
 # game/day38.rpy:689
 translate chinese day38_r_m_forest_conversation_8b1d99a1:
-
     # p "No I won't."
-    p ""
-
+    p "不，我不会。"
 # game/day38.rpy:691
 translate chinese day38_r_m_forest_conversation_f62c3e61:
-
     # b "What? Why? That's what you want, isn't it?"
-    b ""
-
+    b "什么？为什么？这就是你想要的，不是吗？"
 # game/day38.rpy:692
 translate chinese day38_r_m_forest_conversation_58afacc0:
-
     # p "No, it's not. You still don't understand, do you?"
-    p ""
-
+    p "不，这不对。你还是不明白，是吗？"
 # game/day38.rpy:693
 translate chinese day38_r_m_forest_conversation_f491c970:
-
     # b "I don't know... Sometimes I think I do..."
-    b ""
-
+    b "我不知道……有时我想我知道……"
 # game/day38.rpy:694
 translate chinese day38_r_m_forest_conversation_9835e4e5:
-
     # p "Back to my question, do you enjoy it?"
-    p ""
-
+    p "回到我的问题，你喜欢吗？"
 # game/day38.rpy:696
 translate chinese day38_r_m_forest_conversation_65721b3d:
-
     # b "Fuck..."
-    b ""
-
+    b "他妈的..."
 # game/day38.rpy:697
 translate chinese day38_r_m_forest_conversation_cf7f742e:
-
     # b "What do you think?"
-    b ""
-
+    b "你怎么认为？"
 # game/day38.rpy:698
 translate chinese day38_r_m_forest_conversation_52e991b1:
-
     # p "I'm asking you."
-    p ""
-
+    p "我在问你。"
 # game/day38.rpy:700
 translate chinese day38_r_m_forest_conversation_e3ee94e3:
-
     # b "At first I didn't, it felt like going from bad to worse."
-    b ""
-
+    b "一开始我没有，感觉越来越糟。"
 # game/day38.rpy:701
 translate chinese day38_r_m_forest_conversation_e552c3d3:
-
     # b "And then it didn't..."
-    b ""
-
+    b "然后就没有..."
 # game/day38.rpy:702
 translate chinese day38_r_m_forest_conversation_a53bb873:
-
     # p "What changed?"
-    p ""
-
+    p "发生了什么变化？"
 # game/day38.rpy:704
 translate chinese day38_r_m_forest_conversation_623c6173:
-
     # b "Hell, I don't know."
-    b ""
-
+    b "见鬼，我不知道。"
 # game/day38.rpy:705
 translate chinese day38_r_m_forest_conversation_fe13a417:
-
     # b "You made me get even with Dwayne."
-    b ""
-
+    b "你让我报复德韦恩。"
 # game/day38.rpy:707
 translate chinese day38_r_m_forest_conversation_623c6173_1:
-
     # b "Hell, I don't know."
-    b ""
-
+    b "见鬼，我不知道。"
 # game/day38.rpy:708
 translate chinese day38_r_m_forest_conversation_40adeb7a:
-
     # b "Something just clicked."
-    b ""
-
+    b "刚刚有什么东西点击了。"
 # game/day38.rpy:709
 translate chinese day38_r_m_forest_conversation_6731c48f:
-
     # b "You still terrify me at times, but the things we do... when I look back on them..."
-    b ""
-
+    b "有时你仍然让我害怕，但我们所做的事情......当我回顾它们时......"
 # game/day38.rpy:710
 translate chinese day38_r_m_forest_conversation_47e27ed8:
-
     # p "Do you want to do them more often?"
-    p ""
-
+    p "你想更频繁地进行这些活动吗？"
 # game/day38.rpy:712
 translate chinese day38_r_m_forest_conversation_850ef128:
-
     # b "..."
-    b ""
-
+    b "..."
 # game/day38.rpy:714
 translate chinese day38_r_m_forest_conversation_74563156:
-
     # b "Yes?"
-    b ""
-
+    b "是的？"
 # game/day38.rpy:715
 translate chinese day38_r_m_forest_conversation_328f7cb2:
-
     # b "Yes, I think I do."
-    b ""
-
+    b "是的，我想我知道。"
 # game/day38.rpy:717
 translate chinese day38_r_m_forest_conversation_ebda7a1d:
-
     # b "I don't want it to stop."
-    b ""
-
+    b "我不想让它停止。"
 # game/day38.rpy:718
 translate chinese day38_r_m_forest_conversation_03608211:
-
     # b "There's a part of me, deep down, that likes it..."
-    b ""
-
+    b "我内心深处有一部分喜欢它......"
 # game/day38.rpy:719
 translate chinese day38_r_m_forest_conversation_e1538cfb:
-
     # b "Being roughed up, doing things I didn't dare imagine."
-    b ""
-
+    b "被粗暴地对待，做着我不敢想象的事情。"
 # game/day38.rpy:721
 translate chinese day38_r_m_forest_conversation_5e077cb0:
-
     # b "We're doing something that is completely taboo."
-    b ""
-
+    b "我们正在做一些完全禁忌的事情。"
 # game/day38.rpy:722
 translate chinese day38_r_m_forest_conversation_d36a73df:
-
     # b "It feels so dirty when you have your way with me..."
-    b ""
-
+    b "当你对我为所欲为时，感觉很肮脏……"
 # game/day38.rpy:723
 translate chinese day38_r_m_forest_conversation_531faa3d:
-
     # b "And yet... when I fall asleep I think about what we did together."
-    b ""
-
+    b "然而……当我睡着时，我会想起我们一起做过的事情。"
 # game/day38.rpy:724
 translate chinese day38_r_m_forest_conversation_92a31012:
-
     # b "So that's my answer."
-    b ""
-
+    b "这就是我的答案。"
 # game/day38.rpy:725
 translate chinese day38_r_m_forest_conversation_0e7f60dd:
-
     # p "Thank you for your honesty."
-    p ""
-
+    p "谢谢你的诚实。"
 # game/day38.rpy:726
 translate chinese day38_r_m_forest_conversation_6332925f:
-
     # p "I've been hoping for this conversation for quite a while."
-    p ""
-
+    p "我期待这次谈话已经有一段时间了。"
 # game/day38.rpy:727
 translate chinese day38_r_m_forest_conversation_b06e3fa6:
-
     # p "I'm glad you finally came to me."
-    p ""
-
+    p "我很高兴你终于来找我了。"
 # game/day38.rpy:729
 translate chinese day38_r_m_forest_conversation_e8030a64:
-
     # b "Where would you like to go from here?"
-    b ""
-
+    b "你想从这里去哪里？"
 # game/day38.rpy:730
 translate chinese day38_r_m_forest_conversation_bcfa8bd0:
-
     # p "I have something for you."
-    p ""
-
+    p "我有东西给你。"
 # game/day38.rpy:731
 translate chinese day38_r_m_forest_conversation_3072bad9:
-
     # p "A gift, it'll signify you are mine."
-    p ""
-
+    p "一份礼物，它意味着你是我的。"
 # game/day38.rpy:732
 translate chinese day38_r_m_forest_conversation_3b20a5c7:
-
     # b "Okay..."
-    b ""
-
+    b "好的..."
 # game/day38.rpy:733
 translate chinese day38_r_m_forest_conversation_64a08e30:
-
     # "{i}From one of the drawers of your desk you take the ring you bought yesterday at the jewelry store."
-    ""
-
+    "{i}你从桌子的一个抽屉里拿出昨天在珠宝店买的戒指。"
 # game/day38.rpy:735
 translate chinese day38_r_m_forest_conversation_56fe1594:
-
     # b "You really got me a gift?"
-    b ""
-
+    b "你真的给我送礼物了？"
 # game/day38.rpy:736
 translate chinese day38_r_m_forest_conversation_d8a3ffd9:
-
     # p "Of course."
-    p ""
-
+    p "当然。"
 # game/day38.rpy:737
 translate chinese day38_r_m_forest_conversation_457d72de:
-
     # b "I thought you were going to brand me with an iron, or something."
-    b ""
-
+    b "我以为你会用熨斗之类的东西给我烙上烙印。"
 # game/day38.rpy:738
 translate chinese day38_r_m_forest_conversation_f36ec9c1:
-
     # p "Interesting idea..."
-    p ""
-
+    p "有趣的想法..."
 # game/day38.rpy:739
 translate chinese day38_r_m_forest_conversation_0b82c609:
-
     # b "Please forget I said anything."
-    b ""
-
+    b "请忘记我说过的话。"
 # game/day38.rpy:741
 translate chinese day38_r_m_forest_conversation_5721f610:
-
     # b "A ring?"
-    b ""
-
+    b "戒指？"
 # game/day38.rpy:742
 translate chinese day38_r_m_forest_conversation_b716b8dc:
-
     # p "Put it on."
-    p ""
-
+    p "穿上。"
 # game/day38.rpy:743
 translate chinese day38_r_m_forest_conversation_21de5946:
-
     # p "You're to wear it at all times."
-    p ""
-
+    p "你要一直戴着它。"
 # game/day38.rpy:744
 translate chinese day38_r_m_forest_conversation_f8bd1bfe:
-
     # p "From now on, it will always be clear that you're mine. Completely."
-    p ""
-
+    p "从现在开始，你永远是我的了。完全地。"
 # game/day38.rpy:745
 translate chinese day38_r_m_forest_conversation_32bddebf:
-
     # p "That you'll submit to me whenever I require."
-    p ""
-
+    p "只要我需要，你就会服从我。"
 # game/day38.rpy:748
 translate chinese day38_r_m_forest_conversation_902fabbc:
-
     # b "I will."
-    b ""
-
+    b "我会。"
 # game/day38.rpy:750
 translate chinese day38_r_m_forest_conversation_7c38214a:
-
     # "{i}[b_name] glances from the ring on her finger to you, but says nothing, you do see a hint of respect for you in her eyes that wasn't there before."
-    ""
-
+    "{i}[b_name]从她手指上的戒指看了一眼你，但什么也没说，你确实在她的眼里看到了一丝以前没有的对你的尊重。"
 # game/day38.rpy:751
 translate chinese day38_r_m_forest_conversation_1cdb2174:
-
     # p "With this ring come a few rules."
-    p ""
-
+    p "这枚戒指有一些规则。"
 # game/day38.rpy:752
 translate chinese day38_r_m_forest_conversation_d8ccd7d9:
-
     # p "Before it must have seemed I was toying with you on a whim, but I can assure you that's not the case."
-    p ""
-
+    p "之前看来我只是一时兴起玩弄你，但我可以向你保证事实并非如此。"
 # game/day38.rpy:753
 translate chinese day38_r_m_forest_conversation_a4fcc739:
-
     # p "I know your body in and out and I regard it as my property, to do with as I please."
-    p ""
-
+    p "我对你的身体了如指掌，我把它视为我的财产，可以随心所欲地使用。"
 # game/day38.rpy:754
 translate chinese day38_r_m_forest_conversation_2c9b20f0:
-
     # p "You'll do as I say without question, because you know I have your best interests at heart."
-    p ""
-
+    p "你会毫无疑问地按照我说的去做，因为你知道我把你的最大利益放在心上。"
 # game/day38.rpy:755
 translate chinese day38_r_m_forest_conversation_920f04b2:
-
     # p "If something becomes too much for you at any moment, you know what to say?"
-    p ""
-
+    p "如果某件事在任何时候对你来说变得难以承受，你知道该说什么吗？"
 # game/day38.rpy:756
 translate chinese day38_r_m_forest_conversation_3bb5a1ed:
-
     # b "I do."
-    b ""
-
+    b "我愿意。"
 # game/day38.rpy:757
 translate chinese day38_r_m_forest_conversation_1a158266:
-
     # p "I may ask you to do extreme things, but I will protect you and make sure you come to no harm, you have to trust me absolutely."
-    p ""
-
+    p "我可能会让你做出极端的事情，但我会保护你，保证你不受伤害，你要绝对相信我。"
 # game/day38.rpy:758
 translate chinese day38_r_m_forest_conversation_af8f6237:
-
     # p "As you've confessed to liking the things we did together, I want to continue building our relationship and find more to enjoy together."
-    p ""
-
+    p "正如你承认喜欢我们一起做的事情一样，我想继续建立我们的关系并找到更多可以一起享受的事情。"
 # game/day38.rpy:759
 translate chinese day38_r_m_forest_conversation_43947b4f:
-
     # p "Whenever it stops being enjoyable for one of us we'll talk about it, like we're doing now."
-    p ""
-
+    p "每当我们中的一个人不再感到愉快时，我们就会谈论它，就像我们现在所做的那样。"
 # game/day38.rpy:760
 translate chinese day38_r_m_forest_conversation_ef4f28c8:
-
     # p "Do you understand that?"
-    p ""
-
+    p "你明白吗？"
 # game/day38.rpy:762
 translate chinese day38_r_m_forest_conversation_3bb5a1ed_1:
-
     # b "I do."
-    b ""
-
+    b "我愿意。"
 # game/day38.rpy:763
 translate chinese day38_r_m_forest_conversation_432d51eb:
-
     # p "Good."
-    p ""
-
+    p "好的。"
 # game/day38.rpy:764
 translate chinese day38_r_m_forest_conversation_418b975b:
-
     # "{i}You don't say anything further and [b_name] begins to shift a little uncomfortably after a while, clearly expecting something."
-    ""
-
+    "{i}你没有再说什么，过了一会儿[b_name]开始变得有点不舒服，显然是在期待什么。"
 # game/day38.rpy:765
 translate chinese day38_r_m_forest_conversation_0b4fcdfe:
-
     # "{i}(It's so very tempting to fuck her completely silly right now, but I shouldn't...)"
-    ""
-
+    "{i}(现在很想操她，但我不应该……)"
 # game/day38.rpy:766
 translate chinese day38_r_m_forest_conversation_fcd19690:
-
     # p "I'll call upon you when I have a use for you."
-    p ""
-
+    p "当我需要你的时候我会去找你。"
 # game/day38.rpy:767
 translate chinese day38_r_m_forest_conversation_5fcd0c13:
-
     # b "Oh... I..."
-    b ""
-
+    b "哦...我..."
 # game/day38.rpy:768
 translate chinese day38_r_m_forest_conversation_baf7b9e6:
-
     # p "You what?"
-    p ""
-
+    p "你什么？"
 # game/day38.rpy:769
 translate chinese day38_r_m_forest_conversation_605cabe3:
-
     # b "Nothing, thank you for the gift."
-    b ""
-
+    b "没什么，谢谢你的礼物。"
 # game/day38.rpy:770
 translate chinese day38_r_m_forest_conversation_7442a45e:
-
     # p "Wear it with pride, so that everyone can see you are my little slut."
-    p ""
-
+    p "骄傲地穿上它，让所有人都看到你是我的小荡妇。"
 # game/day38.rpy:772
 translate chinese day38_r_m_forest_conversation_bd71ccbf:
-
     # "{i}[b_name] doesn't respond with outrage, instead a little smile graces her face as she walks out of your room."
-    ""
-
+    "{i}[b_name] 并没有愤怒地回应，而是在走出你的房间时脸上露出了一丝微笑。"
 # game/day38.rpy:780
 translate chinese day38_evening_choices_bfd70f07:
-
     # "{i}Despite all that [m_name] has threatened you with, you sneak to [r_name]'s room."
-    ""
-
+    "{i}尽管[m_name]对你进行了种种威胁，你还是偷偷溜进了[r_name]的房间。"
 # game/day38.rpy:783
 translate chinese day38_evening_choices_fb98dc7f:
-
     # "{i}Craving a romantic evening, you sneak to [r_name]'s room."
-    ""
-
+    "{i}渴望一个浪漫的夜晚，你偷偷溜进了[r_name]的房间。"
 # game/day38.rpy:787
 translate chinese day38_evening_choices_7b99b323:
-
     # p "Hey sis."
-    p ""
-
+    p "嘿姐姐。"
 # game/day38.rpy:789
 translate chinese day38_evening_choices_c8de8992:
-
     # p "Hey!"
-    p ""
-
+    p "嘿！"
 # game/day38.rpy:791
 translate chinese day38_evening_choices_9093a0ad:
-
     # r "[p_name]! You shouldn't be here!"
-    r ""
-
+    r "[p_name]！你不应该在这里！"
 # game/day38.rpy:792
 translate chinese day38_evening_choices_1d6e0ade:
-
     # p "I don't care."
-    p ""
-
+    p "我不在乎。"
 # game/day38.rpy:793
 translate chinese day38_evening_choices_390e9a2b:
-
     # p "Have you been crying a lot?"
-    p ""
-
+    p "你哭过很多次吗？"
 # game/day38.rpy:795
 translate chinese day38_evening_choices_f15fc001:
-
     # r "[p_name]! I'm so glad you came."
-    r ""
-
+    r "[p_name]！我很高兴你能来。"
 # game/day38.rpy:797
 translate chinese day38_evening_choices_2070cb4e:
-
     # p "Why are you crying?"
-    p ""
-
+    p "你哭什么？"
 # game/day38.rpy:800
 translate chinese day38_evening_choices_08821b06:
-
     # "{i}At that point, [r_name] seems to realize something again and bursts into tears."
-    ""
-
+    "{i}此时，[r_name]似乎又意识到了什么，泪流满面。"
 # game/day38.rpy:802
 translate chinese day38_evening_choices_e4584976:
-
     # p "Ssssh, let it all out."
-    p ""
-
+    p "嘘嘘，把一切都说出来。"
 # game/day38.rpy:804
 translate chinese day38_evening_choices_e868e07a:
-
     # p "Don't worry about [m_name], we'll make it work."
-    p ""
-
+    p "不用担心[m_name]，我们会让它发挥作用。"
 # game/day38.rpy:805
 translate chinese day38_evening_choices_a672cadf:
-
     # r "It... It's not about her!"
-    r ""
-
+    r "这……这不是她的事！"
 # game/day38.rpy:806
 translate chinese day38_evening_choices_8b200bb2:
-
     # r "Not all anyway."
-    r ""
-
+    r "反正也不是全部。"
 # game/day38.rpy:807
 translate chinese day38_evening_choices_1c277469:
-
     # p "What's the matter?"
-    p ""
-
+    p "怎么了？"
 # game/day38.rpy:808
 translate chinese day38_evening_choices_9c6e8353:
-
     # r "My life is ruined!"
-    r ""
-
+    r "我的人生就毁了！"
 # game/day38.rpy:809
 translate chinese day38_evening_choices_5f815775:
-
     # p "What do you mean?"
-    p ""
-
+    p "你是什么意思？"
 # game/day38.rpy:812
 translate chinese day38_evening_choices_5f96ce5e:
-
     # "{i}Your sister violently disentangles from your embrace and throws a silver strip towards you."
-    ""
-
+    "{i}你的妹妹猛烈地挣脱你的怀抱，并向你扔出一条银条。"
 # game/day38.rpy:814
 translate chinese day38_evening_choices_abc22a6d:
-
     # "{i}[r_name] violently disentangles from your embrace and throws a silver strip towards you."
-    ""
-
+    "{i}[r_name]猛烈地挣脱你的怀抱，并向你扔出一条银条。"
 # game/day38.rpy:815
 translate chinese day38_evening_choices_0fb061a9:
-
     # r "I've forgot to take these!"
-    r ""
-
+    r "我忘了拿这些！"
 # game/day38.rpy:816
 translate chinese day38_evening_choices_6b574316:
-
     # r "For all we know I could be pregnant right now... from you!"
-    r ""
-
+    r "据我们所知，我现在可能怀孕了……来自你！"
 # game/day38.rpy:818
 translate chinese day38_evening_choices_71afb2ba:
-
     # p "{i}(I'm having a strong sense of deja-vu here.)"
-    p ""
-
+    p "{i}(这里有一种强烈的似曾相识的感觉。)"
 # game/day38.rpy:824
 translate chinese day38_evening_choices_a54b1232:
-
     # p "That's incredible!"
-    p ""
-
+    p "那真是难以置信！"
 # game/day38.rpy:826
 translate chinese day38_evening_choices_19fcb7b1:
-
     # r "What?"
-    r ""
-
+    r "什么？"
 # game/day38.rpy:827
 translate chinese day38_evening_choices_711a40e2:
-
     # p "You're treating this as bad news, but it isn't."
-    p ""
-
+    p "你认为这是坏消息，但事实并非如此。"
 # game/day38.rpy:828
 translate chinese day38_evening_choices_c8dbc8fc:
-
     # r "It isn't?"
-    r ""
-
+    r "不是吗？"
 # game/day38.rpy:829
 translate chinese day38_evening_choices_891dcd68:
-
     # p "Granted, it's a little soon, but secretly it's what I always wanted for me and you."
-    p ""
-
+    p "当然，这有点快了，但私下里，这是我和你一直想要的。"
 # game/day38.rpy:830
 translate chinese day38_evening_choices_0ddbdce1:
-
     # r "Really?"
-    r ""
-
+    r "真的吗？"
 # game/day38.rpy:831
 translate chinese day38_evening_choices_dfe3909c:
-
     # p "Yes, really."
-    p ""
-
+    p "对真的。"
 # game/day38.rpy:832
 translate chinese day38_evening_choices_1d67f100:
-
     # r "But we're both so young!"
-    r ""
-
+    r "但我们都那么年轻！"
 # game/day38.rpy:833
 translate chinese day38_evening_choices_b8835f56:
-
     # p "We are."
-    p ""
-
+    p "我们是。"
 # game/day38.rpy:834
 translate chinese day38_evening_choices_f6bdf149:
-
     # p "I know it's soon, but we should embrace this, don't turn this into to something terrible."
-    p ""
-
+    p "我知道很快，但我们应该接受这一点，不要把它变成可怕的事情。"
 # game/day38.rpy:836
 translate chinese day38_evening_choices_a3b5b51d:
-
     # r "But I'll be getting large and fat and..."
-    r ""
-
+    r "但我会变得又大又胖......"
 # game/day38.rpy:837
 translate chinese day38_evening_choices_8556d01c:
-
     # p "Nonsense, that baby-bump will look absolutely cute on you."
-    p ""
-
+    p "废话，那个婴儿肚在你身上看起来绝对是可爱的。"
 # game/day38.rpy:839
 translate chinese day38_evening_choices_40a00227:
-
     # r "[p_name], this isn't a joke!"
-    r ""
-
+    r "[p_name]，这不是玩笑！"
 # game/day38.rpy:840
 translate chinese day38_evening_choices_76940f90:
-
     # p "I'm not joking."
-    p ""
-
+    p "我不是在开玩笑。"
 # game/day38.rpy:841
 translate chinese day38_evening_choices_33ec0d4c:
-
     # r "You're not?"
-    r ""
-
+    r "你不？"
 # game/day38.rpy:842
 translate chinese day38_evening_choices_a3d77647:
-
     # p "No, of course not, this is something serious."
-    p ""
-
+    p "不，当然不是，这是很严重的事情。"
 # game/day38.rpy:843
 translate chinese day38_evening_choices_ce4aa489:
-
     # p "It might be scary and a whole lot of responsibility, but we'll prepare ourselves and make it through, I'm sure of it."
-    p ""
-
+    p "这可能很可怕，而且责任很大，但我们会做好准备并度过难关，我确信这一点。"
 # game/day38.rpy:845
 translate chinese day38_evening_choices_958a88e5:
-
     # r "Really..."
-    r ""
-
+    r "真的..."
 # game/day38.rpy:846
 translate chinese day38_evening_choices_4f83b0bd:
-
     # r "But me... a mother... I'm so young..."
-    r ""
-
+    r "但我……一个母亲……我还那么年轻……"
 # game/day38.rpy:847
 translate chinese day38_evening_choices_74c2dae0:
-
     # p "You're perfect, [r_name], you'll always be perfect."
-    p ""
-
+    p "你很完美，[r_name]，你永远都是完美的。"
 # game/day38.rpy:850
 translate chinese day38_evening_choices_0376f80f:
-
     # r "[m_name]! She'll be furious!"
-    r ""
-
+    r "[m_name]！她会生气的！"
 # game/day38.rpy:851
 translate chinese day38_evening_choices_0fc7f492:
-
     # r "And the others, they'll know too!"
-    r ""
-
+    r "至于其他人，他们也会知道的！"
 # game/day38.rpy:853
 translate chinese day38_evening_choices_56ef099d:
-
     # r "The others! They'll notice!"
-    r ""
-
+    r "其他！他们会注意到的！"
 # game/day38.rpy:854
 translate chinese day38_evening_choices_8ecb9d0b:
-
     # r "Oh [p_name], what have we done?!"
-    r ""
-
+    r "哦[p_name]，我们做了什么？！"
 # game/day38.rpy:855
 translate chinese day38_evening_choices_652863ab:
-
     # p "Don't panic, the others will just have to accept it."
-    p ""
-
+    p "不要惊慌，其他人只能接受。"
 # game/day38.rpy:856
 translate chinese day38_evening_choices_d77a60a5:
-
     # r "They won't, I'm sure of it!"
-    r ""
-
+    r "他们不会的，我确信这一点！"
 # game/day38.rpy:858
 translate chinese day38_evening_choices_986568d0:
-
     # r "Especially after today, what happened with [m_name] and the talk she wants with all of us tomorrow, it's going to be horrible."
-    r ""
-
+    r "尤其是在今天之后，[m_name] 发生的事情以及她明天想要与我们所有人进行的谈话，这将是可怕的。"
 # game/day38.rpy:859
 translate chinese day38_evening_choices_706dd92c:
-
     # p "It might."
-    p ""
-
+    p "它可能。"
 # game/day38.rpy:861
 translate chinese day38_evening_choices_778f4bbd:
-
     # p "{i}(Fuck! That talk is going to be a massacre...)"
-    p ""
-
+    p "{i}(操！这简直就是一场屠杀啊……)"
 # game/day38.rpy:862
 translate chinese day38_evening_choices_3a274ce7:
-
     # p "We'll tell them when we're ready and they'll just have to deal with it."
-    p ""
-
+    p "当我们准备好时我们会告诉他们，他们只需要处理它。"
 # game/day38.rpy:863
 translate chinese day38_evening_choices_fd801408:
-
     # p "Trust me, I'll protect you, whatever it takes."
-    p ""
-
+    p "相信我，我会保护你，无论付出什么代价。"
 # game/day38.rpy:865
 translate chinese day38_evening_choices_679408b0:
-
     # r "I'm sure you will, [p_name], that's why I love you so much."
-    r ""
-
+    r "我相信你会的，[p_name]，这就是我如此爱你的原因。"
 # game/day38.rpy:866
 translate chinese day38_evening_choices_f31df6e2:
-
     # r "We can do this."
-    r ""
-
+    r "我们做得到。"
 # game/day38.rpy:867
 translate chinese day38_evening_choices_aa33f6fd:
-
     # p "Together."
-    p ""
-
+    p "一起。"
 # game/day38.rpy:868
 translate chinese day38_evening_choices_2aecdd38:
-
     # r "Together."
-    r ""
-
+    r "一起。"
 # game/day38.rpy:870
 translate chinese day38_evening_choices_beba2e91:
-
     # p "Did you forget to take a lot?"
-    p ""
-
+    p "你是不是忘记带很多东西了？"
 # game/day38.rpy:871
 translate chinese day38_evening_choices_319a2597:
-
     # r "No, just a couple."
-    r ""
-
+    r "不，只是一对。"
 # game/day38.rpy:872
 translate chinese day38_evening_choices_16678616:
-
     # p "Don't worry, I think you can just take the ones you've forgotten."
-    p ""
-
+    p "别担心，我想你可以拿走你忘记的那些。"
 # game/day38.rpy:873
 translate chinese day38_evening_choices_7a82a633:
-
     # p "We'll call the doctor tomorrow for advice."
-    p ""
-
+    p "我们明天打电话给医生寻求建议。"
 # game/day38.rpy:874
 translate chinese day38_evening_choices_5ea4d842:
-
     # p "Don't worry about it, we can do this."
-    p ""
-
+    p "别担心，我们能做到。"
 # game/day38.rpy:876
 translate chinese day38_evening_choices_7fc01489:
-
     # r "Thanks [p_name], for being there for me."
-    r ""
-
+    r "谢谢[p_name]，你一直在我身边。"
 # game/day38.rpy:877
 translate chinese day38_evening_choices_02aaeb57:
-
     # p "Of course I am."
-    p ""
-
+    p "我当然是。"
 # game/day38.rpy:880
 translate chinese day38_evening_choices_44157710:
-
     # r "Loads..."
-    r ""
-
+    r "嗯..."
 # game/day38.rpy:881
 translate chinese day38_evening_choices_974638b6:
-
     # r "It's all so horrible!"
-    r ""
-
+    r "这一切都是那么可怕！"
 # game/day38.rpy:882
 translate chinese day38_evening_choices_49c1ef63:
-
     # r "Why did she have to find out?!"
-    r ""
-
+    r "为什么她一定要找出来？！"
 # game/day38.rpy:883
 translate chinese day38_evening_choices_307052a4:
-
     # p "We took a risk."
-    p ""
-
+    p "我们冒险了。"
 # game/day38.rpy:884
 translate chinese day38_evening_choices_adf8aec9:
-
     # r "I shouldn't have lured you to that tree."
-    r ""
-
+    r "我不应该引诱你到那棵树上。"
 # game/day38.rpy:885
 translate chinese day38_evening_choices_cd6e0f9a:
-
     # p "I let myself be lured, don't blame yourself."
-    p ""
-
+    p "我让自己被引诱了，不要责怪自己。"
 # game/day38.rpy:886
 translate chinese day38_evening_choices_d91eae61:
-
     # r "I want a hug!"
-    r ""
-
+    r "我想要一个拥抱！"
 # game/day38.rpy:888
 translate chinese day38_evening_choices_e868e07a_1:
-
     # p "Don't worry about [m_name], we'll make it work."
-    p ""
-
+    p "不用担心[m_name]，我们会让它发挥作用。"
 # game/day38.rpy:889
 translate chinese day38_evening_choices_36e294bb:
-
     # r "If you say so."
-    r ""
-
+    r "如果你这么说的话。"
 # game/day38.rpy:890
 translate chinese day38_evening_choices_2d7e1879:
-
     # r "Just hold me."
-    r ""
-
+    r "抱住我就行。"
 # game/day38.rpy:892
 translate chinese day38_evening_choices_d1deb656:
-
     # r "I'm super-tired."
-    r ""
-
+    r "我超级累了。"
 # game/day38.rpy:893
 translate chinese day38_evening_choices_4aced91b:
-
     # r "And I have that stupid appointment with Mrs. Steel tomorrow."
-    r ""
-
+    r "明天我和斯蒂尔夫人有个愚蠢的约会。"
 # game/day38.rpy:894
 translate chinese day38_evening_choices_eb1708d3:
-
     # r "Could you just hold me?"
-    r ""
-
+    r "你能抱着我吗？"
 # game/day38.rpy:895
 translate chinese day38_evening_choices_05224883:
-
     # p "Sure."
-    p ""
-
+    p "当然。"
 # game/day38.rpy:896
 translate chinese day38_evening_choices_7b5a8195:
-
     # r "I'd like that."
-    r ""
-
+    r "我想要那样。"
 # game/day38.rpy:899
 translate chinese day38_evening_choices_e3be9052:
-
     # "{i}[r_name] suddenly feels so frail when you hold her in your arms."
-    ""
-
+    "{i}[r_name]当你把她抱在怀里时，突然感觉好脆弱。"
 # game/day38.rpy:901
 translate chinese day38_evening_choices_c665a2a0:
-
     # "{i}Her small body is wracked by sobs for a while, but she seems to calm down eventually, helped by the stroking of her soft skin."
-    ""
-
+    "{i}她小小的身体因抽泣而痛苦了一段时间，但在柔软的肌肤的抚摸下，她似乎最终平静下来。"
 # game/day38.rpy:903
 translate chinese day38_evening_choices_c665a2a0_1:
-
     # "{i}Her small body is wracked by sobs for a while, but she seems to calm down eventually, helped by the stroking of her soft skin."
-    ""
-
+    "{i}她小小的身体因抽泣而痛苦了一段时间，但在柔软的肌肤的抚摸下，她似乎最终平静下来。"
 # game/day38.rpy:904
 translate chinese day38_evening_choices_116deaa2:
-
     # "{i}Eventually, you both fall asleep."
-    ""
-
+    "{i}最后，你们都睡着了。"
 # game/day38.rpy:907
 translate chinese day38_evening_choices_0a71f8ce:
-
     # "{i}You hold [r_name], her petite body feeling frail in your arms, while stroking her soft skin."
-    ""
-
+    "{i}你抱着[r_name]，她娇小的身体在你的怀里感觉脆弱，同时抚摸着她柔软的皮肤。"
 # game/day38.rpy:909
 translate chinese day38_evening_choices_815d6fb3:
-
     # "{i}You hold [r_name], her petite body feeling frail in your arms, while stroking her soft skin and fall asleep."
-    ""
-
+    "{i}你抱着[r_name]，她娇小的身体在你的怀里感觉脆弱，抚摸着她柔软的肌肤，睡着了。"
 # game/day38.rpy:914
 translate chinese day38_evening_choices_39f66aaf:
-
     # r "Could you tell me more about Miley and Sabine, just to take my mind off things?"
-    r ""
-
+    r "你能告诉我更多关于麦莉和萨宾的事吗？这样我就可以转移注意力了？"
 # game/day38.rpy:915
 translate chinese day38_evening_choices_d8a3ffd9:
-
     # p "Of course."
-    p ""
-
+    p "当然。"
 # game/day38.rpy:917
 translate chinese day38_evening_choices_2f0a6f6e:
-
     # r "You have to tell me what happened with Miley and Sabine, you promised!"
-    r ""
-
+    r "你必须告诉我麦莉和萨宾发生了什么事，你答应过的！"
 # game/day38.rpy:918
 translate chinese day38_evening_choices_2b017c95:
-
     # p "Did I?"
-    p ""
-
+    p "我有吗？"
 # game/day38.rpy:919
 translate chinese day38_evening_choices_9b8a1718:
-
     # r "I don't know, but I'm curious."
-    r ""
-
+    r "我不知道，但我很好奇。"
 # game/day38.rpy:923
 translate chinese day38_evening_choices_d47c413d:
-
     # r "Damn."
-    r ""
-
+    r "该死。"
 # game/day38.rpy:924
 translate chinese day38_evening_choices_90393156:
-
     # r "And was she happy with the arrangement?"
-    r ""
-
+    r "她对这个安排满意吗？"
 # game/day38.rpy:925
 translate chinese day38_evening_choices_930032cd:
-
     # p "I'll tell you another time."
-    p ""
-
+    p "我下次再告诉你。"
 # game/day38.rpy:926
 translate chinese day38_evening_choices_ef29b1fe:
-
     # r "I knew you'd say that."
-    r ""
-
+    r "我就知道你会这么说。"
 # game/day38.rpy:927
 translate chinese day38_evening_choices_575c9d35:
-
     # r "I'm too sleepy anyway, but I want to know more!"
-    r ""
-
+    r "反正我太困了，但我想知道更多！"
 # game/day38.rpy:929
 translate chinese day38_evening_choices_5891fa99:
-
     # "{i}[r_name] nestles herself against you and eventually you both fall asleep."
-    ""
-
+    "{i}[r_name]依偎在你身上，最终你们都睡着了。"
 # game/day38.rpy:932
 translate chinese day38_evening_choices_64075f25:
-
     # "{i}[r_name] sighs and holds you close as you fall asleep together."
-    ""
-
+    "{i}[r_name]叹了口气，抱紧了你们，一起入睡。"
 # game/day38.rpy:937
 translate chinese day38_evening_choices_b39fb4a3:
-
     # "{i}As you fall asleep your mind wanders and settles once again on the image of Miley and Sabine..."
-    ""
-
+    "{i}当你入睡时，你的思绪又飘忽不定，又停留在麦莉和萨宾的形象上……"
 # game/day38.rpy:945
 translate chinese day38_discreet_f87db879:
-
     # ad "As soon as the mistress is ready for you, a door will open."
-    ad ""
-
+    ad "一旦女主人准备好迎接你，门就会打开。"
 # game/day38.rpy:947
 translate chinese day38_discreet_e2739330:
-
     # p "{i}(Hospital clothes?!)"
-    p ""
-
+    p "{i}(医院的衣服？！)"
 # game/day38.rpy:948
 translate chinese day38_discreet_b9fa7ccd:
-
     # p "{i}(They're not going to use scalpels on me or anything?)"
-    p ""
-
+    p "{i}(他们不会用手术刀对我什么的吧？)"
 # game/day38.rpy:949
 translate chinese day38_discreet_ca1d7264:
-
     # p "{i}(I'd really like to keep all my appendages.)"
-    p ""
-
+    p "{i}(我真的很想保留我所有的附属物。)"
 # game/day38.rpy:950
 translate chinese day38_discreet_dc85fa22:
-
     # "{i}A door opens and you hesitantly walk towards it."
-    ""
-
+    "{i}一扇门打开，你犹豫地走向它。"
 # game/day38.rpy:952
 translate chinese day38_discreet_06e98fb4:
-
     # p "{i}(A hospital bed... Great...)"
-    p ""
-
+    p "{i}(医院的病床……太好了……)"
 # game/day38.rpy:953
 translate chinese day38_discreet_7fb03836:
-
     # p "{i}(Guess I'll lie down, maybe a kind nurse will want to sit on my cock.)"
-    p ""
-
+    p "{i}(我想我会躺下，也许一个好心的护士会想坐在我的鸡巴上。)"
 # game/day38.rpy:954
 translate chinese day38_discreet_8993627c:
-
     # "{i}The hospital bed is actually pretty comfortable, so you rest until the door opens again after a couple of minutes."
-    ""
-
+    "{i}医院的床其实很舒服，所以你休息一下，直到几分钟后门再次打开。"
 # game/day38.rpy:959
 translate chinese day38_discreet_6ec59400:
-
     # ad "Hello [p_name], it's time for your medicine."
-    ad ""
-
+    ad "你好[p_name]，该吃药了。"
 # game/day38.rpy:960
 translate chinese day38_discreet_91c72512:
-
     # p "{i}(That syringe isn't going anywhere near me!)"
-    p ""
-
+    p "{i}(那个注射器不会靠近我！)"
 # game/day38.rpy:962
 translate chinese day38_discreet_205728e8:
-
     # "{i}Adriana throws the syringe away while she walks towards the bed."
-    ""
-
+    "{i}阿德里安娜朝床边走去，扔掉了注射器。"
 # game/day38.rpy:963
 translate chinese day38_discreet_d9d63a4e:
-
     # ad "Your treatment has proven difficult, so I'm going to perform some experimental therapy on you."
-    ad ""
-
+    ad "事实证明你的治疗很困难，所以我将对你进行一些实验性治疗。"
 # game/day38.rpy:964
 translate chinese day38_discreet_b931f23c:
-
     # p "{i}(I can already guess what's about to happen...)"
-    p ""
-
+    p "{i}(我已经能猜到接下来会发生什么了……)"
 # game/day38.rpy:966
 translate chinese day38_discreet_f6c70ba1:
-
     # "{i}Nurse Adriana swiftly removes your clothing and looks approvingly at your naked body."
-    ""
-
+    "{i}护士阿德里安娜迅速脱掉你的衣服，赞许地看着你赤裸的身体。"
 # game/day38.rpy:967
 translate chinese day38_discreet_bbf148bb:
-
     # ad "I see everything is still working perfectly."
-    ad ""
-
+    ad "我看到一切仍然运行良好。"
 # game/day38.rpy:968
 translate chinese day38_discreet_07972686:
-
     # ad "All the nurses are pleasantly surprised by how easily you can maintain an erection."
-    ad ""
-
+    ad "所有护士都对你能如此轻松地保持勃起感到惊喜。"
 # game/day38.rpy:969
 translate chinese day38_discreet_8d65f67d:
-
     # ad "Now I'm going to start the treatment."
-    ad ""
-
+    ad "现在我要开始治疗了。"
 # game/day38.rpy:970
 translate chinese day38_discreet_3b6f8983:
-
     # ad "I'll attempt to remove the toxins from your body via the penis."
-    ad ""
-
+    ad "我会尝试通过阴茎清除你体内的毒素。"
 # game/day38.rpy:971
 translate chinese day38_discreet_d65aa968:
-
     # p "{i}(What a great day for medical science!)"
-    p ""
-
+    p "{i}(对于医学来说真是美好的一天！)"
 # game/day38.rpy:973
 translate chinese day38_discreet_fc44ff47:
-
     # ad "You have such a large one."
-    ad ""
-
+    ad "你有这么大的一个。"
 # game/day38.rpy:974
 translate chinese day38_discreet_a844d86b:
-
     # ad "I'm going to enjoy this."
-    ad ""
-
+    ad "我会很享受这个。"
 # game/day38.rpy:975
 translate chinese day38_discreet_7143aee5:
-
     # ad "If you feel you need to release something, just let it all go."
-    ad ""
-
+    ad "如果你觉得需要释放某些东西，那就全部放手吧。"
 # game/day38.rpy:976
 translate chinese day38_discreet_be0543be:
-
     # ad "I'm sure you'll feel much better afterwards."
-    ad ""
-
+    ad "我相信之后你会感觉好多了。"
 # game/day38.rpy:977
 translate chinese day38_discreet_5ea643c6:
-
     # p "{i}(Adriana has been watching way too much hospital porn.)"
-    p ""
-
+    p "{i}(阿德里安娜看太多医院色情片了。)"
 # game/day38.rpy:979
 translate chinese day38_discreet_fb9665b2:
-
     # "{i}Any thoughts about Adriana's porno viewing habits are cleared in an instant as she takes one half of your cock inside her mouth."
-    ""
-
+    "{i}当阿德里安娜将你的阴茎的一半放入嘴里时，任何关于阿德里安娜观看色情片的习惯的想法都瞬间消失了。"
 # game/day38.rpy:980
 translate chinese day38_discreet_6f01ff8b:
-
     # "{i}Skilled cocksucker that she is, her tongue is everywhere at once, treating you with warm, wet care."
-    ""
-
+    "{i}她真是个口交高手，她的舌头一下子就无处不在，给你温暖、湿润的呵护。"
 # game/day38.rpy:982
 translate chinese day38_discreet_641a59ff:
-
     # p "Oh, Adriana!"
-    p ""
-
+    p "哦，阿德里安娜！"
 # game/day38.rpy:983
 translate chinese day38_discreet_f8a7cd30:
-
     # ad "The treatment is working, but we have to speed things up!"
-    ad ""
-
+    ad "治疗有效，但我们必须加快速度！"
 # game/day38.rpy:985
-translate chinese day38_discreet_07abb108:
-
-    # "{i}As your cock leaves her mouth, a trail of saliva still connects it to her mouth and she squats and lowers herself until the tip of your cock pushes against her moist entrance"
-    ""
-
+translate chinese day38_discreet_c399d218:
+    # "{i}As your cock leaves her mouth, a trail of saliva still connects it to her mouth and she squats and lowers herself until the tip of your cock pushes against her moist entrance."
+    "{i}当你的鸡巴离开她的嘴时，一缕唾液仍然将它连接到她的嘴上，她蹲下并降低自己，直到你的鸡巴尖端顶住她潮湿的入口。"
 # game/day38.rpy:986
 translate chinese day38_discreet_01c90a31:
-
     # ad "Just lay still and let me heal you."
-    ad ""
-
+    ad "静静地躺着，让我治愈你。"
 # game/day38.rpy:987
 translate chinese day38_discreet_82f08a99:
-
     # p "{i}(But all those toxins entering her body!)"
-    p ""
-
+    p "{i}(但是那些毒素都进入了她的身体！)"
 # game/day38.rpy:988
 translate chinese day38_discreet_8b866336:
-
     # p "{i}(To hell with roleplay, there's Adriana to fuck!)"
-    p ""
-
+    p "{i}(让角色扮演见鬼去吧，还有阿德里安娜要操！)"
 # game/day38.rpy:990
 translate chinese day38_discreet_45afcff2:
-
     # "{i}After your dick penetrates her, Adriana begins to ride you with powerful strokes."
-    ""
-
+    "{i}当你的鸡巴插入她体内后，阿德里安娜开始用强力的抚摸来骑乘你。"
 # game/day38.rpy:991
 translate chinese day38_discreet_89dc0363:
-
     # p "Fuck!"
-    p ""
-
+    p "他妈的！"
 # game/day38.rpy:992
 translate chinese day38_discreet_6edc7e4a:
-
     # ad "Yes, [p_name], do you like it?"
-    ad ""
-
+    ad "是的，[p_name]，你喜欢吗？"
 # game/day38.rpy:994
 translate chinese day38_discreet_7ea4fcb5:
-
     # "{i}Just when you think this is going to be one of those thoroughly enjoyable, endless fucks, Adriana changes her thrusts by twisting her hips at the last moment."
-    ""
-
+    "{i}正当你认为这将是一场彻底享受、无尽的性交时，阿德里安娜在最后一刻通过扭转臀部改变了她的推力。"
 # game/day38.rpy:995
 translate chinese day38_discreet_1b228253:
-
     # p "F-f-uuuck!"
-    p ""
-
+    p "呸呸呸！"
 # game/day38.rpy:996
 translate chinese day38_discreet_fcd84b68:
-
     # ad "Let it all out!"
-    ad ""
-
+    ad "全部释放出来！"
 # game/day38.rpy:997
 translate chinese day38_discreet_1c150819:
-
     # ad "Cum for me, [p_name]!"
-    ad ""
-
+    ad "为我射精，[p_name]！"
 # game/day38.rpy:998
 translate chinese day38_discreet_91870600:
-
     # "{i}Usually, you're very much in control, but Adriana is fucking you in such a way that an orgasm is inevitable."
-    ""
-
+    "{i}通常情况下，你的控制力很强，但阿德里安娜以一种不可避免的高潮方式操你。"
 # game/day38.rpy:1000
 translate chinese day38_discreet_4e0d143e:
-
     # "{i}The woman continues to ride you while your seed erupts from your cock in large quantities."
-    ""
-
+    "{i}当你的精液大量从你的阴茎中喷出时，女人继续骑着你。"
 # game/day38.rpy:1001
 translate chinese day38_discreet_ac13e510:
-
     # ad "That's it, right there!"
-    ad ""
-
+    ad "就是这样，就在那里！"
 # game/day38.rpy:1004
 translate chinese day38_discreet_37793e87:
-
     # "{i}When Adriana lets your member slip out of her she remains seated upon you and grins."
-    ""
-
+    "{i}当阿德里安娜让你的阴茎从她体内滑落时，她仍然坐在你身上并咧着嘴笑。"
 # game/day38.rpy:1005
 translate chinese day38_discreet_5dfbf835:
-
     # ad "I think that was everything."
-    ad ""
-
+    ad "我想这就是一切。"
 # game/day38.rpy:1011
 translate chinese day38_discreet_42dcba82:
-
     # "{i}You're about to wallow in the post-coital glory of the quickie Adriana just bestowed upon you when the door is slammed open."
-    ""
-
+    "{i}当你正要沉浸在阿德里安娜刚刚赐予你的性交后的荣耀中时，门猛地打开了。"
 # game/day38.rpy:1017
 translate chinese day38_discreet_c801fe47:
-
     # m "Adriana, what is the meaning of this?!"
-    m ""
-
+    m "阿德里安娜，这是什么意思？！"
 # game/day38.rpy:1018
 translate chinese day38_discreet_edb0bfe4:
-
     # ad "I just thought, mistress..."
-    ad ""
-
+    ad "我只是想，女主人……"
 # game/day38.rpy:1019
 translate chinese day38_discreet_8037f0c5:
-
     # m "You just thought you could fuck this patient, Adriana?"
-    m ""
-
+    m "你只是以为你可以操这个病人，阿德里安娜？"
 # game/day38.rpy:1020
 translate chinese day38_discreet_4646392f:
-
     # m "Are you a whore, Adriana?"
-    m ""
-
+    m "阿德里安娜，你是妓女吗？"
 # game/day38.rpy:1021
 translate chinese day38_discreet_1f8d8427:
-
     # ad "No, it's a special kind of treatment!"
-    ad ""
-
+    ad "不，这是一种特殊的治疗！"
 # game/day38.rpy:1022
 translate chinese day38_discreet_a1f37231:
-
     # m "You are a whore, Adriana, a filthy whore."
-    m ""
-
+    m "你是个妓女，阿德里安娜，一个肮脏的妓女。"
 # game/day38.rpy:1023
 translate chinese day38_discreet_988727ba:
-
     # ad "Yes, mistress."
-    ad ""
-
+    ad "是的，女主人。"
 # game/day38.rpy:1024
 translate chinese day38_discreet_b41a1e55:
-
     # m "You need to be cleansed, whore."
-    m ""
-
+    m "你需要被净化，妓女。"
 # game/day38.rpy:1025
 translate chinese day38_discreet_37f8657b:
-
     # m "Get the tools."
-    m ""
-
+    m "获取工具。"
 # game/day38.rpy:1027
 translate chinese day38_discreet_0bef66b6:
-
     # ad "Please mistress, not the tools!"
-    ad ""
-
+    ad "请主人，不要工具！"
 # game/day38.rpy:1028
 translate chinese day38_discreet_862cb32f:
-
     # ad "It won't happen again, I promise!"
-    ad ""
-
+    ad "这样的事不会再发生了，我保证！"
 # game/day38.rpy:1029
 translate chinese day38_discreet_a55093cc:
-
     # m "Get. The. Tools."
-    m ""
-
+    m "得到。这。工具。"
 # game/day38.rpy:1030
 translate chinese day38_discreet_988727ba_1:
-
     # ad "Yes, mistress."
-    ad ""
-
+    ad "是的，女主人。"
 # game/day38.rpy:1032
 translate chinese day38_discreet_e550175d:
-
     # "{i}Adriana hastily leaves the room, your cum trailing down her inner thigh."
-    ""
-
+    "{i}阿德里安娜匆匆离开房间，你的精液顺着她的大腿内侧流下来。"
 # game/day38.rpy:1033
 translate chinese day38_discreet_da0d3178:
-
     # m "You're going to assist me."
-    m ""
-
+    m "你要帮助我。"
 # game/day38.rpy:1034
 translate chinese day38_discreet_7c35f5be:
-
     # m "We have to clean her thoroughly."
-    m ""
-
+    m "我们必须彻底清洁她。"
 # game/day38.rpy:1035
 translate chinese day38_discreet_7dd516fa:
-
     # p "{i}(Clean her? Are we going to give her a sponge bath?)"
-    p ""
-
+    p "{i}(给她清洗？我们要给她擦浴吗？)"
 # game/day38.rpy:1037
 translate chinese day38_discreet_dd2c93d8:
-
     # "{i}The door opens again and Adriana pushes a cart with medical equipment and a bucket of water into the room."
-    ""
-
+    "{i}门再次打开，阿德里安娜推着一辆装有医疗设备和一桶水的推车进入房间。"
 # game/day38.rpy:1038
 translate chinese day38_discreet_a126fb94:
-
     # p "{i}(I guess this isn't going to be a sponge bath after all.)"
-    p ""
-
+    p "{i}(我猜这毕竟不会是海绵浴。)"
 # game/day38.rpy:1039
 translate chinese day38_discreet_56c92175:
-
     # m "Lie down, whore."
-    m ""
-
+    m "躺下吧，妓女。"
 # game/day38.rpy:1041
 translate chinese day38_discreet_fcbce730:
-
     # "{i}As Adriana lies down she spreads her legs, giving you a good look at her pussy."
-    ""
-
+    "{i} 当阿德里安娜躺下时，她张开双腿，让你仔细看看她的阴户。"
 # game/day38.rpy:1042
 translate chinese day38_discreet_93e4ef90:
-
     # "{i}[m_name] fills a bulb with water from the bucket and looks at you."
-    ""
-
+    "{i}[m_name]从桶里把水装满灯泡，然后看着你。"
 # game/day38.rpy:1043
 translate chinese day38_discreet_81e08af8:
-
     # m "Restrain her."
-    m ""
-
+    m "约束她。"
 # game/day38.rpy:1044
 translate chinese day38_discreet_929db1c0:
-
     # ad "Please, mistress, I'll be good, I promise."
-    ad ""
-
+    ad "拜托，夫人，我会乖乖的，我保证。"
 # game/day38.rpy:1045
 translate chinese day38_discreet_92e4efea:
-
     # m "Silence."
-    m ""
-
+    m "安静。"
 # game/day38.rpy:1046
 translate chinese day38_discreet_8b73407d:
-
     # m "I'm going to clean that dirty cunt of yours first."
-    m ""
-
+    m "我要先把你那肮脏的阴户清理干净。"
 # game/day38.rpy:1047
 translate chinese day38_discreet_d3ddf831:
-
     # m "It's full of cum, we can't have that."
-    m ""
-
+    m "里面充满了精液，我们不能吃。"
 # game/day38.rpy:1048
 translate chinese day38_discreet_7a2c985f:
-
     # m "Restrain her, [p_name]."
-    m ""
-
+    m "制服她，[p_name]。"
 # game/day38.rpy:1051
 translate chinese day38_discreet_ab8751dc:
-
     # "{i}While you hold her down, your mother pushes the bulb's nozzle inside Adriana's pussy and squeezes."
-    ""
-
+    "{i}当你按住她时，你的母亲将灯泡的喷嘴推入阿德里安娜的阴户并挤压。"
 # game/day38.rpy:1053
 translate chinese day38_discreet_c3832874:
-
     # "{i}While you hold her down, the older woman pushes the bulb's nozzle inside Adriana's pussy and squeezes."
-    ""
-
+    "{i}当你按住她时，年长的女人将灯泡的喷嘴推入阿德里安娜的阴户并挤压。"
 # game/day38.rpy:1054
 translate chinese day38_discreet_41eaf910:
-
     # ad "Aaah! No, mistress, it's too cold!"
-    ad ""
-
+    ad "啊啊！不行，小姐，太冷了！"
 # game/day38.rpy:1055
 translate chinese day38_discreet_154ba47b:
-
     # m "You'll hold it all in until I say you may release it."
-    m ""
-
+    m "你会保留这一切，直到我说你可以释放它。"
 # game/day38.rpy:1056
 translate chinese day38_discreet_c2632c85:
-
     # ad "Yes mistress."
-    ad ""
-
+    ad "是的，女主人。"
 # game/day38.rpy:1057
 translate chinese day38_discreet_8c57c5cf:
-
     # m "Why don't you treat her breasts, [p_name]?"
-    m ""
-
+    m "你为什么不治疗她的乳房，[p_name]？"
 # game/day38.rpy:1059
 translate chinese day38_discreet_28cb396f:
-
     # ad "No please, mistress, I'll lose control!"
-    ad ""
-
+    ad "不，请，小姐，我会失去控制的！"
 # game/day38.rpy:1060
 translate chinese day38_discreet_105c3769:
-
     # m "Nonsense, you like having your nipples sucked, don't you?"
-    m ""
-
+    m "胡说，你喜欢被吸乳头，不是吗？"
 # game/day38.rpy:1061
 translate chinese day38_discreet_537aef25:
-
     # m "Proceed."
-    m ""
-
+    m "继续。"
 # game/day38.rpy:1063
 translate chinese day38_discreet_90815232:
-
     # "{i}You don't hold back when you massage Adriana's breasts, your stroking and pinching of her nipples makes her moan through clenched teeth."
-    ""
-
+    "{i}你毫无保留地按摩阿德里安娜的乳房，你对她乳头的抚摸和捏捏让她咬紧牙关发出呻吟声。"
 # game/day38.rpy:1064
 translate chinese day38_discreet_ef6f8669:
-
     # m "You will keep it all in until I say so, Adriana."
-    m ""
-
+    m "在我这么说之前你要把这一切都记在心里，阿德里安娜。"
 # game/day38.rpy:1065
 translate chinese day38_discreet_8267adfa:
-
     # "{i}Every muscle in Adriana's body is taut, as she tries to hold the water inside her vagina."
-    ""
-
+    "{i}阿德里安娜身体的每一块肌肉都绷紧，因为她试图将水分保留在阴道内。"
 # game/day38.rpy:1066
 translate chinese day38_discreet_5061235d:
-
     # ad "I... I can't..."
-    ad ""
-
+    ad "我……我不能……"
 # game/day38.rpy:1067
 translate chinese day38_discreet_f7e63b8b:
-
     # ad "I..."
-    ad ""
-
+    ad "我..."
 # game/day38.rpy:1068
 translate chinese day38_discreet_bbd4b930:
-
     # "{i}[m_name] slaps Adriana's thighs and smiles in approval."
-    ""
-
+    "{i}[m_name]拍拍阿德里安娜的大腿，微笑表示赞同。"
 # game/day38.rpy:1069
 translate chinese day38_discreet_e78a7c11:
-
     # m "Release."
-    m ""
-
+    m "发布。"
 # game/day38.rpy:1071
 translate chinese day38_discreet_50853f93:
-
     # "{i}Adriana's cunt explodes in a torrent of water, mixed with remnants of your cum, it stains the bed and spatters on the floor."
-    ""
-
+    "{i}阿德里安娜的阴户在一股水流中爆炸，与你残留的精液混合在一起，弄脏了床上并溅落在地板上。"
 # game/day38.rpy:1072
 translate chinese day38_discreet_3315ba78:
-
     # "{i}The secretary closes her legs as the last of the water leaves her pussy."
-    ""
-
+    "{i}当最后一点水离开她的阴户时，秘书合上双腿。"
 # game/day38.rpy:1073
 translate chinese day38_discreet_ec3fadcc:
-
     # "{i}[m_name] signals you to stop playing with her breasts."
-    ""
-
+    "{i}[m_name] 示意你停止玩弄她的乳房。"
 # game/day38.rpy:1074
 translate chinese day38_discreet_83d132e7:
-
     # m "Turn around, Adriana."
-    m ""
-
+    m "转过身来，阿德里安娜。"
 # game/day38.rpy:1075
 translate chinese day38_discreet_da766958:
-
     # ad "I'm clean mistress, there's no need, I beg you!"
-    ad ""
-
+    ad "我是干净的主子，不用了，求求你了！"
 # game/day38.rpy:1076
 translate chinese day38_discreet_457243fc:
-
     # m "Are you really, Adriana?"
-    m ""
-
+    m "你真的是吗，阿德里安娜？"
 # game/day38.rpy:1077
 translate chinese day38_discreet_b9f15a40:
-
     # m "You're still unclean."
-    m ""
-
+    m "你还是不干净。"
 # game/day38.rpy:1078
 translate chinese day38_discreet_40cc8147:
-
     # ad "But my ass wasn't defiled, mistress!"
-    ad ""
-
+    ad "但我的屁股没有被玷污，女主人！"
 # game/day38.rpy:1080
 translate chinese day38_discreet_1ca882fe:
-
     # m "Silence!"
-    m ""
-
+    m "安静！"
 # game/day38.rpy:1081
 translate chinese day38_discreet_3ffa46f7:
-
     # m "What do you think, [p_name]?"
-    m ""
-
+    m "你觉得怎么样，[p_name]？"
 # game/day38.rpy:1086
 translate chinese day38_discreet_a0139817:
-
     # m "We will clean your other hole, Adriana, no matter what."
-    m ""
-
+    m "无论如何，我们都会清理你的另一个洞，阿德里安娜。"
 # game/day38.rpy:1088
 translate chinese day38_discreet_1798d6aa:
-
     # "{i}The older woman prepares everything for the second round and hands you a tube."
-    ""
-
+    "{i}年长的女士准备好第二轮的一切，并递给你一根管子。"
 # game/day38.rpy:1089
 translate chinese day38_discreet_3b39baf5:
-
     # m "This goes inside her ass."
-    m ""
-
+    m "这会进入她的屁股。"
 # game/day38.rpy:1090
 translate chinese day38_discreet_c841ecfc:
-
     # "{i}After that statement, Adriana braces herself for what's to come."
-    ""
-
+    "{i}在这句话之后，阿德里安娜为即将发生的事情做好了准备。"
 # game/day38.rpy:1091
 translate chinese day38_discreet_0ed0e5a5:
-
     # m "Come on, put it in."
-    m ""
-
+    m "来吧，放进去。"
 # game/day38.rpy:1093
 translate chinese day38_discreet_7d642c3f:
-
     # "{i}You push the nozzle against the folds of Adriana's asshole and push."
-    ""
-
+    "{i}将喷嘴推到阿德里安娜屁眼的褶皱上并用力推。"
 # game/day38.rpy:1094
 translate chinese day38_discreet_8d26cb1c:
-
     # ad "It hurts!"
-    ad ""
-
+    ad "好痛！"
 # game/day38.rpy:1095
 translate chinese day38_discreet_ae82fd83:
-
     # "{i}You're pretty sure it doesn't, because Adriana wears a delirious smile while the nozzle is planted firmly into her ass."
-    ""
-
+    "{i}你很确定它不会，因为当喷嘴牢牢地插进她的屁股时，阿德里安娜脸上挂着疯狂的微笑。"
 # game/day38.rpy:1096
 translate chinese day38_discreet_8610c363:
-
     # m "Be sure to hold it firmly inside her ass, we don't want to make a mess."
-    m ""
-
+    m "一定要把它牢牢地固定在她的屁股里，我们不想弄乱。"
 # game/day38.rpy:1097
 translate chinese day38_discreet_22ef8796:
-
     # p "{i}(Not yet anyway.)"
-    p ""
-
+    p "{i}(反正还没有。)"
 # game/day38.rpy:1099
 translate chinese day38_discreet_e68207fc:
-
     # "{i}[m_name] keeps pumping water inside the other woman's ass."
-    ""
-
+    "{i}[m_name]不断地将水抽进另一个女人的屁股里。"
 # game/day38.rpy:1100
 translate chinese day38_discreet_62073953:
-
     # "{i}The secretary is reduced to hoarse moans as she drools on the bedsheets."
-    ""
-
+    "{i}秘书的口水流到了床单上，发出嘶哑的呻吟声。"
 # game/day38.rpy:1101
 translate chinese day38_discreet_6eb1bd9f:
-
     # ad "I-it's t-too c-cold!"
-    ad ""
-
+    ad "我、这、太、太冷了！"
 # game/day38.rpy:1102
 translate chinese day38_discreet_28597f00:
-
     # m "What do you think, [p_name], has she had enough?"
-    m ""
-
+    m "[p_name]，你觉得她受够了吗？"
 # game/day38.rpy:1105
 translate chinese day38_discreet_8b1c58ba:
-
     # p "Yes, I think that's enough."
-    p ""
-
+    p "是的，我认为这就足够了。"
 # game/day38.rpy:1106
 translate chinese day38_discreet_df7bdd94:
-
     # m "Pull out the tube."
-    m ""
-
+    m "拉出管子。"
 # game/day38.rpy:1107
 translate chinese day38_discreet_e62923e4:
-
     # ad "Mistress... it's too much..."
-    ad ""
-
+    ad "女主……太过分了……"
 # game/day38.rpy:1108
 translate chinese day38_discreet_c060bcd1:
-
     # ad "I can't..."
-    ad ""
-
+    ad "我不能..."
 # game/day38.rpy:1109
 translate chinese day38_discreet_c6e99a9c:
-
     # m "You may relieve yourself, Adriana."
-    m ""
-
+    m "你可以放心了，阿德里安娜。"
 # game/day38.rpy:1111
 translate chinese day38_discreet_652530d3:
-
     # "{i}With a powerful scream, Adriana pushes a torrent of water out of her asshole."
-    ""
-
+    "{i}随着一声有力的尖叫，阿德里安娜从她的屁眼里推出一股水流。"
 # game/day38.rpy:1112
 translate chinese day38_discreet_b9debace:
-
     # m "That's it girl, clean yourself."
-    m ""
-
+    m "就这样了，姑娘，把自己洗干净吧。"
 # game/day38.rpy:1114
 translate chinese day38_discreet_f0f3eedb:
-
     # "{i}You're amazed at the volume that [m_name] pumped inside of her, now leaving with great force from her bowels and soaking the bed."
-    ""
-
+    "{i}你对[m_name]在她体内泵出的体积感到惊讶，现在它以巨大的力量从她的肠道中排出并浸湿了床。"
 # game/day38.rpy:1117
 translate chinese day38_discreet_379b6b3d:
-
     # p "No, I think she can take more."
-    p ""
-
+    p "不，我认为她可以承受更多。"
 # game/day38.rpy:1118
 translate chinese day38_discreet_bdf0e795:
-
     # m "That's what I thought."
-    m ""
-
+    m "我也这么想。"
 # game/day38.rpy:1119
 translate chinese day38_discreet_e62923e4_1:
-
     # ad "Mistress... it's too much..."
-    ad ""
-
+    ad "女主……太过分了……"
 # game/day38.rpy:1120
 translate chinese day38_discreet_c060bcd1_1:
-
     # ad "I can't..."
-    ad ""
-
+    ad "我不能..."
 # game/day38.rpy:1121
 translate chinese day38_discreet_a99b2a97:
-
     # m "Yes you can."
-    m ""
-
+    m "是的你可以。"
 # game/day38.rpy:1123
 translate chinese day38_discreet_08266932:
-
     # "{i}[m_name] keeps pumping methodically until Adriana's belly starts to bulge."
-    ""
-
+    "{i}[m_name] 继续有条不紊地吸乳，直到阿德里安娜的腹部开始隆起。"
 # game/day38.rpy:1124
 translate chinese day38_discreet_96a5f5ae:
-
     # m "That's it, Adriana."
-    m ""
-
+    m "就是这样，阿德里安娜。"
 # game/day38.rpy:1125
 translate chinese day38_discreet_79896ca7:
-
     # "{i}You can only stare in fascination and arousal as Adriana's belly swells to pregnant proportions."
-    ""
-
+    "{i}当阿德里安娜的肚子膨胀到怀孕的程度时，你只能着迷和兴奋地凝视着。"
 # game/day38.rpy:1126
 translate chinese day38_discreet_3175d0f0:
-
     # m "Beautiful."
-    m ""
-
+    m "美丽的。"
 # game/day38.rpy:1127
 translate chinese day38_discreet_8985fd55:
-
     # ad "I'm so full, mistress."
-    ad ""
-
+    ad "我已经吃饱了，女主人。"
 # game/day38.rpy:1128
 translate chinese day38_discreet_d1493679:
-
     # m "Yes you are."
-    m ""
-
+    m "是的，你是。"
 # game/day38.rpy:1129
 translate chinese day38_discreet_40f2b710:
-
     # m "You may slowly relieve yourself, Adriana."
-    m ""
-
+    m "你可以慢慢解解，阿德里安娜。"
 # game/day38.rpy:1131
 translate chinese day38_discreet_f8151e0b:
-
     # "{i}Letting out a big sigh, Adriana relaxes her asshole and water starts to stream out of her."
-    ""
-
+    "{i}阿德里安娜长长地叹了口气，放松了她的肛门，水开始从她体内流出。"
 # game/day38.rpy:1132
 translate chinese day38_discreet_b9debace_1:
-
     # m "That's it girl, clean yourself."
-    m ""
-
+    m "就这样了，姑娘，把自己洗干净吧。"
 # game/day38.rpy:1134
 translate chinese day38_discreet_9de0df7f:
-
     # "{i}You're amazed at the volume that [m_name] pumped inside of her, now leaving from her bowels and soaking the bed."
-    ""
-
+    "{i}你对[m_name]在她体内泵出的体积感到惊讶，现在从她的肠道中排出并浸湿了床。"
 # game/day38.rpy:1135
-translate chinese day38_discreet_ced6ccd8:
-
-    # "{i}Water starts dripping on the floor as Adrian's belly returns slowly to it's regular size."
-    ""
-
+translate chinese day38_discreet_72bd45fa:
+    # "{i}Water starts dripping on the floor as Adriana's belly returns slowly to its regular size."
+    "{i}随着阿德里安娜的腹部慢慢恢复到正常大小，水开始滴在地板上。"
 # game/day38.rpy:1137
 translate chinese day38_discreet_a3895429:
-
     # p "I think she's clean enough."
-    p ""
-
+    p "我觉得她够干净的。"
 # game/day38.rpy:1138
 translate chinese day38_discreet_cc3fff2f:
-
     # m "Well, some filth will never be washed away."
-    m ""
-
+    m "好吧，有些污秽是永远洗不掉的。"
 # game/day38.rpy:1139
 translate chinese day38_discreet_5a7b38ef:
-
     # m "Your treatment is done, Adriana."
-    m ""
-
+    m "你的治疗完成了，阿德里安娜。"
 # game/day38.rpy:1142
 translate chinese day38_discreet_5d3dafaf:
-
     # "{i}Adriana lies on the water-soaked bed, shifting her body and touching her skin."
-    ""
-
+    "{i}阿德里安娜躺在被水浸湿的床上，移动着身体，抚摸着自己的皮肤。"
 # game/day38.rpy:1143
 translate chinese day38_discreet_5ecae35d:
-
     # m "Do you feel cleansed now, whore?"
-    m ""
-
+    m "你现在感觉被净化了吗，妓女？"
 # game/day38.rpy:1144
 translate chinese day38_discreet_c967867c:
-
     # ad "Yes mistress, I'm all clean."
-    ad ""
-
+    ad "是的，女主人，我一切都干净了。"
 # game/day38.rpy:1145
 translate chinese day38_discreet_c08bc8f4:
-
     # m "Good."
-    m ""
-
+    m "好的。"
 # game/day38.rpy:1146
 translate chinese day38_discreet_52fb28b9:
-
     # m "Remember, this is what you get for fucking the patients."
-    m ""
-
+    m "记住，这就是你操病人的下场。"
 # game/day38.rpy:1147
 translate chinese day38_discreet_6efd127e:
-
     # m "Follow me, [p_name]."
-    m ""
-
+    m "跟我来，[p_name]。"
 # game/day38.rpy:1149
 translate chinese day38_discreet_56c470d7:
-
     # m "I want to talk to you after we're done."
-    m ""
-
+    m "我们结束后我想和你谈谈。"
 # game/day38.rpy:1150
 translate chinese day38_discreet_3332b2d0:
-
     # m "Meet me in the lobby."
-    m ""
-
+    m "在大厅见我。"
 # game/day38.rpy:1156
 translate chinese day38_r_bj_126a9d2d:
-
     # "{i}As [m_name] leaves, [r_name] suddenly turns towards you, a glint in her eyes."
-    ""
-
+    "{i}当[m_name]离开时，[r_name]突然转向你，眼中闪烁着光芒。"
 # game/day38.rpy:1157
 translate chinese day38_r_bj_66ac2e6d:
-
     # r "Come, quick!"
-    r ""
-
+    r "快上来！"
 # game/day38.rpy:1159
 translate chinese day38_r_bj_e3e8279e:
-
     # "{i}She grabs your hand and pulls you towards the trees."
-    ""
-
+    "{i}她抓住你的手，把你拉向树林。"
 # game/day38.rpy:1160
 translate chinese day38_r_bj_ca080571:
-
     # p "[r_name]! What are you planning on..."
-    p ""
-
+    p "[r_name]！你打算做什么..."
 # game/day38.rpy:1161
 translate chinese day38_r_bj_fae71c0d:
-
     # r "Sssh, relax, I just want to have some fun."
-    r ""
-
+    r "嘘，放松点，我只是想找点乐子。"
 # game/day38.rpy:1162
 translate chinese day38_r_bj_f644fa1e:
-
     # p "Somebody might see us!"
-    p ""
-
+    p "可能有人会看到我们！"
 # game/day38.rpy:1164
 translate chinese day38_r_bj_e44d18d2:
-
     # r "You didn't have that problem in the park, remember?"
-    r ""
-
+    r "你在公园里没有遇到这个问题，还记得吗？"
 # game/day38.rpy:1165
 translate chinese day38_r_bj_45910a3b:
-
     # p "[m_name] might come back!"
-    p ""
-
+    p "[m_name] 可能会回来！"
 # game/day38.rpy:1167
 translate chinese day38_r_bj_2c58fdd6:
-
     # "{i}[r_name] ignores you, grabs your crotch and starts rubbing your cock through the fabric of your pants."
-    ""
-
+    "{i}[r_name] 无视你，抓住你的胯部，开始通过裤子的布料摩擦你的阴茎。"
 # game/day38.rpy:1168
 translate chinese day38_r_bj_c8f4d71b:
-
     # r "Come on, I know you want to put it in my mouth."
-    r ""
-
+    r "来吧，我知道你想把它放进我嘴里。"
 # game/day38.rpy:1171
 translate chinese day38_r_bj_3bc7caff:
-
     # "{i}You stop protesting as your sister drops to her knees on the mossy ground and starts to undo the buttons of your jeans."
-    ""
-
+    "{i}当你的妹妹跪在长满青苔的地面上并开始解开你牛仔裤的纽扣时，你停止了抗议。"
 # game/day38.rpy:1173
 translate chinese day38_r_bj_aac444a8:
-
     # "{i}You stop protesting as your girlfriend drops to her knees on the mossy ground and starts to undo the buttons of your jeans."
-    ""
-
+    "{i}当你的女朋友跪在长满青苔的地面上并开始解开你牛仔裤的纽扣时，你停止了抗议。"
 # game/day38.rpy:1175
 translate chinese day38_r_bj_b1334d14:
-
     # p "What is it with you and nature that you want to do this?"
-    p ""
-
+    p "你和大自然有什么关系让你想这么做？"
 # game/day38.rpy:1176
 translate chinese day38_r_bj_cda4515e:
-
     # r "I don't know, maybe it's all the trees, it just really gets me going."
-    r ""
-
+    r "我不知道，也许是因为所有的树，它才真正让我前进。"
 # game/day38.rpy:1178
 translate chinese day38_r_bj_d38d8f08:
-
     # "{i}As the wind caresses the bare skin of your cock, [r_name] jerks it agonizingly slowly, licking the tip with her tongue, while looking at you with a devilish smile."
-    ""
-
+    "{i}当风抚摸着你鸡巴裸露的皮肤时，[r_name]缓慢地痛苦地猛烈地抽动它，用舌头舔着尖端，同时带着邪恶的微笑看着你。"
 # game/day38.rpy:1179
 translate chinese day38_r_bj_f7e202b5:
-
     # r "I guess I have to make you cum quickly."
-    r ""
-
+    r "我想我必须让你快点射精。"
 # game/day38.rpy:1180
 translate chinese day38_r_bj_e058a8c6:
-
     # r "But that's never been a problem..."
-    r ""
-
+    r "但这从来都不是问题..."
 # game/day38.rpy:1183
 translate chinese day38_r_bj_945011db:
-
     # "{i}Any thought of getting caught is gone in an instant when your sister's warm mouth wraps around the head of your cock."
-    ""
-
+    "{i}当你姐姐温暖的嘴巴包住你的鸡巴头时，任何被抓住的想法都瞬间消失了。"
 # game/day38.rpy:1185
 translate chinese day38_r_bj_8b683c3d:
-
     # "{i}Any thought of getting caught is gone in an instant when your girlfriends's warm mouth wraps around the head of your cock."
-    ""
-
+    "{i}当你女朋友温暖的嘴唇包住你的鸡巴头时，任何被抓住的想法都会瞬间消失。"
 # game/day38.rpy:1186
 translate chinese day38_r_bj_f92d8595:
-
     # "{i}Her tongue swirls over the tip and nearly makes your legs buckle."
-    ""
-
+    "{i}她的舌头在舌尖上盘旋，几乎让你的双腿弯曲。"
 # game/day38.rpy:1188
 translate chinese day38_r_bj_f9c29134:
-
     # "{i}[r_name] notices the taste of your precum and smiles as she licks it up eagerly from your glans."
-    ""
-
+    "{i}[r_name] 注意到了你的精液的味道，当她急切地从你的龟头上舔掉它时，她微笑着。"
 # game/day38.rpy:1190
 translate chinese day38_r_bj_4847ad2b:
-
     # p "Oh fuck, [r_name], that feels so good!"
-    p ""
-
+    p "哦操，[r_name]，感觉真好！"
 # game/day38.rpy:1192
 translate chinese day38_r_bj_f0e7c0bf:
-
     # "{i}Your sister takes your cock even deeper inside her mouth, gagging and slurping noises mingling with the sound of the birds and the rustling trees."
-    ""
-
+    "{i}你的妹妹将你的鸡巴更深地放入她的嘴里，呕吐声和吸食声与鸟儿和沙沙作响的树木的声音混合在一起。"
 # game/day38.rpy:1194
 translate chinese day38_r_bj_a6f36706:
-
     # "{i}Your girlfriend takes your cock even deeper inside her mouth, gagging and slurping noises mingling with the sound of the birds and the rustling trees."
-    ""
-
+    "{i}你的女朋友将你的鸡巴更深地放入她的嘴里，呕吐声和吸食声与鸟儿和沙沙作响的树木的声音混合在一起。"
 # game/day38.rpy:1198
 translate chinese day38_r_bj_23f94cf8:
-
     # m "Wha..."
-    m ""
-
+    m "什么..."
 # game/day38.rpy:1199
 translate chinese day38_r_bj_e64c90f2:
-
     # m "WHAT IS THIS?!"
-    m ""
-
+    m "这是什么？！"
 # game/day38.rpy:1200
 translate chinese day38_r_bj_2d478d4e:
-
     # p "{i}(Fuck!!! I knew this was a bad idea.)"
-    p ""
-
+    p "{i}（操！！！我知道这是个坏主意。）"
 # game/day38.rpy:1201
 translate chinese day38_r_bj_3ea2d6c2:
-
     # r "[m_name], this isn't what..."
-    r ""
-
+    r "[m_name]，这不是……"
 # game/day38.rpy:1202
 translate chinese day38_r_bj_f66effb8:
-
     # m "This isn't what it looks like?!"
-    m ""
-
+    m "这不是看上去的样子？！"
 # game/day38.rpy:1204
 translate chinese day38_r_bj_8fdc86a8:
-
     # m "Were you really going to say that?!"
-    m ""
-
+    m "你真的要这么说吗？！"
 # game/day38.rpy:1205
 translate chinese day38_r_bj_493d7907:
-
     # m "To the car, at once."
-    m ""
-
+    m "马上就到车上。"
 # game/day38.rpy:1206
 translate chinese day38_r_bj_4a3d290f:
-
     # m "I don't want to hear a word from you two on the way back, I'll deal with this later."
-    m ""
-
+    m "我不想在回来的路上听到你们两个说一句话，这件事我稍后再处理。"
 # game/day38.rpy:1208
 translate chinese day38_r_bj_8e6b2da3:
-
     # "{i}[r_name] and you exchange fearful glances and you don't dare to take her hand in yours, as [m_name] stomps through the forest, back to the car."
-    ""
-
+    "{i}[r_name]，你们交换了恐惧的眼神，却不敢握住她的手，同时[m_name]跺着脚穿过森林，回到车上。"
 # game/day38.rpy:1209
 translate chinese day38_r_bj_24f0bbf5:
-
     # "{i}When you return home, [m_name] calls [l_name] and [b_name] downstairs."
-    ""
-
+    "{i}当你回到家时，[m_name]给楼下的[l_name]和[b_name]打电话。"
 # game/day38.rpy:1211
 translate chinese day38_r_bj_a1a80cb9:
-
     # l "What's wrong, [m_name]?"
-    l ""
-
+    l "怎么了，[m_name]？"
 # game/day38.rpy:1212
 translate chinese day38_r_bj_3c8e055f:
-
     # m "I..."
-    m ""
-
+    m "我..."
 # game/day38.rpy:1213
 translate chinese day38_r_bj_d702d386:
-
     # p "{i}(Oh fuck, she's going to explode!)"
-    p ""
-
+    p "{i}(天哪，她要爆炸了！)"
 # game/day38.rpy:1214
 translate chinese day38_r_bj_558910f5:
-
     # m "No. This isn't the right moment. I'm too emotional right now."
-    m ""
-
+    m "不，现在不是合适的时机。我现在太情绪化了。"
 # game/day38.rpy:1215
 translate chinese day38_r_bj_8c54bcbf:
-
     # m "I want to have a serious talk with all of you tomorrow morning."
-    m ""
-
+    m "明天早上我想和大家认真谈谈。"
 # game/day38.rpy:1216
 translate chinese day38_r_bj_2b72ba63:
-
     # b "A talk, what about?"
-    b ""
-
+    b "谈一谈，怎么样？"
 # game/day38.rpy:1218
 translate chinese day38_r_bj_55f7bb95:
-
     # m "Certain things have come to light today and I can't speak about them just yet, but we'll have to deal with them as a family."
-    m ""
-
+    m "今天有些事情已经曝光，我现在还不能谈论它们，但我们必须作为一个家庭来处理它们。"
 # game/day38.rpy:1220
 translate chinese day38_r_bj_5194cf5d:
-
     # m "Certain things have come to light today and I can't speak about them just yet, but we'll have to deal with them."
-    m ""
-
+    m "今天有些事情已经曝光，我现在还不能谈论它们，但我们必须处理它们。"
 # game/day38.rpy:1221
 translate chinese day38_r_bj_cb26bcf0:
-
     # l "But [m_name]..."
-    l ""
-
+    l "但是[m_name]..."
 # game/day38.rpy:1222
 translate chinese day38_r_bj_994178f6:
-
     # m "Tomorrow."
-    m ""
-
+    m "明天。"
 # game/day38.rpy:1223
 translate chinese day38_r_bj_1f6d35ef:
-
     # "{i}Without saying anything further, [m_name] walks away, leaving [l_name] and [b_name] dumbfounded."
-    ""
-
+    "{i}[m_name]没有再说什么，走开了，留下[l_name]和[b_name]目瞪口呆。"
 # game/day38.rpy:1224
 translate chinese day38_r_bj_9a27f1c9:
-
     # "{i}[r_name] looks like she's about to burst into tears in any moment and you suppress the urge to comfort her."
-    ""
-
+    "{i}[r_name]看起来她随时都会哭出来，而你却强忍着安慰她的冲动。"
 # game/day38.rpy:1226
 translate chinese day38_r_bj_ad6f0b22:
-
     # b "What the hell happened?!"
-    b ""
-
+    b "到底发生了什么？！"
 # game/day38.rpy:1227
 translate chinese day38_r_bj_82c067aa:
-
     # l "Is something wrong with [m_name]?!"
-    l ""
-
+    l "[m_name] 有问题吗？！"
 # game/day38.rpy:1228
 translate chinese day38_r_bj_ab41d20d:
-
     # p "{i}(Fuck. This is really not the right moment to lay everything bare. Not that tomorrow is any better.)"
-    p ""
-
+    p "{i}(操。现在确实不是揭露一切的好时机。并不是说明天会更好。)"
 # game/day38.rpy:1229
 translate chinese day38_r_bj_a5a68449:
-
     # p "Now is not a good time."
-    p ""
-
+    p "现在不是好时机。"
 # game/day38.rpy:1230
 translate chinese day38_r_bj_362164ca:
-
     # "{i}You want to say more, but then [r_name] storms off and you decide to go quietly as well, adding to [b_name]'s and [l_name]'s confusion."
-    ""
-
+    "{i} 你想说更多，但随后 [r_name] 怒气冲冲地走了，你决定也安静地走，这让 [b_name] 和 [l_name] 更加困惑。"
 # game/day38.rpy:1239
 translate chinese day38_r_bj_922c1cd3:
-
     # "{i}It's amazing how good [r_name] has become at cocksucking, because she has you at the edge within minutes."
-    ""
-
+    "{i} [r_name] 口交的技术如此出色，真是令人惊讶，因为她在几分钟之内就让你处于边缘。"
 # game/day38.rpy:1240
 translate chinese day38_r_bj_605e0bb0:
-
     # "{i}Both feeling the need to be quick about it, you don't hold back."
-    ""
-
+    "{i}双方都觉得需要快点，你就不会犹豫。"
 # game/day38.rpy:1245
 translate chinese day38_r_bj_3c92cabc:
-
     # "{i}Not wanting to make a mess, you pull her head towards you and coat her mouth with warm cum."
-    ""
-
+    "{i}不想弄乱，你把她的头拉向你，用温暖的精液涂在她的嘴上。"
 # game/day38.rpy:1247
 translate chinese day38_r_bj_33c3d6d9:
-
     # "{i}Wearing a big smile on her face, your sister swallows the enormous load you've just deposited."
-    ""
-
+    "{i}你姐姐脸上挂着灿烂的笑容，吞下了你刚刚放下的巨大精液。"
 # game/day38.rpy:1249
 translate chinese day38_r_bj_4afa2db6:
-
     # "{i}Wearing a big smile on her face, your girl swallows the enormous load you've just deposited."
-    ""
-
+    "{i}你的女孩脸上挂着灿烂的笑容，吞下了你刚刚放下的巨大精液。"
 # game/day38.rpy:1256
 translate chinese day38_r_bj_492019ba:
-
     # "{i}You can't resist making a mess of her beautiful face and remove your cock from her mouth."
-    ""
-
+    "{i}你无法抗拒把她美丽的脸弄得一团糟，并把你的鸡巴从她嘴里拿出来。"
 # game/day38.rpy:1260
 translate chinese day38_r_bj_4befdd66:
-
     # "{i}Your sister attempts to lick up most of the cum, but ends up dabbing her face with a handkerchief."
-    ""
-
+    "{i}你姐姐试图舔掉大部分精液，但最后用手帕擦了擦脸。"
 # game/day38.rpy:1262
 translate chinese day38_r_bj_3decddbc:
-
     # "{i}Your girl attempts to lick up most of the cum, but ends up dabbing her face with a handkerchief."
-    ""
-
+    "{i}你的女孩试图舔掉大部分精液，但最终用手帕擦了擦脸。"
 # game/day38.rpy:1268
 translate chinese day38_r_bj_edf1a9b5:
-
     # r "Let's head back, [m_name] won't have noticed a thing."
-    r ""
-
+    r "我们回去吧，[m_name]不会注意到任何事情。"
 # game/day38.rpy:1270
 translate chinese day38_r_bj_66e1503c:
-
     # "{i}A little out of breath, you reach the bench and see [m_name] heading towards you in the distance."
-    ""
-
+    "{i}你有点气喘吁吁地走到了长凳上，看到[m_name]在远处朝你走来。"
 # game/day38.rpy:1272
 translate chinese day38_r_bj_2f6fce59:
-
     # m "Did I make you wait long?"
-    m ""
-
+    m "我让你等很久了吗？"
 # game/day38.rpy:1273
 translate chinese day38_r_bj_f1c98617:
-
     # p "Not at all."
-    p ""
-
+    p "一点也不。"
 # game/day38.rpy:1274
 translate chinese day38_r_bj_4ef62eda:
-
     # r "We found something to pass the time."
-    r ""
-
+    r "我们找到了一些东西来打发时间。"
 # game/day38.rpy:1275
 translate chinese day38_r_bj_c08bc8f4:
-
     # m "Good."
-    m ""
-
+    m "好的。"
 # game/day38.rpy:1277
 translate chinese day38_r_bj_eaa6f8ae:
-
     # "{i}You all resume your walk for another hour before heading back to the car."
-    ""
-
+    "{i}你们又继续步行一个小时，然后回到车上。"
 # game/day38.rpy:1278
 translate chinese day38_r_bj_7ba777ca:
-
     # "{i}At times, [r_name] casts a naughty glance at you and you can't help but smile in admiration at the girl's zest."
-    ""
-
+    "{i}有时，[r_name]会调皮地看你一眼，你会情不自禁地对女孩的热情露出钦佩的微笑。"
 # game/day38.rpy:1293
 translate chinese day38_flashback_df18a7a9:
-
     # "{i}Life returned pretty much to normal when we got back from our weekend trip, with one important difference."
-    ""
-
+    "{i}当我们周末旅行回来后，生活几乎恢复正常，但有一个重要的区别。"
 # game/day38.rpy:1294
 translate chinese day38_flashback_bb5d607d:
-
     # "{i}Sabine visited Sasha an awful lot, to the point where I didn't get to see Sasha for days."
-    ""
-
+    "{i}萨宾拜访萨莎的次数非常多，以至于我好几天都没有见到萨莎了。"
 # game/day38.rpy:1296
 translate chinese day38_flashback_a68e2885:
-
     # "{i}Most days, Sabine came to the apartment after class and went straight to the bedroom where Sasha was."
-    ""
-
+    "{i}大多数时候，萨宾下课后来到公寓，直奔萨莎所在的卧室。"
 # game/day38.rpy:1297
 translate chinese day38_flashback_d8189605:
-
     # "{i}Several hours later she'd emerge, sometimes after listening to her moan and scream as she had sex with the older woman."
-    ""
-
+    "{i}几个小时后，她会出现，有时是在她与年长的女人发生性关系时听到她的呻吟和尖叫。"
 # game/day38.rpy:1298
 translate chinese day38_flashback_c0b28cd7:
-
     # "{i}Sabine never acknowledged my presence, but she knew I was fully aware of what she was up to."
-    ""
-
+    "{i}萨宾从未承认过我的存在，但她知道我完全知道她在做什么。"
 # game/day38.rpy:1300
 translate chinese day38_flashback_fc5f2859:
-
     # "{i}My relationship with Miley was just going great."
-    ""
-
+    "{i}我和麦莉的关系刚刚好。"
 # game/day38.rpy:1301
 translate chinese day38_flashback_0007725a:
-
     # "{i}Miley opened even further up, proposing sexual acts that I didn't dare dream of."
-    ""
-
+    "{i}麦莉更加开放，提出了我不敢想象的性行为。"
 # game/day38.rpy:1302
 translate chinese day38_flashback_2c4b6237:
-
     # "{i}She introduced several toys, role-play and we fantasized a lot about doing risky stuff."
-    ""
-
+    "{i}她介绍了一些玩具、角色扮演，我们幻想了很多做冒险的事情。"
 # game/day38.rpy:1303
 translate chinese day38_flashback_53470a2f:
-
     # "{i}We didn't have another threesome after the weekend, though we talked about it a lot."
-    ""
-
+    "{i}周末之后我们就没有再进行三人行了，尽管我们谈论了很多。"
 # game/day38.rpy:1305
 translate chinese day38_flashback_856bf06d:
-
     # "{i}When I finally got hold of Sasha we talked about what happened during the weekend."
-    ""
-
+    "{i}当我终于联系到萨莎时，我们谈论了周末发生的事情。"
 # game/day38.rpy:1306
 translate chinese day38_flashback_eb4edc13:
-
     # s "I had fun last weekend and you?"
-    s ""
-
+    s "上周末我玩得很开心，你呢？"
 # game/day38.rpy:1307
 translate chinese day38_flashback_50da65e9:
-
     # p "I sure did."
-    p ""
-
+    p "我确实做到了。"
 # game/day38.rpy:1308
 translate chinese day38_flashback_685666c9:
-
     # p "Pretty risky though."
-    p ""
-
+    p "不过风险很大。"
 # game/day38.rpy:1309
 translate chinese day38_flashback_6ff71bca:
-
     # s "What? From what you told me about Miley she was more than ready for it."
-    s ""
-
+    s "什么？从你告诉我的关于麦莉的情况来看，她已经做好了充分的准备。"
 # game/day38.rpy:1310
 translate chinese day38_flashback_43cc34db:
-
     # p "Really?"
-    p ""
-
+    p "真的吗？"
 # game/day38.rpy:1311
 translate chinese day38_flashback_e95e8645:
-
     # s "Yes, she's finding out what person she wants to be, sexually. An exciting time, I'd say."
-    s ""
-
+    s "是的，她正在找出自己想成为什么样的人，在性方面。我想说，这是一个激动人心的时刻。"
 # game/day38.rpy:1312
 translate chinese day38_flashback_428b0301:
-
     # p "And you and Sabine?"
-    p ""
-
+    p "你和萨宾呢？"
 # game/day38.rpy:1313
 translate chinese day38_flashback_aee66648:
-
     # s "We talk a lot."
-    s ""
-
+    s "我们聊了很多。"
 # game/day38.rpy:1314
 translate chinese day38_flashback_e3cc195e:
-
     # p "That's not what it sounds like, a lot of the time."
-    p ""
-
+    p "很多时候，情况并非如此。"
 # game/day38.rpy:1316
 translate chinese day38_flashback_69f71fe7:
-
     # s "True, we fuck a lot."
-    s ""
-
+    s "确实，我们经常做爱。"
 # game/day38.rpy:1317
 translate chinese day38_flashback_42881b69:
-
     # s "Sabine is really frustrated and sex is a way for her to vent."
-    s ""
-
+    s "萨宾确实很沮丧，性是她发泄的一种方式。"
 # game/day38.rpy:1318
 translate chinese day38_flashback_f8774fd2:
-
     # s "That's something we found out together."
-    s ""
-
+    s "这是我们一起发现的。"
 # game/day38.rpy:1319
 translate chinese day38_flashback_fee6d0c7:
-
     # p "How nice of you, I didn't know you were a therapist."
-    p ""
-
+    p "你真好，我不知道你是治疗师。"
 # game/day38.rpy:1320
 translate chinese day38_flashback_9884b1fe:
-
     # s "Yes, I'm all into sexual healing..."
-    s ""
-
+    s "是的，我很喜欢性治疗......"
 # game/day38.rpy:1321
 translate chinese day38_flashback_8e9e8b0b:
-
     # p "Do you know why Sabine hates me?"
-    p ""
-
+    p "你知道萨宾为什么恨我吗？"
 # game/day38.rpy:1323
 translate chinese day38_flashback_cdb3718c:
-
     # s "Isn't it obvious, you stole her girlfriend."
-    s ""
-
+    s "这不是很明显，你抢了她女朋友吗？"
 # game/day38.rpy:1324
 translate chinese day38_flashback_0badf7ba:
-
     # p "No I didn't, I'm just her boyfriend."
-    p ""
-
+    p "不，我没有，我只是她的男朋友。"
 # game/day38.rpy:1325
 translate chinese day38_flashback_21f82928:
-
     # s "Yes, that's exactly the problem."
-    s ""
-
+    s "是的，这正是问题所在。"
 # game/day38.rpy:1326
 translate chinese day38_flashback_236c75c3:
-
     # s "Sabine is in love with Miley."
-    s ""
-
+    s "萨宾爱上了麦莉。"
 # game/day38.rpy:1329
 translate chinese day38_flashback_3da97920:
-
     # r "Like duh!"
-    r ""
-
+    r "就像呃！"
 # game/day38.rpy:1330
 translate chinese day38_flashback_d34d70ad:
-
     # r "You were such a doofus back then, [p_name]."
-    r ""
-
+    r "那时你真是个傻瓜，[p_name]。"
 # game/day38.rpy:1331
 translate chinese day38_flashback_6346647a:
-
     # p "Hey, I was young, naive and unsoiled by dark temptations!"
-    p ""
-
+    p "嘿，我还年轻，天真，没有受到黑暗诱惑的玷污！"
 # game/day38.rpy:1332
 translate chinese day38_flashback_1270face:
-
     # r "Pfff... doofus."
-    r ""
-
+    r "噗……傻了。"
 # game/day38.rpy:1334
 translate chinese day38_flashback_c3729da4:
-
     # s "She's finding out what person she wants to be too and that's either lesbian or bisexual."
-    s ""
-
+    s "她正在找出她也想成为什么样的人，要么是女同性恋，要么是双性恋。"
 # game/day38.rpy:1335
 translate chinese day38_flashback_00fac14f:
-
     # p "Really...?"
-    p ""
-
+    p "真的...？"
 # game/day38.rpy:1336
 translate chinese day38_flashback_87fdeb34:
-
     # s "Don't be so surprised."
-    s ""
-
+    s "别这么惊讶。"
 # game/day38.rpy:1337
 translate chinese day38_flashback_3d47c87d:
-
     # p "It makes sense really."
-    p ""
-
+    p "确实有道理。"
 # game/day38.rpy:1338
 translate chinese day38_flashback_9d397625:
-
     # p "She told you this?"
-    p ""
-
+    p "她告诉你这个？"
 # game/day38.rpy:1340
 translate chinese day38_flashback_7c996a01:
-
     # s "Yes, she confirmed it during our late-night talk in the cabin."
-    s ""
-
+    s "是的，她在我们在小屋的深夜谈话中证实了这一点。"
 # game/day38.rpy:1341
 translate chinese day38_flashback_4357e286:
-
     # p "Damn."
-    p ""
-
+    p "该死。"
 # game/day38.rpy:1342
 translate chinese day38_flashback_51e0edf3:
-
     # s "Yup. Love-scorned Sabine."
-    s ""
-
+    s "是的。爱蔑萨宾。"
 # game/day38.rpy:1343
 translate chinese day38_flashback_df07d113:
-
     # s "I think my attention has taken the edge off though, but she still hates your guts."
-    s ""
-
+    s "我想虽然我的注意力已经减弱了，但她仍然讨厌你。"
 # game/day38.rpy:1344
 translate chinese day38_flashback_e8bc92c4:
-
     # s "It's going to be a challenge to get her into your bed."
-    s ""
-
+    s "让她上你的床将是一个挑战。"
 # game/day38.rpy:1345
 translate chinese day38_flashback_152f5536:
-
     # p "We're still doing that?"
-    p ""
-
+    p "我们还在这样做吗？"
 # game/day38.rpy:1347
 translate chinese day38_flashback_c3c44638:
-
     # s "Doing what, making your wet dream come true? Hell yeah!"
-    s ""
-
+    s "做什么，让你的梦遗成真？是啊！"
 # game/day38.rpy:1348
 translate chinese day38_flashback_1deda877:
-
     # p "But she hates me, how on earth am I to get on her good side."
-    p ""
-
+    p "可她却恨我，我到底怎样才能站在她这边。"
 # game/day38.rpy:1349
 translate chinese day38_flashback_b6c35227:
-
     # s "Maybe she can put all that hate aside if you offer her the right reasons."
-    s ""
-
+    s "如果你给她正确的理由，也许她可以把所有的仇恨抛在一边。"
 # game/day38.rpy:1350
 translate chinese day38_flashback_5f815775:
-
     # p "What do you mean?"
-    p ""
-
+    p "你是什么意思？"
 # game/day38.rpy:1351
 translate chinese day38_flashback_74f01169:
-
     # s "You'll figure it out."
-    s ""
-
+    s "你会明白的。"
 # game/day38.rpy:1352
 translate chinese day38_flashback_ef322fd5:
-
     # s "Just invite her on a date."
-    s ""
-
+    s "邀请她约会就可以了。"
 # game/day38.rpy:1353
 translate chinese day38_flashback_4de2e31b:
-
     # s "Sabine, Miley and you, see what happens."
-    s ""
-
+    s "萨宾、麦莉和你，看看会发生什么。"
 # game/day38.rpy:1355
 translate chinese day38_flashback_8960e78f:
-
     # "{i}So that's why I found myself in a bar with the girl I loved and the girl who hated me."
-    ""
-
+    "{i}这就是为什么我发现自己和我爱的女孩和恨我的女孩在酒吧里。"
 # game/day38.rpy:1358
 translate chinese day38_flashback_ec5555f3:
-
     # r "There's going to be a drinking game involved, isn't there?"
-    r ""
-
+    r "会有一场喝酒游戏，不是吗？"
 # game/day38.rpy:1359
 translate chinese day38_flashback_115982f8:
-
     # p "Maybe..."
-    p ""
-
+    p "或许..."
 # game/day38.rpy:1360
 translate chinese day38_flashback_e68e7eb7:
-
     # r "Called it!"
-    r ""
-
+    r "叫它！"
 # game/day38.rpy:1361
 translate chinese day38_flashback_61d624ec:
-
     # "{i}Miley and I talked a lot and tried to include Sabine in our conversations, but she was mostly busy emptying her glass and asking for a refill."
-    ""
-
+    "{i}麦莉和我聊了很多，并试图让萨宾参与我们的谈话，但她主要忙于倒空杯子并要求续杯。"
 # game/day38.rpy:1363
 translate chinese day38_flashback_996b82d0:
-
     # "{i}When Miley left for the bathroom I found myself alone with Sabine, who did her best to stare at her drink."
-    ""
-
+    "{i}当麦莉去洗手间时，我发现自己和萨宾在一起，她尽力盯着她的饮料。"
 # game/day38.rpy:1364
 translate chinese day38_flashback_d5d7da6c:
-
     # p "Are you enjoying yourself, Sabine?"
-    p ""
-
+    p "萨宾，你玩得开心吗？"
 # game/day38.rpy:1365
 translate chinese day38_flashback_b01c0906:
-
     # sa "What does it look like?"
-    sa ""
-
+    sa "它是什么样子的？"
 # game/day38.rpy:1366
 translate chinese day38_flashback_40b78f50:
-
     # p "Like this is torture to you."
-    p ""
-
+    p "这样对你来说就是一种折磨。"
 # game/day38.rpy:1367
 translate chinese day38_flashback_4c3e8a1b:
-
     # sa "Exactly, so let's just agree to not talk to each other and shut the fuck up."
-    sa ""
-
+    sa "没错，所以我们就同意互不说话，然后闭嘴吧。"
 # game/day38.rpy:1369
 translate chinese day38_flashback_60bbec13:
-
     # "{i}After Miley returned she noticed the obvious change in atmosphere as it had just crashed below freezing point."
-    ""
-
+    "{i}麦莉回来后，她注意到大气层发生了明显的变化，因为它刚刚降至冰点以下。"
 # game/day38.rpy:1370
 translate chinese day38_flashback_b5f15dec:
-
     # mi "You know what, we're going to play a game!"
-    mi ""
-
+    mi "你知道吗，我们要玩游戏！"
 # game/day38.rpy:1371
 translate chinese day38_flashback_2ebbf85a:
-
     # p "What do you have in mind."
-    p ""
-
+    p "你有什么考虑。"
 # game/day38.rpy:1372
 translate chinese day38_flashback_54eb209c:
-
     # mi "You know this game, where someone has to guess something about the other person and if you guess correctly that person has to drink?"
-    mi ""
-
+    mi "你知道这个游戏，其中一个人必须猜测另一个人的一些事情，如果你猜对了，那个人就必须喝酒？"
 # game/day38.rpy:1373
 translate chinese day38_flashback_bdec1a39:
-
     # p "Who doesn't?"
-    p ""
-
+    p "谁不呢？"
 # game/day38.rpy:1374
 translate chinese day38_flashback_52a28992:
-
     # mi "Come on, I'll start."
-    mi ""
-
+    mi "来吧，我要开始了。"
 # game/day38.rpy:1375
 translate chinese day38_flashback_ffdfd25b:
-
     # mi "Sabine, I bet you never broke the law."
-    mi ""
-
+    mi "萨宾，我敢打赌你从来没有违法过。"
 # game/day38.rpy:1377
 translate chinese day38_flashback_745ca6d9:
-
     # sa "You know I was caught shoplifting once."
-    sa ""
-
+    sa "你知道我曾经在商店行窃时被抓到过。"
 # game/day38.rpy:1378
 translate chinese day38_flashback_013957fc:
-
     # mi "Okay, but this is just to start."
-    mi ""
-
+    mi "好的，但这只是开始。"
 # game/day38.rpy:1379
 translate chinese day38_flashback_694fca06:
-
     # mi "Your turn."
-    mi ""
-
+    mi "到你了。"
 # game/day38.rpy:1380
 translate chinese day38_flashback_db96f3b4:
-
     # "{i}The questions were mostly harmless initially and Sabine avoided asking anything to me directly."
-    ""
-
+    "{i}最初的问题大多是无害的，萨宾避免直接向我询问任何事情。"
 # game/day38.rpy:1381
 translate chinese day38_flashback_8e70f6c1:
-
     # "{i}That all changed when the booze kicked in."
-    ""
-
+    "{i}当酒精开始发作时，一切都改变了。"
 # game/day38.rpy:1383
 translate chinese day38_flashback_c72497d3:
-
     # mi "[p_name], you like to date younger girls."
-    mi ""
-
+    mi "[p_name]，你喜欢和年轻女孩约会。"
 # game/day38.rpy:1384
 translate chinese day38_flashback_7eb1ab74:
-
     # p "Nope, sorry. I just like to date cute girls."
-    p ""
-
+    p "不，谢谢。我只是喜欢和可爱的女孩约会。"
 # game/day38.rpy:1385
 translate chinese day38_flashback_28a83a1a:
-
     # p "So Sabine, I think you're in love with someone."
-    p ""
-
+    p "所以萨宾，我认为你爱上了某人。"
 # game/day38.rpy:1387
 translate chinese day38_flashback_c86cbfd6:
-
     # mi "Oooh, who's the lucky guy?"
-    mi ""
-
+    mi "哦哦，谁是那个幸运儿呢？"
 # game/day38.rpy:1388
 translate chinese day38_flashback_bf58eb24:
-
     # sa "I'm not gonna tell."
-    sa ""
-
+    sa "我不会告诉。"
 # game/day38.rpy:1390
 translate chinese day38_flashback_58d264c7:
-
     # sa "Miley, you've never been with a woman before."
-    sa ""
-
+    sa "麦莉，你以前从来没有和女人在一起过。"
 # game/day38.rpy:1391
 translate chinese day38_flashback_c8ea8a4a:
-
     # p "..."
-    p ""
-
+    p "..."
 # game/day38.rpy:1392
 translate chinese day38_flashback_08c83094:
-
     # mi "Sorry, you're out of luck."
-    mi ""
-
+    mi "抱歉，你运气不好。"
 # game/day38.rpy:1394
 translate chinese day38_flashback_3bd550b0:
-
     # sa "What?! Who?!"
-    sa ""
-
+    sa "什么？！ WHO？！"
 # game/day38.rpy:1395
 translate chinese day38_flashback_334e3624:
-
     # mi "I'm not gonna tell..."
-    mi ""
-
+    mi "我不会告诉..."
 # game/day38.rpy:1396
 translate chinese day38_flashback_ad4ab50c:
-
     # mi "My turn."
-    mi ""
-
+    mi "轮到我了。"
 # game/day38.rpy:1398
 translate chinese day38_flashback_ed75b9c7:
-
     # mi "[p_name], you think Sabine is attractive."
-    mi ""
-
+    mi "[p_name]，你认为萨宾很有魅力。"
 # game/day38.rpy:1399
 translate chinese day38_flashback_07d29ebc:
-
     # p "Can't deny that she is."
-    p ""
-
+    p "不能否认她就是这样。"
 # game/day38.rpy:1401
 translate chinese day38_flashback_8e2bc72f:
-
     # sa "Pfff."
-    sa ""
-
+    sa "噗。"
 # game/day38.rpy:1402
 translate chinese day38_flashback_6ff1ce86:
-
     # p "Sabine, you're bi-curious."
-    p ""
-
+    p "萨宾，你有双重好奇心。"
 # game/day38.rpy:1403
 translate chinese day38_flashback_35bf549c:
-
     # sa "Jesus, all these stupid questions."
-    sa ""
-
+    sa "天哪，所有这些愚蠢的问题。"
 # game/day38.rpy:1405
 translate chinese day38_flashback_8b238460:
-
     # mi "Really, Sabine?"
-    mi ""
-
+    mi "真的吗，萨宾？"
 # game/day38.rpy:1406
 translate chinese day38_flashback_cb2b39a9:
-
     # sa "Yes really."
-    sa ""
-
+    sa "对真的。"
 # game/day38.rpy:1407
 translate chinese day38_flashback_f5b91084:
-
     # sa "Now I'm done with this stupid game."
-    sa ""
-
+    sa "现在我已经玩完了这个愚蠢的游戏。"
 # game/day38.rpy:1408
 translate chinese day38_flashback_f1ec8812:
-
     # sa "Let's go home."
-    sa ""
-
+    sa "我们回家吧。"
 # game/day38.rpy:1409
 translate chinese day38_flashback_311a5665:
-
     # "{i}We paid the enormous bill and went back to the apartment building."
-    ""
-
+    "{i}我们付了巨额账单，回到公寓楼。"
 # game/day38.rpy:1410
 translate chinese day38_flashback_2e18e003:
-
     # "{i}When it was time to say goodbye, Miley convinced Sabine to have one last drink in the apartment."
-    ""
-
+    "{i}告别的时候，麦莉说服萨宾在公寓里喝了最后一杯酒。"
 # game/day38.rpy:1411
 translate chinese day38_flashback_dbfa329c:
-
     # "{i}We were all thoroughly drunk and the mood became very pensive."
-    ""
-
+    "{i}我们都喝得酩酊大醉，心情变得十分沉思。"
 # game/day38.rpy:1413
 translate chinese day38_flashback_f5fa12a8:
-
     # mi "I think that was a lot of fun."
-    mi ""
-
+    mi "我认为这很有趣。"
 # game/day38.rpy:1414
 translate chinese day38_flashback_876cec66:
-
     # mi "And we learned some new things about each other."
-    mi ""
-
+    mi "我们对彼此有了一些新的认识。"
 # game/day38.rpy:1415
 translate chinese day38_flashback_8c7eec85:
-
     # mi "I've known you for so long, Sabine and I never figured you for someone who'd like girls."
-    mi ""
-
+    mi "我认识你这么久了，萨宾，我从来没想过你会喜欢女孩。"
 # game/day38.rpy:1416
 translate chinese day38_flashback_7f5a64d6:
-
     # sa "That makes two of us."
-    sa ""
-
+    sa "这使得我们两个。"
 # game/day38.rpy:1417
 translate chinese day38_flashback_909d01d8:
-
     # mi "Makes you wonder why we never..."
-    mi ""
-
+    mi "让你想知道为什么我们从来不..."
 # game/day38.rpy:1418
 translate chinese day38_flashback_fac98bac:
-
     # sa "Does it?"
-    sa ""
-
+    sa "可以？"
 # game/day38.rpy:1419
 translate chinese day38_flashback_201bcd8c:
-
     # mi "There were enough opportunities..."
-    mi ""
-
+    mi "有足够的机会..."
 # game/day38.rpy:1420
 translate chinese day38_flashback_bc4d67cb:
-
     # sa "Oh for fuck's sake!"
-    sa ""
-
+    sa "噢，天哪！"
 # game/day38.rpy:1422
 translate chinese day38_flashback_689b532b:
-
     # "{i}Sabine clearly had enough with Miley's teasing questions and planted a kiss right on her friend's lips."
-    ""
-
+    "{i} 萨宾显然受够了麦莉的挑逗性问题，并在她朋友的嘴唇上印下一吻。"
 # game/day38.rpy:1423
 translate chinese day38_flashback_6fb100fd:
-
     # "{i}Surprised as Miley was, she didn't push her friend away and the kiss became something passionate as their tongues entangled."
-    ""
-
+    "{i}尽管麦莉很惊讶，但她没有推开她的朋友，当他们的舌头纠缠在一起时，这个吻变得充满激情。"
 # game/day38.rpy:1425
 translate chinese day38_flashback_78f1a9e8:
-
     # "{i}The alcohol broke away the boundaries that held both girls back, so Sabine removed Miley's top without restraint, kissing the bare skin that was revealed."
-    ""
-
+    "{i}酒精打破了两个女孩之间的界限，萨宾毫无节制地脱下了麦莉的上衣，亲吻着裸露的肌肤。"
 # game/day38.rpy:1426
 translate chinese day38_flashback_79513eba:
-
     # "{i}When both girls were topless, they resumed their kissing as I admired the sight of their young breasts pressing against each other."
-    ""
-
+    "{i}当两个女孩都赤裸上身时，当我欣赏她们年轻的乳房相互挤压的景象时，她们又恢复了接吻。"
 # game/day38.rpy:1427
 translate chinese day38_flashback_5b7fc6bb:
-
     # mi "Do you want me, Sabine?"
-    mi ""
-
+    mi "萨宾，你想要我吗？"
 # game/day38.rpy:1428
 translate chinese day38_flashback_9a7f11b3:
-
     # sa "Yes... yes I do!"
-    sa ""
-
+    sa "是的...是的，我愿意！"
 # game/day38.rpy:1430
 translate chinese day38_flashback_dff5171d:
-
     # "{i}I thought both girls had forgotten about me, but when Miley undid her friend's pants she winked at me and looked approvingly at the bulge that was growing in my pants."
-    ""
-
+    "{i}我以为两个女孩都忘记了我，但是当麦莉解开她朋友的裤子时，她向我眨了眨眼睛，并用赞许的目光看着我裤子上的隆起。"
 # game/day38.rpy:1431
 translate chinese day38_flashback_69f59a9f:
-
     # "{i}Miley lowered Sabine's head between her spread legs and the other girl proceeded to lick my girlfriend's pussy."
-    ""
-
+    "{i}麦莉将萨宾的头低到她张开的双腿之间，另一个女孩开始舔我女朋友的小穴。"
 # game/day38.rpy:1433
 translate chinese day38_flashback_fab7c1bb:
-
     # "{i}While the girls were busy with each other I had undressed myself too and looked at their lovemaking while stroking myself."
-    ""
-
+    "{i}趁着姑娘们忙忙碌碌的时候，我也脱了衣服，一边抚摸一边看着她们做爱。"
 # game/day38.rpy:1434
 translate chinese day38_flashback_18cce087:
-
     # "{i}Although Miley was thoroughly enjoying the cunnilingus performed upon her, she did have time to notice me and motioned me over."
-    ""
-
+    "{i}虽然麦莉非常享受在她身上进行的舔阴，但她确实有时间注意到我并示意我过去。"
 # game/day38.rpy:1436
 translate chinese day38_flashback_c2de4019:
-
     # "{i}I had a nice view of Sabine's eager tongue working on Miley's pussy, while my girlfriend started to jerk me off."
-    ""
-
+    "{i}我很清楚地看到萨宾热切的舌头在麦莉的阴户上工作，而我的女朋友开始给我打飞机。"
 # game/day38.rpy:1437
 translate chinese day38_flashback_59b22799:
-
     # "{i}The idea of having another threesome clearly aroused us both, evident from the enthusiastic glint in Miley's eyes."
-    ""
-
+    "{i}再有一个三人行的想法显然激起了我们俩的兴趣，这从麦莉眼中热情的光芒中可以看出。"
 # game/day38.rpy:1439
 translate chinese day38_flashback_afed9a5e:
-
     # "{i}Miley took my cock in her mouth and moaned as Sabine intensified her licking, clearly unaware of her surroundings, her ass wiggling in the air."
-    ""
-
+    "{i}麦莉将我的鸡巴含在嘴里，萨宾加强了她的舔舐，她呻吟着，显然没有意识到她周围的环境，她的屁股在空中摆动。"
 # game/day38.rpy:1440
 translate chinese day38_flashback_08916fec:
-
     # mi "I think Sabine needs a treat, [p_name]."
-    mi ""
-
+    mi "我认为萨宾需要款待，[p_name]。"
 # game/day38.rpy:1442
 translate chinese day38_flashback_e01b746e:
-
     # "{i}I moved behind Sabine, grabbed her ass and pushed the head of my cock against her pussy."
-    ""
-
+    "{i}我走到萨宾身后，抓住她的屁股，把我的鸡巴头推到她的阴户上。"
 # game/day38.rpy:1444
 translate chinese day38_flashback_4b233b97:
-
     # sa "No, wait! Stop!"
-    sa ""
-
+    sa "不，等等！停止！"
 # game/day38.rpy:1445
 translate chinese day38_flashback_cc1c2972:
-
     # mi "He can't fuck me, Sabine, you're treating my pussy too well."
-    mi ""
-
+    mi "他不能操我，萨宾，你对我的阴户太好了。"
 # game/day38.rpy:1446
 translate chinese day38_flashback_e3fe46ee:
-
     # sa "But..."
-    sa ""
-
+    sa "但..."
 # game/day38.rpy:1447
 translate chinese day38_flashback_d138ceda:
-
     # mi "We all want this, don't we?"
-    mi ""
-
+    mi "我们都想要这个，不是吗？"
 # game/day38.rpy:1449
 translate chinese day38_flashback_0f0fd974:
-
     # sa "You know I've never done it before... With a man."
-    sa ""
-
+    sa "你知道我以前从来没有这样做过...和一个男人。"
 # game/day38.rpy:1450
 translate chinese day38_flashback_84ae8a3f:
-
     # mi "I'm here with you, you'll feel great."
-    mi ""
-
+    mi "我和你在一起，你会感觉很棒。"
 # game/day38.rpy:1451
 translate chinese day38_flashback_c1e088c8:
-
     # sa "Okay..."
-    sa ""
-
+    sa "好的..."
 # game/day38.rpy:1452
 translate chinese day38_flashback_8d879dd7:
-
     # "{i}The prospect of a night with Miley was enough to persuade Sabine to give herself to me."
-    ""
-
+    "{i}与麦莉共度一夜的前景足以说服萨宾把自己交给我。"
 # game/day38.rpy:1454
 translate chinese day38_flashback_c8947e18:
-
     # "{i}She didn't protest as I once more pushed my cock against her moist lips."
-    ""
-
+    "{i}当我再次将我的阴茎推向她湿润的嘴唇时，她没有抗议。"
 # game/day38.rpy:1455
 translate chinese day38_flashback_32d59d48:
-
     # "{i}Only a brief hesitation in her licking betrayed the fact that my cock slipped inside her virgin pussy."
-    ""
-
+    "{i}她舔舐时的短暂犹豫暴露了我的鸡巴滑入她处女阴户的事实。"
 # game/day38.rpy:1457
 translate chinese day38_flashback_7bb02dd6:
-
     # "{i}Sabine was so wet that it made for an easy entrance and I began fucking her with some confidence."
-    ""
-
+    "{i}萨宾太湿了，所以很容易进入，我开始充满信心地操她。"
 # game/day38.rpy:1458
 translate chinese day38_flashback_4e0d1553:
-
     # "{i}Her tight little ass bounced as I fucked her with deep strokes."
-    ""
-
+    "{i}当我深深地操弄她时，她紧致的小屁股在弹动。"
 # game/day38.rpy:1459
 translate chinese day38_flashback_c50da3ce:
-
     # sa "Oh Miley!"
-    sa ""
-
+    sa "哦麦莉！"
 # game/day38.rpy:1460
 translate chinese day38_flashback_ccd3e6e3:
-
     # mi "Is he treating you good, Sabine?"
-    mi ""
-
+    mi "他对你好吗，萨宾？"
 # game/day38.rpy:1461
 translate chinese day38_flashback_065e24f8:
-
     # sa "Yes! Oh yes!"
-    sa ""
-
+    sa "是的！哦是的！"
 # game/day38.rpy:1462
 translate chinese day38_flashback_c2b1f26f:
-
     # sa "It feels so good!"
-    sa ""
-
+    sa "感觉很好！"
 # game/day38.rpy:1463
 translate chinese day38_flashback_c01b6fc8:
-
     # mi "I know!"
-    mi ""
-
+    mi "我知道！"
 # game/day38.rpy:1464
 translate chinese day38_flashback_72d7ce9d:
-
     # sa "I love you, Miley!"
-    sa ""
-
+    sa "我爱你，麦莉！"
 # game/day38.rpy:1466
 translate chinese day38_flashback_7c42c9ae:
-
     # "{i}Part of me wanted to punish her for lusting after my girlfriend, so I fucked her harder, but Sabine seemed to enjoy it all."
-    ""
-
+    "{i}我的一部分想要惩罚她对我女朋友的渴望，所以我更用力地操她，但萨宾似乎很享受这一切。"
 # game/day38.rpy:1467
 translate chinese day38_flashback_9d307d8f:
-
     # sa "G-god yes!"
-    sa ""
-
+    sa "天哪，是的！"
 # game/day38.rpy:1468
 translate chinese day38_flashback_8dfe2e2d:
-
     # sa "Don't stop!"
-    sa ""
-
+    sa "别停下来！"
 # game/day38.rpy:1469
 translate chinese day38_flashback_16173d2b:
-
     # "{i}For someone who hated my guts, Sabine sure loved the feeling of my cock inside her."
-    ""
-
+    "{i}对于一个讨厌我的胆量的人来说，萨宾确实喜欢我的鸡巴在她体内的感觉。"
 # game/day38.rpy:1472
 translate chinese day38_flashback_f73735e4:
-
     # mi "Oh god, Sabine!"
-    mi ""
-
+    mi "天哪，萨宾！"
 # game/day38.rpy:1473
 translate chinese day38_flashback_2cf54f89:
-
     # mi "F-uuu-ck!"
-    mi ""
-
+    mi "F-uuu-ck！"
 # game/day38.rpy:1474
 translate chinese day38_flashback_b919f36b:
-
     # "{i}Suddenly, Miley pulled her friend close and orgasmed in her face, she lay shuddering beneath Sabine as we continued fucking."
-    ""
-
+    "{i}突然，麦莉把她的朋友拉近，在她脸上高潮，当我们继续做爱时，她躺在萨宾身下颤抖着。"
 # game/day38.rpy:1475
 translate chinese day38_flashback_a3a8623b:
-
     # "{i}Sabine's creamy pussy started overflowing with her juices and I knew she was right on the verge of climax."
-    ""
-
+    "{i}萨宾的奶油色阴户开始充满她的精液，我知道她正处于高潮的边缘。"
 # game/day38.rpy:1478
 translate chinese day38_flashback_af7cb1df:
-
     # sa "Oh yes! Yes! Oh fuck yes!"
-    sa ""
-
+    sa "哦是的！是的！哦，他妈的，是的！"
 # game/day38.rpy:1483
 translate chinese day38_flashback_a7393c27:
-
     # "{i}Sabine's orgasm triggered mine and I stayed firmly rooted in her pussy, pumping her vagina full of cum."
-    ""
-
+    "{i} 萨宾的高潮触发了我的高潮，我牢牢地扎根在她的阴户里，将她的阴道充满精液。"
 # game/day38.rpy:1486
 translate chinese day38_flashback_0e2b02f0:
-
     # "{i}After I pulled out, her pussy was filled to the brim with warm cum and Sabine collapsed in ecstasy on her friend's naked body."
-    ""
-
+    "{i}我拔出后，她的阴户充满了温暖的精液，萨宾欣喜若狂地倒在她朋友赤裸的身体上。"
 # game/day38.rpy:1494
 translate chinese day38_flashback_823a2650:
-
     # "{i}I made both girls kneel before me quickly and directed my throbbing cock in their direction."
-    ""
-
+    "{i}我迅速让两个女孩跪在我面前，并将我抽动的阴茎指向她们的方向。"
 # game/day38.rpy:1497
 translate chinese day38_flashback_9b81f18a:
-
     # "{i}Warm cum splattered on both their faces, the volume taking them both by surprise."
-    ""
-
+    "{i}温热的精液溅到了两人的脸上，其量让两人都大吃一惊。"
 # game/day38.rpy:1498
 translate chinese day38_flashback_f665d569:
-
     # "{i}After I finished, Sabine collapsed in ecstasy on her friend's naked body."
-    ""
-
+    "{i}我说完后，萨宾欣喜若狂地倒在她朋友赤裸的身上。"
 # game/day38.rpy:1505
 translate chinese day38_flashback_b0c049a0:
-
     # "{i}We just lay in silence afterwards, cuddling."
-    ""
-
+    "{i}之后我们只是静静地躺着，拥抱着。"
 # game/day38.rpy:1506
 translate chinese day38_flashback_cf28849a:
-
     # "{i}Sabine didn't escape in horror after the haze of alcohol and sexual tension gradually subsided, she seemed to be content with her part in our relationship."
-    ""
+    "{i}酒精的阴霾和性的紧张逐渐消退后，萨宾并没有惊恐地逃脱，她似乎对自己在我们关系中所扮演的角色感到满意。"
+translate chinese strings:
+    # game/day38.rpy:54
+    old "That's wonderful (pregnancy route)"
+    new "太棒了（怀孕路线）"
+    # game/day38.rpy:54
+    old "Get a morning-after pill"
+    new "服用事后避孕药"
+    # game/day38.rpy:195
+    old "[good]Tell her about [b_name] and [r_name]"
+    new "[good]告诉她关于[b_name]和[r_name]的事情"
+    # game/day38.rpy:385
+    old "Visit Discreet"
+    new "访问“谨慎”"
+    # game/day38.rpy:385
+    old "Go to the forest"
+    new "去森林"
+    # game/day38.rpy:485
+    old "Ask [r_name] about college"
+    new "向 [r_name] 询问有关大学的信息"
+    # game/day38.rpy:485
+    old "Ask [m_name] about the past"
+    new "向 [m_name] 询问过去的事情"
+    # game/day38.rpy:584
+    old "I could be the one (pregnancy route)"
+    new "我可能就是那个（怀孕路线）"
+    # game/day38.rpy:584
+    old "Let it go"
+    new "放手吧"
+    # game/day38.rpy:821
+    old "Be happy (pregnancy route)"
+    new "开心一点（怀孕路线）"
+    # game/day38.rpy:821
+    old "Acknowledge problem"
+    new "确认问题"
+    # game/day38.rpy:1083
+    old "Clean her ass"
+    new "清洁她的屁股"
+    # game/day38.rpy:1083
+    old "Stop here"
+    new "停在这里"
+    # game/day38.rpy:1103
+    old "Release it"
+    new "释放它"
+    # game/day38.rpy:1103
+    old "Go further"
+    new "走得更远"# TODO: Translation updated at 2024-12-03 14:19
+
+# game/day38.rpy:88
+translate chinese day38_20e45dd6:
+
+    # p "We'll try to make them understand anyway, and if they don't, there's nobody keeping us here."
+    p "无论如何，我们都会尽力让他们理解，如果他们不理解，就没有人把我们留在这里。"
+
+# game/day38.rpy:109
+translate chinese day38_9868e836:
+
+    # p "We'll go to sleep, and I'll go with you to the pharmacy."
+    p "我们去睡觉吧，我陪你去药房。"
+
+# game/day38.rpy:121
+translate chinese day38_1a7286f6:
+
+    # "{i}Your sister doesn't reply, and despite her worries, falls asleep very quickly, and you follow suit."
+    "{i}你姐姐没有回答，尽管她很担心，但很快就睡着了，你也跟着睡了。"
+
+# game/day38.rpy:123
+translate chinese day38_2e40745b:
+
+    # "{i}Your girlfriend doesn't reply, and despite her worries, falls asleep very quickly, and you follow suit."
+    "{i}你姐姐没有回答，尽管她很担心，但很快就睡着了，你也跟着睡了。"
+
+# game/day38.rpy:304
+translate chinese day38_9701bdcd:
+
+    # m "I told her everything, and she didn't bat an eye."
+    m "我把一切都告诉了她，她连眼睛都没眨一下。"
+
+# game/day38.rpy:339
+translate chinese day38_b7002eba:
+
+    # m "It isn't a thing, and you make me sound like an old woman!"
+    m "这不是什么大事，你让我听起来像个老太婆！"
+
+# game/day38.rpy:343
+translate chinese day38_eb165503:
+
+    # p "But would you like to save me from staying indoors for the rest of the day?"
+    p "但是，你愿意让我这一天剩下的时间都呆在室内吗？"
+
+# game/day38.rpy:422
+translate chinese day38_choices_9ce72cf9:
+
+    # "{i}After putting on your regular clothes, you head towards the lobby where [m_name] is already waiting."
+    "{i}穿上平常的衣服后，你前往大厅，[m_name]已经在那里等候了。"
+
+# game/day38.rpy:444
+translate chinese day38_choices_06737eda:
+
+    # p "Ready to go, [r_name]?"
+    p "准备好出发了吗[r_name]？"
+
+# game/day38.rpy:498
+translate chinese day38_choices_6358ed80:
+
+    # "{i}Despite [r_name]'s protests, you begin your walk through the forest, and your sister seems to gradually enjoy the outdoors."
+    "{i}不顾[r_name]的抗议，你开始步行穿过森林，你的妹妹似乎逐渐喜欢上了户外活动。"
+
+# game/day38.rpy:500
+translate chinese day38_choices_b223eec0:
+
+    # "{i}Despite [r_name]'s protests, you begin your walk through the forest, and your girlfriend seems to gradually enjoy the outdoors."
+    "{i}不顾[r_name]的抗议，你开始步行穿过森林，你的女朋友似乎逐渐喜欢上了户外活动。"
+
+# game/day38.rpy:515
+translate chinese day38_r_m_forest_conversation_00ef84d7:
+
+    # r "I'm doing fine, mom, don't worry."
+    r "我很好妈妈，不用担心。"
+
+# game/day38.rpy:517
+translate chinese day38_r_m_forest_conversation_efd07d3f:
+
+    # r "I'm doing fine, [m_name], don't worry."
+    r "我很好[m_name]，别担心。"
+
+# game/day38.rpy:587
+translate chinese day38_r_m_forest_conversation_8c354d3d:
+
+    # "{i}[r_name] rushes off to find a suitable tree to hide behind, and you sit in silence with [m_name] for a while."
+    "{i}[r_name]跑去寻找一棵合适的树躲在后面，你和[m_name]沉默地坐了一会儿。"
+
+# game/day38.rpy:628
+translate chinese day38_r_m_forest_conversation_a130b35b:
+
+    # p "I don't know about that, but I know that I love you, and that's enough for me."
+    p "我不知道，但我知道我爱你，这对我来说就足够了。"
+
+# game/day38.rpy:707
+translate chinese day38_r_m_forest_conversation_7d44291e:
+
+    # p "{i}(That's a resounding 'no' if I ever heard one.)"
+    p "{i}（如果我每个人都听到过的话，那是一个响亮的“不”。）"
+
+# game/day38.rpy:777
+translate chinese day38_r_m_forest_conversation_1d202bd1:
+
+    # "{i}[b_name] glances from the ring on her finger to you but says nothing. You do see a hint of respect for you in her eyes that wasn't there before."
+    "{i}[b_name]从她手指上的戒指看了一眼你，但什么也没说，你确实在她的眼里看到了一丝以前没有的对你的尊重。"
+
+# game/day38.rpy:779
+translate chinese day38_r_m_forest_conversation_8a54ff61:
+
+    # p "Before, it must have seemed I was toying with you on a whim, but I can assure you that's not the case."
+    p "之前看来我只是一时兴起玩弄你，但我可以向你保证事实并非如此。"
+
+# game/day38.rpy:780
+translate chinese day38_r_m_forest_conversation_bc6d31cf:
+
+    # p "I know your body in and out and regard it as my property, to do with as I please."
+    p "我对你的身体了如指掌，我把它视为我的财产，可以随心所欲地使用。"
+
+# game/day38.rpy:786
+translate chinese day38_r_m_forest_conversation_4d73e85e:
+
+    # p "Whenever it stops being enjoyable for one of us, we'll talk about it, like we're doing now."
+    p "每当我们中的一个人不再感到愉快时，我们就会谈论它，就像我们现在所做的那样。"
+
+# game/day38.rpy:791
+translate chinese day38_r_m_forest_conversation_2b754afb:
+
+    # "{i}You don't say anything further, and [b_name] begins to shift a little uncomfortably after a while, clearly expecting something."
+    "{i}你没有再说什么，过了一会儿[b_name]开始变得有点不舒服，显然是在期待什么。"
+
+# game/day38.rpy:862
+translate chinese day38_evening_choices_0addb665:
+
+    # p "I know it's soon, but we should embrace this, not turn this into something terrible."
+    p "我知道很快，但我们应该接受这一点，不要把它变成可怕的事情。"
+
+# game/day38.rpy:890
+translate chinese day38_evening_choices_92eaa0c0:
+
+    # p "We'll tell them when we're ready, and they'll just have to deal with it."
+    p "当我们准备好时我们会告诉他们，他们只需要处理它。"
+
+# game/day38.rpy:904
+translate chinese day38_evening_choices_0b061a92:
+
+    # r "Thanks, [p_name], for being there for me."
+    r "谢谢[p_name]，你一直在我身边。"
+
+# game/day38.rpy:957
+translate chinese day38_evening_choices_d9dc2cd1:
+
+    # "{i}[r_name] nestles herself against you, and you both eventually fall asleep."
+    "{i}[r_name]依偎在你身上，最终你们都睡着了。"
+
+# game/day38.rpy:966
+translate chinese day38_evening_choices_5c94707d:
+
+    # "{i}As you fall asleep, your mind wanders and settles once again on the image of Miley and Sabine..."
+    "{i}当你入睡时，你的思绪又飘忽不定，又停留在麦莉和萨宾的形象上……"
+
+# game/day38.rpy:1034
+translate chinese day38_discreet_e49295ef:
+
+    # "{i}As your cock leaves her mouth, a trail of saliva still connects it to her mouth, and she squats and lowers herself until the tip of your cock pushes against her moist entrance."
+    "{i}当你的鸡巴离开她的嘴时，一缕唾液仍然将它连接到她的嘴上，她蹲下并降低自己，直到你的鸡巴尖端顶住她潮湿的入口。"
+
+# game/day38.rpy:1066
+translate chinese day38_discreet_2008a234:
+
+    # "{i}When Adriana lets your member slip out of her, she remains seated upon you and grins."
+    "{i}当阿德里安娜让你的阴茎从她体内滑落时，她仍然坐在你身上并咧着嘴笑。"
+
+# game/day38.rpy:1338
+translate chinese day38_r_bj_40b41db1:
+
+    # "{i}As the wind caresses the bare skin of your cock, [r_name] jerks it agonizingly slowly, licking the tip with her tongue while looking at you with a devilish smile."
+    "{i}当风抚摸着你鸡巴裸露的皮肤时，[r_name]缓慢地痛苦地猛烈地抽动它，用舌头舔着尖端，同时带着邪恶的微笑看着你。"
+
+# game/day38.rpy:1351
+translate chinese day38_r_bj_5d678046:
+
+    # "{i}Any thought of getting caught is gone in an instant when your girlfriend's warm mouth wraps around the head of your cock."
+    "{i}当你姐姐温暖的嘴巴包住你的鸡巴头时，任何被抓住的想法都瞬间消失了。"
+
+# game/day38.rpy:1410
+translate chinese day38_r_bj_56de4412:
+
+    # "{i}You want to say more, but then [r_name] storms off, and you decide to go quietly as well, adding to [b_name]'s and [l_name]'s confusion."
+    "{i} 你想说更多，但随后 [r_name] 怒气冲冲地走了，你决定也安静地走，这让 [b_name] 和 [l_name] 更加困惑。"
+
+# game/day38.rpy:1518
+translate chinese day38_flashback_8736933c:
+
+    # s "I had fun last weekend, and you?"
+    s "上周末我玩得很开心，你呢？"
+
+# game/day38.rpy:1587
+translate chinese day38_flashback_995ac7ba:
+
+    # mi "You know this game where someone has to guess something about the other person, and if you guess correctly, that person has to drink?"
+    mi "你知道这个游戏，其中一个人必须猜测另一个人的一些事情，如果你猜对了，那个人就必须喝酒？"
+
+# game/day38.rpy:1632
+translate chinese day38_flashback_d4d8a067:
+
+    # mi "I've known you for so long, Sabine, and I never figured you for someone who'd like girls."
+    mi "我认识你这么久了，萨宾，我从来没想过你会喜欢女孩。"
+
+# game/day38.rpy:1701
+translate chinese day38_flashback_c3ddec26:
+
+    # "{i}Sabine was so wet that it made for an easy entrance, and I began fucking her with some confidence."
+    "{i}萨宾太湿了，所以很容易进入，我开始充满信心地操她。"
+
+# game/day38.rpy:1725
+translate chinese day38_flashback_35bf1499:
+
+    # "{i}Sabine's creamy pussy started overflowing with her juices, and I knew she was right on the verge of climax."
+    "{i}萨宾的奶油色阴户开始充满她的精液，我知道她正处于高潮的边缘。"
+
+# game/day38.rpy:1739
+translate chinese day38_flashback_2269a559:
+
+    # "{i}Sabine's orgasm triggered mine, and I stayed firmly rooted in her pussy, pumping her vagina full of cum."
+    "{i} 萨宾的高潮触发了我的高潮，我牢牢地扎根在她的阴户里，将她的阴道充满精液。"
+
+# game/day38.rpy:1742
+translate chinese day38_flashback_7358ff8e:
+
+    # "{i}After I pulled out, her pussy was filled to the brim with warm cum, and Sabine collapsed in ecstasy on her friend's naked body."
+    "{i}我拔出后，她的阴户充满了温暖的精液，萨宾欣喜若狂地倒在她朋友赤裸的身体上。"
 
 translate chinese strings:
 
-    # game/day38.rpy:54
+    # game/day38.rpy:57
     old "That's wonderful"
-    new ""
+    new "太棒了"
 
-    # game/day38.rpy:54
-    old "Get a morning-after pill"
-    new ""
-
-    # game/day38.rpy:195
+    # game/day38.rpy:199
     old "Tell her about [b_name] and [r_name]"
-    new ""
+    new "告诉她 [b_name] 和 [r_name] 的事"
 
-    # game/day38.rpy:385
-    old "Visit Discreet"
-    new ""
-
-    # game/day38.rpy:385
-    old "Go to the forest"
-    new ""
-
-    # game/day38.rpy:485
-    old "Ask [r_name] about college"
-    new ""
-
-    # game/day38.rpy:485
-    old "Ask [m_name] about the past"
-    new ""
-
-    # game/day38.rpy:584
+    # game/day38.rpy:604
     old "I could be the one"
-    new ""
+    new "我可能是那个"
 
-    # game/day38.rpy:584
-    old "Let it go"
-    new ""
-
-    # game/day38.rpy:821
+    # game/day38.rpy:849
     old "Be happy"
-    new ""
-
-    # game/day38.rpy:821
-    old "Acknowledge problem"
-    new ""
-
-    # game/day38.rpy:1083
-    old "Clean her ass"
-    new ""
-
-    # game/day38.rpy:1083
-    old "Stop here"
-    new ""
-
-    # game/day38.rpy:1103
-    old "Release it"
-    new ""
-
-    # game/day38.rpy:1103
-    old "Go further"
-    new ""
+    new "快乐"
 
