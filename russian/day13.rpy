@@ -4116,3 +4116,19 @@ translate russian day13_b_dildo_8dfab9e0:
     # "{i}[b_name] is too exhausted to even speak with you. The violence of her orgasm has pushed the dildo out of her asshole. You think you see a little smile around the corners of her mouth."
     "{i}[b_name] слишком устала, чтобы даже поговорить с тобой. Неистовство ее оргазма вытолкнуло фаллоимитатор из ее очка. Ты думаешь, что видишь легкую улыбку в уголках ее рта."
 
+# TODO: Translation updated at 2025-01-16 13:57
+
+# game/day13.rpy:457
+translate russian day13_choices_3fcda002:
+
+    # l "It sounds so dirty when you say it like that."
+    l "Когда ты так говоришь, это звучит так грязно."
+
+# TODO: Translation updated at 2025-01-20 09:56
+
+# game/day13.rpy:661
+translate russian day13_evening_choices_4107fb43:
+
+    # p "It's going to be a point of view type thing."
+    p "Придумаем что-нибудь с ракурсом."
+

@@ -5075,3 +5075,23 @@ translate russian day17_r_blowjob_7c9bff09:
     # "{i}[r_name] leaves you on the couch and silently climbs the stairs, back to Nia's bedroom."
     "{i}[r_name] оставляет вас на диване и молча поднимается по лестнице в спальню Нии."
 
+# TODO: Translation updated at 2025-01-22 10:43
+
+# game/day17.rpy:67
+translate russian day17_8a0fadda:
+
+    # p "{i}(I'm more interested in what [r_name] is planning on doing with Nia. Maybe I could come with.)xR"
+    p "{i}Меня больше интересует, что [r_name] планирует делать с Нией. Может, я смогу пойти с ним."
+
+# game/day17.rpy:740
+translate russian day17_r_blowjob_86103bbb:
+
+    # "{i}[r_name]'s mouth softly wraps around the tip of your cock and the film of precum is soon mixed with her saliva as she sucks and licks the tip. The first motions of her mouth on your dick are a bit awkward, but her look of concentration and willingness to learn makes it even hotter."
+    "{i}Рот [r_name] мягко обхватывает кончик твоего члена, и пленка предэякулята вскоре смешивается с ее слюной, когда она сосет и облизывает кончик. Первые движения ее рта по твоему члену немного неловкие, но ее сосредоточенность и готовность учиться делают его еще горячее."
+
+# game/day17.rpy:1033
+translate russian day17_n_sex_226c23ee:
+
+    # "{i}She blows you with the same great technique you experienced earlier this night. Her tongue is making rapid movements over your swollen head and you proceed to do the same with her pussy and clitoris."
+    "{i}Она поразит тебя той же великолепной техникой, которую ты испытал ранее этой ночью. Ее язык совершает быстрые движения по опухшей головке, а ты продолжаешь работать с ее киской и клитором."
+

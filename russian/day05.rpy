@@ -4020,3 +4020,11 @@ translate russian day05_masturbation_655ebe52_1:
     # p "{i}(That was so hot.)"
     p "{i}(Это было так горячо.)"
 
+# TODO: Translation updated at 2025-01-16 14:23
+
+# game/day05.rpy:902
+translate russian day05_restaurant_main_course_choices_f2477d6c:
+
+    # "{i}(You finish the main course. [l_name] complains she's too full for anything else, so you just order coffee.)"
+    "{i}(Вы заканчиваете основное блюдо. [L_name] жалуется, что она слишком наелась, поэтому вы просто заказываете кофе)"
+

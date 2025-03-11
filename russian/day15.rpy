@@ -5121,3 +5121,11 @@ translate russian day15_r_licking_22e9f436:
     # p "I love you too!"
     p "Я тоже тебя люблю!"
 
+# TODO: Translation updated at 2025-01-22 10:43
+
+# game/day15.rpy:316
+translate russian day15_choices_35adcdd5:
+
+    # r "Thank you for talking to me. I'm feeling more confident already."
+    r "Спасибо, что поговорил со мной. Я уже чувствую себя более уверенно."
+

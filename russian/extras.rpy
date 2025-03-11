@@ -7788,3 +7788,17 @@ translate russian extra_scene_14_ed6a4c98:
 
     # "{i}Your desire fuels the deep thrusts, and after a sensuous beginning, you fuck her harder than ever before."
     "{i}Ваше желание подпитывает глубокие толчки, и после чувственного начала вы трахаете ее сильнее, чем когда-либо прежде."
+# TODO: Translation updated at 2025-01-22 10:43
+
+# game/extras.rpy:629
+translate russian extra_scene_06_ingame_0ee38222:
+
+    # "{i}Rebeca angles herself in a certain way that maximizes the pleasure she receives from your dick, and slides up and down. Her warm, wet box massages your penis and takes you ever closer to the edge."
+    "{i}Ребека наклоняется так, чтобы получить максимальное удовольствие от твоего члена, и скользит вверх и вниз. Ее теплое, влажное лоно массирует твой пенис и подводит тебя все ближе к краю."
+
+# game/extras.rpy:632
+translate russian extra_scene_06_ingame_73e79060:
+
+    # "{i}She stares right into your eyes with unbridled lust, and you feel she's close to orgasm again. You grab her hips and pull her down hard each time she starts her downstroke, ramming the entire length of your cock inside of her."
+    "{i}Она смотрит прямо тебе в глаза с безудержным вожделением, и ты чувствуешь, что она снова близка к оргазму. Ты хватаешь ее за бедра и сильно тянешь вниз, каждый раз начиная движение вверх, проталкивая в нее всю длину своего члена."
+
