@@ -5359,3 +5359,17 @@ translate spanish day16_l_fingering_fdb98df6:
     # p "Good night, my darling [l_name]."
     p "Buenas noches, mi amor [l_name]."
 
+# TODO: Translation updated at 2025-01-22 10:44
+
+# game/day16.rpy:70
+translate spanish day16_choices_ebde02f1:
+
+    # p "In other words: they're trying to set up a network of people willing to snitch for free on their neighbors..."
+    p "En otras palabras: están tratando de establecer una red de personas dispuestas a delatar gratis a sus vecinos..."
+
+# game/day16.rpy:754
+translate spanish day16_b_restaurant_choices_soft_6dc0b879:
+
+    # "{i}[b_name] breathes deeply and seems to have completely forgotten her surroundings. You feel the smooth curves of her body beneath your hands. The smell of her perfume is exhilarating."
+    "[b_name] respira profundamente y parece haber olvidado por completo su entorno. Sientes las suaves curvas de su cuerpo debajo de tus manos. El olor de su perfume es estimulante."
+

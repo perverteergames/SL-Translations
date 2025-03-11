@@ -3501,4 +3501,11 @@ translate spanish day07_p_room_evening_choices_d717ed3d:
 translate spanish day07_p_room_evening_choices_34eda4f8:
 
     # r "Now I'm intrigued! Bring it on, mister!"
-    r "¡Ahora estoy intrigado! Adelante señor!"
+    r "¡Ahora estoy intrigado! Adelante señor!"# TODO: Translation updated at 2025-01-16 14:01
+
+# game/day07.rpy:694
+translate spanish day07_p_room_choices_00e111d8:
+
+    # ri "Cool! Just send an email with your personal details to this address."
+    ri "¡Genial! Simplemente envía un correo electrónico con tus datos personales a esta dirección."
+

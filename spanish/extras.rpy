@@ -7814,3 +7814,17 @@ translate spanish extra_scene_14_ed6a4c98:
 
     # "{i}Your desire fuels the deep thrusts, and after a sensuous beginning, you fuck her harder than ever before."
     "{i}Tu deseo alimenta las profundas embestidas y tras un sensual comienzo te la follas más fuerte que nunca."
+# TODO: Translation updated at 2025-01-22 10:44
+
+# game/extras.rpy:629
+translate spanish extra_scene_06_ingame_0ee38222:
+
+    # "{i}Rebeca angles herself in a certain way that maximizes the pleasure she receives from your dick, and slides up and down. Her warm, wet box massages your penis and takes you ever closer to the edge."
+   "{i}Rebeca se inclina en una certeza que maximiza el placer que recibe de tu polla, y se desliza hacia arriba y hacia abajo. Su cálido y húmedo coño masajea tu polla y te lleva cada vez más cerca del borde."
+
+# game/extras.rpy:632
+translate spanish extra_scene_06_ingame_73e79060:
+
+    # "{i}She stares right into your eyes with unbridled lust, and you feel she's close to orgasm again. You grab her hips and pull her down hard each time she starts her downstroke, ramming the entire length of your cock inside of her."
+   "{i}Te mira directamente a los ojos con lujuria desenfrenada y sientes que está cerca de un nuevo orgasmo. Agarras sus caderas y la empujas con fuerza cada vez que comienza su golpe hacia abajo, embistiendo toda la longitud de tu polla dentro de ella."
+

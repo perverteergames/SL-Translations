@@ -4135,3 +4135,19 @@ translate spanish day13_b_dildo_8dfab9e0:
     # "{i}[b_name] is too exhausted to even speak with you. The violence of her orgasm has pushed the dildo out of her asshole. You think you see a little smile around the corners of her mouth."
     "{i}[b_name] está demasiado exhausta para siquiera hablar contigo. La violencia de su orgasmo ha sacado el consolador de su culo. Crees que ves una pequeña sonrisa en las comisuras de sus labios."
 
+# TODO: Translation updated at 2025-01-16 14:01
+
+# game/day13.rpy:457
+translate spanish day13_choices_3fcda002:
+
+    # l "It sounds so dirty when you say it like that."
+    l "Suena muy sucio cuando lo dices así."
+
+# TODO: Translation updated at 2025-01-20 09:56
+
+# game/day13.rpy:661
+translate spanish day13_evening_choices_4107fb43:
+
+    # p "It's going to be a point of view type thing."
+    p "Va a un tipo de punto de vista."
+

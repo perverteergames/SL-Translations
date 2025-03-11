@@ -5074,3 +5074,23 @@ translate spanish day17_r_blowjob_7c9bff09:
     # "{i}[r_name] leaves you on the couch and silently climbs the stairs, back to Nia's bedroom."
     "{i}[r_name] te deja en el sofá y sube en silencio las escaleras de vuelta a la habitación de Nia"
 
+# TODO: Translation updated at 2025-01-22 10:44
+
+# game/day17.rpy:67
+translate spanish day17_8a0fadda:
+
+    # p "{i}(I'm more interested in what [r_name] is planning on doing with Nia. Maybe I could come with.)xR"
+    p "{i}Estoy más interesado en lo que [r_name] está planeando hacer con Nia. Quizás podría ir."
+
+# game/day17.rpy:740
+translate spanish day17_r_blowjob_86103bbb:
+
+    # "{i}[r_name]'s mouth softly wraps around the tip of your cock and the film of precum is soon mixed with her saliva as she sucks and licks the tip. The first motions of her mouth on your dick are a bit awkward, but her look of concentration and willingness to learn makes it even hotter."
+    "{i}La boca de [r_name] se enrolla suavemente alrededor de la punta de tu polla y la película de precum pronto se mezcla con su saliva mientras chupa y lame la punta. Los primeros movimientos de su boca en tu polla son un poco incómodos , pero su aspecto de concentración y disposición para aprender lo hace aún más caliente.”"
+
+# game/day17.rpy:1033
+translate spanish day17_n_sex_226c23ee:
+
+    # "{i}She blows you with the same great technique you experienced earlier this night. Her tongue is making rapid movements over your swollen head and you proceed to do the same with her pussy and clitoris."
+    "{i}Te golpea con la misma gran técnica que experimentaste antes esa noche. Su lengua hace movimientos rápidos sobre tu hinchada cabeza y tú haces lo mismo con su coño y su clítoris."
+
