@@ -3509,3 +3509,11 @@ translate brazilian day07_p_room_evening_choices_34eda4f8:
     # r "Now I'm intrigued! Bring it on, mister!"
     r "Agora estou intrigada! Manda ver, senhor!"
 
+# TODO: Translation updated at 2025-01-16 13:46
+
+# game/day07.rpy:694
+translate brazilian day07_p_room_choices_00e111d8:
+
+    # ri "Cool! Just send an email with your personal details to this address."
+    ri "Legal! Basta enviar um e-mail com seus dados pessoais para este endereço."
+

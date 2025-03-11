@@ -7821,3 +7821,17 @@ translate brazilian extra_scene_14_ed6a4c98:
     # "{i}Your desire fuels the deep thrusts, and after a sensuous beginning, you fuck her harder than ever before."
     "{i}Seu desejo alimenta as enfiadas profundas e oferece um começo sensual, você a fode mais forte que nunca."
 
+# TODO: Translation updated at 2025-01-22 10:24
+
+# game/extras.rpy:629
+translate brazilian extra_scene_06_ingame_0ee38222:
+
+    # "{i}Rebeca angles herself in a certain way that maximizes the pleasure she receives from your dick, and slides up and down. Her warm, wet box massages your penis and takes you ever closer to the edge."
+    "{i}Rebeca se angula de uma maneira que maximiza o prazer que recebe do seu pau, subindo e descendo nele. A boceta quente e molhada dela massageia seu pênis e o leva cada vez mais perto clímax."
+
+# game/extras.rpy:632
+translate brazilian extra_scene_06_ingame_73e79060:
+
+    # "{i}She stares right into your eyes with unbridled lust, and you feel she's close to orgasm again. You grab her hips and pull her down hard each time she starts her downstroke, ramming the entire length of your cock inside of her."
+    "{i}Ela encara direto nos seus olhos com muito desejo, e você sente que ela está perto do orgasmo de novo. Você segura ela e puxa ela para baixo com força cada vez, enfiando todo o comprimento do seu pau dentro dela."
+

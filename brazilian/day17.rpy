@@ -5077,3 +5077,23 @@ translate brazilian day17_r_blowjob_7c9bff09:
     # "{i}[r_name] leaves you on the couch and silently climbs the stairs, back to Nia's bedroom."
     "{i}[r_name] deixa você no sofá e sobe silenciosamente as escadas de volta para o quarto de Nia"
 
+# TODO: Translation updated at 2025-01-22 10:24
+
+# game/day17.rpy:67
+translate brazilian day17_8a0fadda:
+
+    # p "{i}(I'm more interested in what [r_name] is planning on doing with Nia. Maybe I could come with.)xR"
+    p "{i}Eu estou mais interessado no que a [r_name] está planejando fazer com a Nia. Talvez eu possa ir com ela."
+
+# game/day17.rpy:740
+translate brazilian day17_r_blowjob_86103bbb:
+
+    # "{i}[r_name]'s mouth softly wraps around the tip of your cock and the film of precum is soon mixed with her saliva as she sucks and licks the tip. The first motions of her mouth on your dick are a bit awkward, but her look of concentration and willingness to learn makes it even hotter."
+    "{i}A boca da [r_name] envolve suavemente a ponta de seu pau e a película de fluidos logo se mistura com sua saliva enquanto ela chupa e lambe a ponta. Os primeiros movimentos da boca dela em seu pau são um pouco estranhos, mas seu olhar de concentração e vontade de aprender deixam isso ainda mais gostoso."
+
+# game/day17.rpy:1033
+translate brazilian day17_n_sex_226c23ee:
+
+    # "{i}She blows you with the same great technique you experienced earlier this night. Her tongue is making rapid movements over your swollen head and you proceed to do the same with her pussy and clitoris."
+    "{i}Ela te chupa com a mesma ótima técnica que você experienciou mais cedo essa noite. A língua dela fazendo movimentos rápidos por cima da sua cabeça inchada e você procede para fazer o mesmo com a boceta e clitóris dela."
+

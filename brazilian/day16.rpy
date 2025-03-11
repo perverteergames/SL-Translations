@@ -5363,3 +5363,17 @@ translate brazilian day16_l_fingering_fdb98df6:
     # p "Good night, my darling [l_name]."
     p "Boa noite, minha querida [l_name]."
 
+# TODO: Translation updated at 2025-01-22 10:24
+
+# game/day16.rpy:70
+translate brazilian day16_choices_ebde02f1:
+
+    # p "In other words: they're trying to set up a network of people willing to snitch for free on their neighbors..."
+    p "Em outras palavras: eles estão tentando criar uma rede de pessoas dispostas a delatar de graça sobre seus vizinhos..."
+
+# game/day16.rpy:754
+translate brazilian day16_b_restaurant_choices_soft_6dc0b879:
+
+    # "{i}[b_name] breathes deeply and seems to have completely forgotten her surroundings. You feel the smooth curves of her body beneath your hands. The smell of her perfume is exhilarating."
+    "[b_name] respira profundamente e parece ter completamente esquecido os arredores dela. Você sente as suaves curvas do corpo dela sob suas mãos. O cheiro do perfume dela é incrível."
+

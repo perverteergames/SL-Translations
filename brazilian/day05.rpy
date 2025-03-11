@@ -4021,3 +4021,11 @@ translate brazilian day05_masturbation_655ebe52_1:
     # p "{i}(That was so hot.)"
     p "{i}(Isso foi tão gostoso.)"
 
+# TODO: Translation updated at 2025-01-16 14:26
+
+# game/day05.rpy:902
+translate brazilian day05_restaurant_main_course_choices_f2477d6c:
+
+    # "{i}(You finish the main course. [l_name] complains she's too full for anything else, so you just order coffee.)"
+    "{i}(Vocês terminam o prato principal. [l_name] reclama que está cheia demais para qualquer outra coisa, então vocês só pedem café.)"
+

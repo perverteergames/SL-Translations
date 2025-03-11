@@ -4137,3 +4137,19 @@ translate brazilian day13_b_dildo_8dfab9e0:
     # "{i}[b_name] is too exhausted to even speak with you. The violence of her orgasm has pushed the dildo out of her asshole. You think you see a little smile around the corners of her mouth."
     "{i}[b_name] está exausta demais para ao menos conversar com você. A violência do orgasmo empurrou o dildo para fora de seu cu. Você acha que vê um pequeno sorriso nos cantos da boca."
 
+# TODO: Translation updated at 2025-01-16 13:46
+
+# game/day13.rpy:457
+translate brazilian day13_choices_3fcda002:
+
+    # l "It sounds so dirty when you say it like that."
+    l "Mas soa tão sujo quando você fala disso assim."
+
+# TODO: Translation updated at 2025-01-20 09:40
+
+# game/day13.rpy:661
+translate brazilian day13_evening_choices_4107fb43:
+
+    # p "It's going to be a point of view type thing."
+    p "Vai ser uma coisa de ponto de vista."
+
