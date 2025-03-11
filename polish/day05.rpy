@@ -4017,3 +4017,11 @@ translate polish day05_masturbation_655ebe52_1:
     # p "{i}(That was so hot.)"
     p "{i}(To było ekscytujące.)"
 
+# TODO: Translation updated at 2025-01-16 14:24
+
+# game/day05.rpy:902
+translate polish day05_restaurant_main_course_choices_f2477d6c:
+
+    # "{i}(You finish the main course. [l_name] complains she's too full for anything else, so you just order coffee.)"
+    "{i}Kończycie główne danie. Liza stwierdza, że już nic więcej nie zmieści, więc zamawiacie już tylko kawę."
+

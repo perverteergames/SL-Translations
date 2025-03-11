@@ -134,3 +134,11 @@ translate polish strings:
     old "Day 139 - 145"
     new "Dzień 139 - 145"
 
+# TODO: Translation updated at 2025-01-22 10:42
+
+translate polish strings:
+
+    # game/scenes.rpy:3
+    old "Extra #7: Riley"
+    new "Dodatek #7: Riley"
+

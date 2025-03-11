@@ -4100,3 +4100,19 @@ translate polish day13_b_dildo_8dfab9e0:
     # "{i}[b_name] is too exhausted to even speak with you. The violence of her orgasm has pushed the dildo out of her asshole. You think you see a little smile around the corners of her mouth."
     "{i}[b_name] jest zbyt wyczerpana, aby nawet z tobą rozmawiać Gwałtowność jej orgazmu wypchnęła dildo z jej tyłka Wydaje ci się, że widzisz mały uśmiech w kącikach jej ust."
 
+# TODO: Translation updated at 2025-01-16 13:55
+
+# game/day13.rpy:457
+translate polish day13_choices_3fcda002:
+
+    # l "It sounds so dirty when you say it like that."
+    l "To brzmi nieprzyzwoicie kiedy tak o tym mówisz."
+
+# TODO: Translation updated at 2025-01-20 09:55
+
+# game/day13.rpy:661
+translate polish day13_evening_choices_4107fb43:
+
+    # p "It's going to be a point of view type thing."
+    p "To raczej będzie nagranie z pierwszej osoby."
+

@@ -7872,3 +7872,17 @@ translate polish extra_scene_23_c60a54c6:
     # "{i}The violence of your attack on her pussy is something you can't keep up for long, however, and you feel your orgasm mounting."
     "{i}Gwałtowność Twoich pchnięć na jej cipkę jest czymś, czego nie nie da się długo wytrzymać i czujesz, że zbliża Twój orgazm."
 
+# TODO: Translation updated at 2025-01-22 10:42
+
+# game/extras.rpy:629
+translate polish extra_scene_06_ingame_0ee38222:
+
+    # "{i}Rebeca angles herself in a certain way that maximizes the pleasure she receives from your dick, and slides up and down. Her warm, wet box massages your penis and takes you ever closer to the edge."
+    "{i}Rebeka ustawia się pod konkretnym kątem, który maksymalizuje przyjemność, jaką czerpie z Twojego penisa, i ślizga się w górę i w dół. Jej ciepłe, mokre wnętrze masuje Twojego fiuta i zbliża Cię do orgazmu."
+
+# game/extras.rpy:632
+translate polish extra_scene_06_ingame_73e79060:
+
+    # "{i}She stares right into your eyes with unbridled lust, and you feel she's close to orgasm again. You grab her hips and pull her down hard each time she starts her downstroke, ramming the entire length of your cock inside of her."
+    "{i}Patrzy Ci prosto w oczy z niepohamowaną żądzą i czujesz, że zaraz znowu dojdzie. Chwytasz ją za biodra i mocno nabijasz ją na swojego penisa, za każdym razem, gdy zaczyna się opuszczać, wbijając się w nią na całą długość."
+
