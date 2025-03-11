@@ -134,3 +134,11 @@ translate chinese strings:
     old "Day 139 - 145"
     new "第 139 - 145 天"
 
+# TODO: Translation updated at 2025-01-22 10:27
+
+translate chinese strings:
+
+    # game/scenes.rpy:3
+    old "Extra #7: Riley"
+    new "号外 7：莱利"
+

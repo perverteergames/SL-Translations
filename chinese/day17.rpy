@@ -3919,3 +3919,23 @@ translate chinese strings:
     old "Go back to the couch"
     new "回到沙发上"
 
+# TODO: Translation updated at 2025-01-22 10:27
+
+# game/day17.rpy:67
+translate chinese day17_8a0fadda:
+
+    # p "{i}(I'm more interested in what [r_name] is planning on doing with Nia. Maybe I could come with.)xR"
+    p "{i}我对 [r_name] 计划与 妮娅 做什么更感兴趣。也许我可以一起去。"
+
+# game/day17.rpy:740
+translate chinese day17_r_blowjob_86103bbb:
+
+    # "{i}[r_name]'s mouth softly wraps around the tip of your cock and the film of precum is soon mixed with her saliva as she sucks and licks the tip. The first motions of her mouth on your dick are a bit awkward, but her look of concentration and willingness to learn makes it even hotter."
+    "{i}[r_name]的嘴轻轻地包住你阴茎的尖端，当她吮吸和舔舐尖端时，前列腺液很快就与她的唾液混合。她的嘴在你鸡巴上的第一个动作有点尴尬，但她专注的表情和愿意学习的样子让这一切变得更加火热。"
+
+# game/day17.rpy:1033
+translate chinese day17_n_sex_226c23ee:
+
+    # "{i}She blows you with the same great technique you experienced earlier this night. Her tongue is making rapid movements over your swollen head and you proceed to do the same with her pussy and clitoris."
+    "{i}她用你今晚早些时候经历过的同样出色的技巧来打击你。她的舌头在你肿胀的头上快速移动，你也对她的阴户和阴蒂做同样的事情。"
+

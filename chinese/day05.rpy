@@ -2972,3 +2972,11 @@ translate chinese strings:
     old "Stop masturbating"
     new "停止自慰"
 
+# TODO: Translation updated at 2025-01-16 14:26
+
+# game/day05.rpy:902
+translate chinese day05_restaurant_main_course_choices_f2477d6c:
+
+    # "{i}(You finish the main course. [l_name] complains she's too full for anything else, so you just order coffee.)"
+    "{i}(你吃完主菜。[l_name]抱怨她吃得太饱了，所以你就点了咖啡)"
+

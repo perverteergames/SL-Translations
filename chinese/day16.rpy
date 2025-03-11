@@ -3939,3 +3939,17 @@ translate chinese strings:
     old "Ignore her"
     new "别理她"
 
+# TODO: Translation updated at 2025-01-22 10:27
+
+# game/day16.rpy:70
+translate chinese day16_choices_ebde02f1:
+
+    # p "In other words: they're trying to set up a network of people willing to snitch for free on their neighbors..."
+    p "换句话说：他们正试图建立一个愿意免费向邻居告密的人网络。"
+
+# game/day16.rpy:754
+translate chinese day16_b_restaurant_choices_soft_6dc0b879:
+
+    # "{i}[b_name] breathes deeply and seems to have completely forgotten her surroundings. You feel the smooth curves of her body beneath your hands. The smell of her perfume is exhilarating."
+    "[b_name]深深地呼吸着，似乎完全忘记了周围的环境。你感觉到她身体在你的手下光滑的曲线。她的香水味令人心旷神怡。"
+

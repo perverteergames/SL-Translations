@@ -2487,3 +2487,11 @@ translate chinese strings:
     old "French kiss"
     new "法式接吻"
 
+# TODO: Translation updated at 2025-01-16 13:49
+
+# game/day07.rpy:694
+translate chinese day07_p_room_choices_00e111d8:
+
+    # ri "Cool! Just send an email with your personal details to this address."
+    ri "酷！只需将包含你个人详细信息的电子邮件发送至此地址即可。"
+

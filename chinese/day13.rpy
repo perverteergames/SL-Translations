@@ -2947,3 +2947,19 @@ translate chinese strings:
     old "Ask anyway"
     new "无论如何都要问"
 
+# TODO: Translation updated at 2025-01-16 13:49
+
+# game/day13.rpy:457
+translate chinese day13_choices_3fcda002:
+
+    # l "It sounds so dirty when you say it like that."
+    l "当你这样说的时候，听起来很肮脏。"
+
+# TODO: Translation updated at 2025-01-20 09:41
+
+# game/day13.rpy:661
+translate chinese day13_evening_choices_4107fb43:
+
+    # p "It's going to be a point of view type thing."
+    p "这将是一个观点类型的事情。"
+

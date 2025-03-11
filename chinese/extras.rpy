@@ -5431,3 +5431,17 @@ translate chinese extra_scene_23_c60a54c6:
     # "{i}The violence of your attack on her pussy is something you can't keep up for long, however, and you feel your orgasm mounting."
     "{i}然而，你暴力地攻击她的小穴是无法长时间保持的，你感觉到你的性高潮越来越强烈。"
 
+# TODO: Translation updated at 2025-01-22 10:27
+
+# game/extras.rpy:629
+translate chinese extra_scene_06_ingame_0ee38222:
+
+    # "{i}Rebeca angles herself in a certain way that maximizes the pleasure she receives from your dick, and slides up and down. Her warm, wet box massages your penis and takes you ever closer to the edge."
+    "{i}丽贝卡以某种角度让她从你的鸡巴上获得最大的快感，然后上下滑动。她温暖、潮湿的盒子按摩你的阴茎，让你更接近边缘。"
+
+# game/extras.rpy:632
+translate chinese extra_scene_06_ingame_73e79060:
+
+    # "{i}She stares right into your eyes with unbridled lust, and you feel she's close to orgasm again. You grab her hips and pull her down hard each time she starts her downstroke, ramming the entire length of your cock inside of her."
+    "{i}她用肆无忌惮的欲望直视着你的眼睛，你感觉她又接近高潮了。每次开始她的向下冲程时，你都会抓住她的臀部，用力将她拉下来，将整个阴茎都塞进她体内。"
+

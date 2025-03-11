@@ -3721,3 +3721,11 @@ translate chinese strings:
     old "Don't want to"
     new "不想"
 
+# TODO: Translation updated at 2025-01-22 10:27
+
+# game/day15.rpy:316
+translate chinese day15_choices_35adcdd5:
+
+    # r "Thank you for talking to me. I'm feeling more confident already."
+    r "谢谢你跟我说话。我已经更有信心了。"
+
