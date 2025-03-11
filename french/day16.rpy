@@ -5423,3 +5423,17 @@ translate french day16_l_fingering_fdb98df6:
     # p "Good night, my darling [l_name]."
     p "Bonne nuit ma chérie [l_name]"
 
+# TODO: Translation updated at 2025-01-22 10:35
+
+# game/day16.rpy:70
+translate french day16_choices_ebde02f1:
+
+    # p "In other words: they're trying to set up a network of people willing to snitch for free on their neighbors..."
+    p "En d'autres termes : ils essaient de mettre en place un réseau de personnes prêtes à dénoncer gratuitement leurs voisins."
+
+# game/day16.rpy:754
+translate french day16_b_restaurant_choices_soft_6dc0b879:
+
+    # "{i}[b_name] breathes deeply and seems to have completely forgotten her surroundings. You feel the smooth curves of her body beneath your hands. The smell of her perfume is exhilarating."
+    "{i}[b_name] respire profondément et semble avoir complètement oublié son environnement. Vous sentez les courbes lisses de son corps sous vos mains. L'odeur de son parfum est exaltante."
+

@@ -5147,3 +5147,23 @@ translate french day17_r_blowjob_7c9bff09:
     # "{i}[r_name] leaves you on the couch and silently climbs the stairs, back to Nia's bedroom."
     "{i}[r_name] te laisse sur le canapé et monte silencieusement les escaliers jusqu'à la chambre de Nia"
 
+# TODO: Translation updated at 2025-01-22 10:35
+
+# game/day17.rpy:67
+translate french day17_8a0fadda:
+
+    # p "{i}(I'm more interested in what [r_name] is planning on doing with Nia. Maybe I could come with.)xR"
+    p "{i}(Je suis plus intéressé par ce que [r_name] compte faire avec Nia. Je pourrais peut-être aller avec elle.)"
+
+# game/day17.rpy:740
+translate french day17_r_blowjob_86103bbb:
+
+    # "{i}[r_name]'s mouth softly wraps around the tip of your cock and the film of precum is soon mixed with her saliva as she sucks and licks the tip. The first motions of her mouth on your dick are a bit awkward, but her look of concentration and willingness to learn makes it even hotter."
+    "{i}La bouche de [r_name] s'enroule doucement autour de votre bite et le pré-sperme se mélange rapidement à sa salive quand elle suce et lèche la pointe. Les premiers mouvements de sa bouche sur votre bite sont un peu gênants, mais son regard et sa volonté d'apprendre la rendent encore plus excitante."
+
+# game/day17.rpy:1033
+translate french day17_n_sex_226c23ee:
+
+    # "{i}She blows you with the same great technique you experienced earlier this night. Her tongue is making rapid movements over your swollen head and you proceed to do the same with her pussy and clitoris."
+    "{i}Nia vous suce avec la même technique que vous avez expérimenté plus tôt dans la soirée. Sa langue fait des mouvements rapides sur votre gland et vous faites la même chose avec sa chatte et son clitoris."
+

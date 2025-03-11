@@ -134,3 +134,11 @@ translate french strings:
     old "Day 139 - 145"
     new "Jour 139 - 145"
 
+# TODO: Translation updated at 2025-01-22 10:35
+
+translate french strings:
+
+    # game/scenes.rpy:3
+    old "Extra #7: Riley"
+    new "Extra #7 : Riley"
+

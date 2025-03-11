@@ -4139,3 +4139,11 @@ translate french day05_masturbation_655ebe52_1:
     # p "{i}(That was so hot.)"
     p "{i}(C'était si chaud)"
 
+# TODO: Translation updated at 2025-01-16 14:25
+
+# game/day05.rpy:902
+translate french day05_restaurant_main_course_choices_f2477d6c:
+
+    # "{i}(You finish the main course. [l_name] complains she's too full for anything else, so you just order coffee.)"
+    "{i}(Vous finissez le plat principal. [l_name] se plaint qu'elle à trop mangé pour avaler autre chose, vous commandez juste un café.)"
+

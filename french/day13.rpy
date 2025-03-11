@@ -4300,3 +4300,19 @@ translate french day13_b_dildo_8dfab9e0:
     # "{i}[b_name] is too exhausted to even speak with you. The violence of her orgasm has pushed the dildo out of her asshole. You think you see a little smile around the corners of her mouth."
     "{i}La violence de son orgasme a poussé le gode hors de son trou du cul Vous croyez voir un petit sourire aux coins de sa bouche"
 
+# TODO: Translation updated at 2025-01-16 13:50
+
+# game/day13.rpy:457
+translate french day13_choices_3fcda002:
+
+    # l "It sounds so dirty when you say it like that."
+    l "C'est tellement sale quand tu le dis comme ça."
+
+# TODO: Translation updated at 2025-01-20 09:41
+
+# game/day13.rpy:661
+translate french day13_evening_choices_4107fb43:
+
+    # p "It's going to be a point of view type thing."
+    p "C'est une question de point de vue."
+

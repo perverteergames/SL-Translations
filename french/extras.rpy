@@ -8269,3 +8269,17 @@ translate french extra_scene_14_ed6a4c98:
 
     # "{i}Your desire fuels the deep thrusts, and after a sensuous beginning, you fuck her harder than ever before."
     "{i}Votre désir alimente les poussées profondes et, après un début sensuel, vous la baisez plus fort que jamais."
+# TODO: Translation updated at 2025-01-22 10:35
+
+# game/extras.rpy:629
+translate french extra_scene_06_ingame_0ee38222:
+
+    # "{i}Rebeca angles herself in a certain way that maximizes the pleasure she receives from your dick, and slides up and down. Her warm, wet box massages your penis and takes you ever closer to the edge."
+    "{i}Rebeca s'incline d'une certaine façon pour maximiser le plaisir qu'elle reçoit de votre bite qui glisse en elle. Sa chatte chaude et humide masse votre pénis et vous rapproche de plus en plus de votre limite."
+
+# game/extras.rpy:632
+translate french extra_scene_06_ingame_73e79060:
+
+    # "{i}She stares right into your eyes with unbridled lust, and you feel she's close to orgasm again. You grab her hips and pull her down hard each time she starts her downstroke, ramming the entire length of your cock inside of her."
+    "{i}Elle vous regarde droit dans les yeux avec un regard de luxure débridée, vous sentez qu'elle est de nouveau proche de l'orgasme. Vous saisissez ses hanches et vous la ramenez vers vous à chaque fois qu'elle commence à descendre, enfonçant toute votre longueur dans sa chatte."
+

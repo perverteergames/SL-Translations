@@ -5214,3 +5214,11 @@ translate french day15_r_licking_22e9f436:
     # p "I love you too!"
     p "Je t'aime aussi !"
 
+# TODO: Translation updated at 2025-01-22 10:35
+
+# game/day15.rpy:316
+translate french day15_choices_35adcdd5:
+
+    # r "Thank you for talking to me. I'm feeling more confident already."
+    r "Merci de m'avoir parlé. Je me sens déjà plus confiante."
+
