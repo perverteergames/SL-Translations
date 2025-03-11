@@ -1198,7 +1198,7 @@ translate turkish day07_p_room_choices_aed7883c:
 translate turkish day07_p_room_choices_e4723d4f:
 
     # "{i}(As you move your hand between her thighs [b_name] tries to close her legs in vain.)"
-    "{i}(Elinizi kalçalarının arasında gezdirirken [b_adı] bacaklarını boşuna kapatmaya çalışıyor.)"
+    "{i}(Elinizi kalçalarının arasında gezdirirken [b_name] bacaklarını boşuna kapatmaya çalışıyor.)"
 
 # game/day07.rpy:404
 translate turkish day07_p_room_choices_f2a76648:
@@ -2242,7 +2242,7 @@ translate turkish day07_p_room_choices_8730e94d:
 translate turkish day07_p_room_choices_9a6e97f6:
 
     # p "{i}(It's nearly time to meet [b_name].)"
-    p "{i}(Neredeyse [b_adı] ile buluşma vakti geldi.)"
+    p "{i}(Neredeyse [b_name] ile buluşma vakti geldi.)"
 
 # game/day07.rpy:698
 translate turkish day07_p_room_choices_ec1cda98:
@@ -2374,7 +2374,7 @@ translate turkish day07_alley_95c78bf4:
 translate turkish day07_alley_5b4d4006:
 
     # "{i}At the end of the second hour, just when you thought nobody was interested in the money [b_name] left under the boxes, you hear someone approaching."
-    "{i}İkinci saatin sonunda, tam da kimsenin [b_adı]'nın kutuların altına bıraktığı parayla ilgilenmediğini düşünürken, birinin yaklaştığını duyarsınız."
+    "{i}İkinci saatin sonunda, tam da kimsenin [b_name]'nın kutuların altına bıraktığı parayla ilgilenmediğini düşünürken, birinin yaklaştığını duyarsınız."
 
 # game/day07.rpy:754
 translate turkish day07_alley_9e744a9e:
@@ -2872,7 +2872,7 @@ translate turkish day07_p_room_evening_choices_049ffcf9:
 translate turkish day07_p_room_evening_choices_a2060374:
 
     # m "Not sure if it's my place, but [b_name] confided in me that you helped her immensely."
-    m "Bana düşer mi bilmiyorum ama [b_adı] ona çok yardımcı olduğunuzu söyledi."
+    m "Bana düşer mi bilmiyorum ama [b_name] ona çok yardımcı olduğunuzu söyledi."
 
 # game/day07.rpy:908
 translate turkish day07_p_room_evening_choices_d1576e20:
@@ -3088,7 +3088,7 @@ translate turkish day07_p_room_evening_choices_c59efdb8:
 translate turkish day07_p_room_evening_choices_e1914583:
 
     # "{i}Suddenly a giggling [r_name] kisses you on the mouth."
-    "{i}Birdenbire kıkırdayan bir [r_adı] seni dudağından öpüyor."
+    "{i}Birdenbire kıkırdayan bir [r_name] seni dudağından öpüyor."
 
 # game/day07.rpy:968
 translate turkish day07_p_room_evening_choices_eba1b452:
@@ -3367,3 +3367,11 @@ translate turkish strings:
     # game/day07.rpy:972
     old "French kiss"
     new "Fransız öpücüğü"
+# TODO: Translation updated at 2025-01-16 14:11
+
+# game/day07.rpy:694
+translate turkish day07_p_room_choices_00e111d8:
+
+    # ri "Cool! Just send an email with your personal details to this address."
+    ri "Harika! Bu adrese kişisel bilgilerinizi içeren bir e-posta göndermeniz yeterli."
+

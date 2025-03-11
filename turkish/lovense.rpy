@@ -72,5 +72,5 @@ translate turkish strings:
 
     # game/lovense.rpy:422
     old "{b}NOTE:{/b} If you make a purchase by clicking the button above, I may earn a small commission at no extra cost to you. I only recommend products I personally use and trust."
-    new "{NOT:{/b} Yukarıdaki düğmeye tıklayarak bir satın alma işlemi yaparsanız, size ekstra bir ücret ödemeden küçük bir komisyon kazanabilirim. Sadece şahsen kullandığım ve güvendiğim ürünleri tavsiye ediyorum."
+    new "{b}NOT:{/b} Yukarıdaki düğmeye tıklayarak bir satın alma işlemi yaparsanız, size ekstra bir ücret ödemeden küçük bir komisyon kazanabilirim. Sadece şahsen kullandığım ve güvendiğim ürünleri tavsiye ediyorum."
 

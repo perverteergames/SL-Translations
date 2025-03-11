@@ -1402,7 +1402,7 @@ translate turkish day02_living_room_conversation_168bae2f:
 translate turkish day02_living_room_conversation_77a3770a:
 
     # l "It's a shame that Mom and [b_name] couldn't join us. But I have to say I've missed this."
-    l "Annem ve [b_adı]'nın bize katılamaması çok yazık. Ama bunu özlediğimi söylemeliyim."
+    l "Annem ve [b_name]'nın bize katılamaması çok yazık. Ama bunu özlediğimi söylemeliyim."
 
 # game/day02.rpy:595
 translate turkish day02_living_room_conversation_1a0edc7b:
@@ -1594,7 +1594,7 @@ translate turkish day02_night_visit_choices_e3c6ce78:
 translate turkish day02_night_visit_choices_64b9c712:
 
     # p "{i}([b_name] just came home from work.)"
-    p "{i}([b_adı] az önce işten eve geldi.)"
+    p "{i}([b_name] az önce işten eve geldi.)"
 
 # game/day02.rpy:683
 translate turkish day02_night_visit_choices_4bec70d6:
@@ -1630,7 +1630,7 @@ translate turkish day02_night_visit_choices_1e786cb0:
 translate turkish day02_night_visit_choices_8a2c25fb:
 
     # p "{i}([m_name] still isn't home.)"
-    p "{i}([m_adı] hala evde değil.)"
+    p "{i}([m_name] hala evde değil.)"
 
 # game/day02.rpy:705
 translate turkish day02_night_visit_choices_2a350259:

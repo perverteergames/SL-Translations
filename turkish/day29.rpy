@@ -2998,7 +2998,7 @@ translate turkish day29_l_delivery_2d14c696:
 translate turkish day29_l_delivery_39f01e53:
 
     # p "Ah, so you talked to [b_name] about that."
-    p "Ah, demek [b_adı] ile bu konuda konuştun."
+    p "Ah, demek [b_name] ile bu konuda konuştun."
 
 # game/day29.rpy:767
 translate turkish day29_l_delivery_58bdfe61:

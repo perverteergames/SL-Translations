@@ -2110,7 +2110,7 @@ translate turkish day22_park_post_679cf4f6:
 translate turkish day22_park_post_1d476002:
 
     # "{i}Music is playing as you enter the room, and [m_name] is lying on the couch."
-    "{i}Siz odaya girdiğinizde müzik çalıyor ve [m_adı] kanepede uzanıyor."
+    "{i}Siz odaya girdiğinizde müzik çalıyor ve [m_name] kanepede uzanıyor."
 
 # game/day22.rpy:618
 translate turkish day22_park_post_70332ef4:
@@ -3964,7 +3964,7 @@ translate turkish day22_evening_choices_f6f8bad3_1:
 translate turkish day22_evening_choices_9cb35394:
 
     # p "{i}(I think [b_name] deserves a visit before I go to sleep.)"
-    p "{i}(Bence [b_adı] uyumadan önce bir ziyareti hak ediyor.)"
+    p "{i}(Bence [b_name] uyumadan önce bir ziyareti hak ediyor.)"
 
 # game/day22.rpy:1050
 translate turkish day22_evening_choices_e909ed81:

@@ -16,7 +16,7 @@ translate turkish day35_9ef95fcd:
 translate turkish day35_2954b64e:
 
     # "{i}But both [b_name] and [r_name] are still there with you."
-    "{i}Ama hem [b_adı] hem de [r_adı] hala orada seninle birlikte."
+    "{i}Ama hem [b_name] hem de [r_name] hala orada seninle birlikte."
 
 # game/day35.rpy:33
 translate turkish day35_c69e41c9:
@@ -622,7 +622,7 @@ translate turkish day35_choices_3ed06281:
 translate turkish day35_choices_0968292b:
 
     # "{i}Megan nods at you as you point at the changing booth next to [b_name]."
-    "{i}Megan [b_adı]'nın yanındaki soyunma kabinini işaret ederken size başını sallıyor."
+    "{i}Megan [b_name]'nın yanındaki soyunma kabinini işaret ederken size başını sallıyor."
 
 # game/day35.rpy:191
 translate turkish day35_choices_f4afae78:
@@ -712,13 +712,13 @@ translate turkish day35_choices_85076b7f:
 translate turkish day35_choices_6753125f:
 
     # "{i}After you leave the booth it takes a while for [b_name] to come out as well."
-    "{i}Siz kabinden çıktıktan sonra [b_adı]'nın da çıkması biraz zaman alıyor."
+    "{i}Siz kabinden çıktıktan sonra [b_name]'nın da çıkması biraz zaman alıyor."
 
 # game/day35.rpy:218
 translate turkish day35_choices_fc6b9021:
 
     # "{i}It takes some time before [b_name] emerges from the booth with the next outfit."
-    "{i} [b_adı]'nın bir sonraki kıyafetle kabinden çıkması biraz zaman alıyor."
+    "{i} [b_name]'nın bir sonraki kıyafetle kabinden çıkması biraz zaman alıyor."
 
 # game/day35.rpy:219
 translate turkish day35_choices_a32b2f70:

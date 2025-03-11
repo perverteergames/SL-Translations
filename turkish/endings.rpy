@@ -610,7 +610,7 @@ translate turkish m_endings_dc49283a:
 translate turkish m_endings_545854a6:
 
     # "{i}Being a mother changed [m_name], she seemed to flow more easily through life."
-    "{i}Anne olmak [m_adı]'nı değiştirdi, hayatın içinde daha kolay akıyor gibiydi."
+    "{i}Anne olmak [m_name]'nı değiştirdi, hayatın içinde daha kolay akıyor gibiydi."
 
 # game/endings.rpy:356
 translate turkish m_endings_662958ab:
@@ -2302,7 +2302,7 @@ translate turkish me_endings_3dcdac47:
 translate turkish me_endings_e7450e80:
 
     # "{i}But she kept in contact with both [b_name] and you."
-    "{i}Ama hem [b_adı] hem de seninle iletişim halindeydi."
+    "{i}Ama hem [b_name] hem de seninle iletişim halindeydi."
 
 # game/endings.rpy:1015
 translate turkish me_endings_579bea88:
@@ -2386,7 +2386,7 @@ translate turkish me_endings_60a25d15:
 translate turkish me_endings_ad0e5e1e_1:
 
     # "{i}After breaking up with [b_name], Megan and you formed a close bond."
-    "{i}[b_adı] ile ayrıldıktan sonra Megan ve sen yakın bir bağ kurdunuz."
+    "{i}[b_name] ile ayrıldıktan sonra Megan ve sen yakın bir bağ kurdunuz."
 
 # game/endings.rpy:1043
 translate turkish me_endings_4aa63cba:

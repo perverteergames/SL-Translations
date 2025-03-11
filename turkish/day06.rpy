@@ -718,7 +718,7 @@ translate turkish day06_p_room_choices_menu_1aff3743:
 translate turkish day06_p_room_choices_menu_ba73f0ac:
 
     # p "{i}(I hope [b_name] is there as well. Could get interesting...)"
-    p "{i}(Umarım [b_adı] da oradadır. İlginç olabilir...)"
+    p "{i}(Umarım [b_name] da oradadır. İlginç olabilir...)"
 
 # game/day06.rpy:226
 translate turkish day06_p_room_choices_menu_13885990:

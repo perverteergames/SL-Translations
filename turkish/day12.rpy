@@ -376,7 +376,7 @@ translate turkish day12_7eb6d460_1:
 translate turkish day12_b0cef3da:
 
     # p "{i}(Oh shit, it's [b_name]. I totally stood her up at the bar yesterday.)"
-    p "{i}(Kahretsin, bu [b_adı]. Dün onu barda ekmiştim.)"
+    p "{i}(Kahretsin, bu [b_name]. Dün onu barda ekmiştim.)"
 
 # game/day12.rpy:114
 translate turkish day12_9d1a8c39:

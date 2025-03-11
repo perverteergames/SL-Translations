@@ -460,7 +460,7 @@ translate turkish day08_be956b66:
 translate turkish day08_39d3643f:
 
     # p "{i}(Waking up next to [r_name]. Kiss her lips. Kiss her whole body, actually.)"
-    p "{i} ([r_adı]'nın yanında uyan. Dudaklarını öp. Aslında tüm vücudunu öp.)"
+    p "{i} ([r_name]'nın yanında uyan. Dudaklarını öp. Aslında tüm vücudunu öp.)"
 
 # game/day08.rpy:145
 translate turkish day08_42b0fc50:
@@ -1474,7 +1474,7 @@ translate turkish day08_discreet_visit_dac4d2ec:
 translate turkish day08_discreet_visit_77121715:
 
     # p "{i}(I didn't see [m_name] anywhere.)"
-    p "{i}([m_adı]'nı hiçbir yerde göremedim.)"
+    p "{i}([m_name]'nı hiçbir yerde göremedim.)"
 
 # game/day08.rpy:474
 translate turkish day08_discreet_visit_c6a14ed4:

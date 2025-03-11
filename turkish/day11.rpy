@@ -40,7 +40,7 @@ translate turkish day11_2da44628:
 translate turkish day11_c8b594b0:
 
     # p "{i}(I didn't visit [b_name] yesterday. We should get together. I'll text her.)"
-    p "{i}(Dün [b_adı]'nı ziyaret etmedim. Bir araya gelmeliyiz. Ona mesaj atacağım.)"
+    p "{i}(Dün [b_name]'nı ziyaret etmedim. Bir araya gelmeliyiz. Ona mesaj atacağım.)"
 
 # game/day11.rpy:39
 translate turkish day11_381e207f:
@@ -142,13 +142,13 @@ translate turkish b_relationship_hard_drive_choices_d0ee19b0:
 translate turkish b_relationship_hard_drive_choices_f50a160b:
 
     # p "{i}(Let's see what slutty [b_name] has been up to.)"
-    p "{i}(Bakalım sürtük [b_adı] neyin peşindeymiş.)"
+    p "{i}(Bakalım sürtük [b_name] neyin peşindeymiş.)"
 
 # game/day11.rpy:78
 translate turkish b_relationship_hard_drive_choices_8d2174ae:
 
     # p "{i}(Hey [b_name].)"
-    p "{i}(Hey [b_adı].)"
+    p "{i}(Hey [b_name].)"
 
 # game/day11.rpy:80
 translate turkish b_relationship_hard_drive_choices_3d75ecac:
@@ -2350,7 +2350,7 @@ translate turkish day11_p_room_evening_choices_e4ed7474:
 translate turkish day11_p_room_evening_choices_2918c0ba:
 
     # p "I found the stuff he was blackmailing [b_name] with."
-    p "Onun [b_adı]'na şantaj yaptığı şeyleri buldum."
+    p "Onun [b_name]'na şantaj yaptığı şeyleri buldum."
 
 # game/day11.rpy:704
 translate turkish day11_p_room_evening_choices_b1c9aa5c:
@@ -2500,7 +2500,7 @@ translate turkish day11_p_room_evening_choices_94a91bc4:
 translate turkish day11_p_room_evening_choices_a952eea6:
 
     # p "{i}(I texted [b_name] the location of our meeting earlier. So she should be already there, waiting for me.)"
-    p "{i}(Daha önce [b_adı]'na buluşma yerimizi mesajla bildirmiştim. Bu yüzden zaten orada olmalı, beni bekliyor olmalı)"
+    p "{i}(Daha önce [b_name]'na buluşma yerimizi mesajla bildirmiştim. Bu yüzden zaten orada olmalı, beni bekliyor olmalı)"
 
 # game/day11.rpy:739
 translate turkish day11_p_room_evening_choices_d2e7bb1d:
@@ -3730,7 +3730,7 @@ translate turkish day11_b_conversation_soft_3ffef515:
 translate turkish day11_b_conversation_soft_4b8a5edf:
 
     # p "({i}[b_name] was always daddy's little girl, but I didn't know it went that deep.)"
-    p "({i}[b_adı] her zaman babasının küçük kızıydı, ama bu kadar derin olduğunu bilmiyordum.)"
+    p "({i}[b_name] her zaman babasının küçük kızıydı, ama bu kadar derin olduğunu bilmiyordum.)"
 
 # game/day11.rpy:1065
 translate turkish day11_b_conversation_soft_b7c84447:

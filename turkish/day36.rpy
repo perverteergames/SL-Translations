@@ -364,7 +364,7 @@ translate turkish day36_choices_6150db5e:
 translate turkish day36_choices_4c47ae5b:
 
     # m "Isn't this the place where [b_name] works?"
-    m "Burası [b_adı]'nın çalıştığı yer değil mi?"
+    m "Burası [b_name]'nın çalıştığı yer değil mi?"
 
 # game/day36.rpy:112
 translate turkish day36_choices_5d4022e4:
@@ -1756,7 +1756,7 @@ translate turkish day36_choices_e8f22dc6:
 translate turkish day36_choices_f547b4b9:
 
     # "{i}[b_name] is still sitting in the same position, too stunned to act otherwise as you leave her room."
-    "{i}[b_adı] hala aynı pozisyonda oturuyor, siz odasından çıkarken başka türlü davranamayacak kadar sersemlemiş durumda."
+    "{i}[b_name] hala aynı pozisyonda oturuyor, siz odasından çıkarken başka türlü davranamayacak kadar sersemlemiş durumda."
 
 # game/day36.rpy:436
 translate turkish day36_choices_0a3c1b4f:

@@ -982,7 +982,7 @@ translate turkish day37_choices_65005ecf:
 translate turkish day37_choices_b34f0e0e:
 
     # "{i}You step towards the bed, and [b_name] cringes as you stretch out your hand."
-    "{i}Yatağa doğru adım atıyorsunuz ve [b_adı] elinizi uzattığınızda titriyor."
+    "{i}Yatağa doğru adım atıyorsunuz ve [b_name] elinizi uzattığınızda titriyor."
 
 # game/day37.rpy:330
 translate turkish day37_choices_bfec93b3:
@@ -1012,7 +1012,7 @@ translate turkish day37_choices_9fedaf4d:
 translate turkish day37_choices_cd576add:
 
     # "{i}The threat of taking away the lube has clearly convinced [b_name] to stop protesting."
-    "{i} Kayganlaştırıcıyı elinden alma tehdidi [b_adı]'nı protestoyu bırakmaya açıkça ikna etti."
+    "{i} Kayganlaştırıcıyı elinden alma tehdidi [b_name]'nı protestoyu bırakmaya açıkça ikna etti."
 
 # game/day37.rpy:343
 translate turkish day37_choices_1a6f13d8:
@@ -1528,7 +1528,7 @@ translate turkish day37_choices_89383974:
 translate turkish day37_choices_5d6ffb02:
 
     # "{i}You pull [b_name] upright and stuff your cock inside her open mouth."
-    "{i} [b_adı]'nı dik tut ve sikini onun açık ağzına sok."
+    "{i} [b_name]'nı dik tut ve sikini onun açık ağzına sok."
 
 # game/day37.rpy:503
 translate turkish day37_choices_34de7a30:
@@ -3718,7 +3718,7 @@ translate turkish day37_l_b_conversation_4cb2deaa:
 translate turkish day37_l_b_conversation_ca4ed7c0:
 
     # "{i}An idea has been forming in your head for the past few hours, a gift for [b_name], something she might deserve in the near future."
-    "{i}Son birkaç saattir kafanızda bir fikir oluşuyor, [b_adı] için bir hediye, yakın gelecekte hak edebileceği bir şey."
+    "{i}Son birkaç saattir kafanızda bir fikir oluşuyor, [b_name] için bir hediye, yakın gelecekte hak edebileceği bir şey."
 
 # game/day37.rpy:1145
 translate turkish day37_l_b_conversation_a8b7f144:
@@ -5423,7 +5423,7 @@ translate turkish day37_b_sex_hard_89383974:
 translate turkish day37_b_sex_hard_5d6ffb02:
 
     # "{i}You pull [b_name] upright and stuff your cock inside her open mouth."
-    "{i} [b_adı]'nı dik tut ve sikini onun açık ağzına sok."
+    "{i} [b_name]'nı dik tut ve sikini onun açık ağzına sok."
 
 # game/day37.rpy:1289
 translate turkish day37_b_sex_hard_34de7a30:

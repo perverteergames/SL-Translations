@@ -3076,7 +3076,7 @@ translate turkish day14_evening_choices_32cbc436:
 translate turkish day14_evening_choices_4a0fb993:
 
     # "{i}Your hands push the t-shirt even further up to reveal [b_name] breasts. Her nipples are rock hard."
-    "{i}Ellerin [b_adı]'nın göğüslerini ortaya çıkarmak için tişörtü daha da yukarı itiyor. Meme uçları kaya gibi sert."
+    "{i}Ellerin [b_name]'nın göğüslerini ortaya çıkarmak için tişörtü daha da yukarı itiyor. Meme uçları kaya gibi sert."
 
 # game/day14.rpy:791
 translate turkish day14_evening_choices_42c4c73b:
@@ -3334,7 +3334,7 @@ translate turkish day14_evening_choices_1f62c050_1:
 translate turkish day14_evening_choices_fabd270a:
 
     # p "{i}([b_name] looks stunning in that t-shirt. The smell of her bath soap is mesmerizing.)"
-    p "{i}([b_adı] o tişörtün içinde harika görünüyor. Banyo sabununun kokusu büyüleyici)"
+    p "{i}([b_name] o tişörtün içinde harika görünüyor. Banyo sabununun kokusu büyüleyici)"
 
 # game/day14.rpy:857
 translate turkish day14_evening_choices_99368560:
@@ -3370,7 +3370,7 @@ translate turkish day14_evening_choices_1800d6cf:
 translate turkish day14_evening_choices_a55f01f5:
 
     # "{i}Half an hour later, [b_name] touches your arm."
-    "{i}Yarım saat sonra, [b_adı] kolunuza dokunuyor."
+    "{i}Yarım saat sonra, [b_name] kolunuza dokunuyor."
 
 # game/day14.rpy:865
 translate turkish day14_evening_choices_01091db8:
@@ -5547,7 +5547,7 @@ translate turkish day14_b_fondle_32cbc436:
 translate turkish day14_b_fondle_4a0fb993:
 
     # "{i}Your hands push the t-shirt even further up to reveal [b_name] breasts. Her nipples are rock hard."
-    "{i}Ellerin [b_adı]'nın göğüslerini ortaya çıkarmak için tişörtü daha da yukarı itiyor. Meme uçları kaya gibi sert."
+    "{i}Ellerin [b_name]'nın göğüslerini ortaya çıkarmak için tişörtü daha da yukarı itiyor. Meme uçları kaya gibi sert."
 
 # game/day14.rpy:1215
 translate turkish day14_b_fondle_42c4c73b:

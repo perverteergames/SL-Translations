@@ -2548,7 +2548,7 @@ translate turkish day143_choices_f1a45d3f:
 translate turkish day143_choices_79c4490a:
 
     # p "[b_name] is also pregnant."
-    p "[b_adı] da hamile."
+    p "[b_name] da hamile."
 
 # game/day143.rpy:1003
 translate turkish day143_choices_1112bee5:
@@ -3040,7 +3040,7 @@ translate turkish day143_choices_8475c48d:
 translate turkish day143_choices_3cf48bdf:
 
     # p "Of course, I brought [r_name], [b_name] and [l_name]."
-    p "Elbette, [r_adı], [b_adı] ve [l_adı]'nı getirdim."
+    p "Elbette, [r_name], [b_name] ve [l_name]'nı getirdim."
 
 # game/day143.rpy:1127
 translate turkish day143_choices_dacf0882:
@@ -3352,7 +3352,7 @@ translate turkish day143_choices_7c7c61cf_1:
 translate turkish day143_choices_79c4490a_1:
 
     # p "[b_name] is also pregnant."
-    p "[b_adı] da hamile."
+    p "[b_name] da hamile."
 
 # game/day143.rpy:1223
 translate turkish day143_choices_1112bee5_1:

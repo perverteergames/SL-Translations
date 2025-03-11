@@ -1414,7 +1414,7 @@ translate turkish day23_r_flashback_post_6087b957:
 translate turkish day23_evening_choices_a93eac1d:
 
     # "{i}There's a knock on your door as you're getting ready for the opera outing with [m_name]."
-    "{i}[m_adı] ile opera gezisi için hazırlanırken kapınız çalındı."
+    "{i}[m_name] ile opera gezisi için hazırlanırken kapınız çalındı."
 
 # game/day23.rpy:465
 translate turkish day23_evening_choices_27a76342:

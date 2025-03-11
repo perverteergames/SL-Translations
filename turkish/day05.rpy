@@ -778,7 +778,7 @@ translate turkish day05_p_room_choices_menu_010d51ce:
 translate turkish day05_p_room_choices_menu_ba553a5f:
 
     # "{i}You also book the restaurant you want to visit with [l_name]."
-    "{i}Ayrıca [l_adı] ile ziyaret etmek istediğiniz restoran için rezervasyon yaparsınız."
+    "{i}Ayrıca [l_name] ile ziyaret etmek istediğiniz restoran için rezervasyon yaparsınız."
 
 # game/day05.rpy:274
 translate turkish day05_p_room_choices_menu_7e44ac34:
@@ -790,7 +790,7 @@ translate turkish day05_p_room_choices_menu_7e44ac34:
 translate turkish day05_p_room_choices_menu_352f6219:
 
     # "{i}[b_name] arrives early from work."
-    "{i}[b_adı] işten erken geldi."
+    "{i}[b_name] işten erken geldi."
 
 # game/day05.rpy:278
 translate turkish day05_p_room_choices_menu_8d667c85:
@@ -802,7 +802,7 @@ translate turkish day05_p_room_choices_menu_8d667c85:
 translate turkish day05_p_room_choices_menu_58f468d5:
 
     # "{i}You hear footsteps coming from [b_name]'s room and a knock on your door."
-    "{i}[b_adı]'nın odasından gelen ayak sesleri duyuyorsunuz ve kapınız çalınıyor."
+    "{i}[b_name]'nın odasından gelen ayak sesleri duyuyorsunuz ve kapınız çalınıyor."
 
 # game/day05.rpy:280
 translate turkish day05_p_room_choices_menu_12fcd7f3:
@@ -2350,13 +2350,13 @@ translate turkish day05_restaurant_main_course_choices_8e29dbfb:
 translate turkish day05_restaurant_main_course_choices_bac8aa6a:
 
     # p "You said that [b_name] had a hard time accepting the divorce? Do you think it accounts for her behavior towards me now?"
-    p "[b_adı]'nın boşanmayı kabullenmekte zorlandığını söylemiştiniz? Sizce bana karşı davranışları bundan mı kaynaklanıyor?"
+    p "[b_name]'nın boşanmayı kabullenmekte zorlandığını söylemiştiniz? Sizce bana karşı davranışları bundan mı kaynaklanıyor?"
 
 # game/day05.rpy:871
 translate turkish day05_restaurant_main_course_choices_90a398a4:
 
     # p "Does [b_name] have a hard time accepting the new male influence on the household? Do you think it accounts for her behavior towards me now?"
-    p "[b_adı] evdeki yeni erkek etkisini kabullenmekte zorlanıyor mu? Sizce bana karşı davranışları bundan mı kaynaklanıyor?"
+    p "[b_name] evdeki yeni erkek etkisini kabullenmekte zorlanıyor mu? Sizce bana karşı davranışları bundan mı kaynaklanıyor?"
 
 # game/day05.rpy:873
 translate turkish day05_restaurant_main_course_choices_1c98c970:
@@ -3924,4 +3924,12 @@ translate turkish day05_masturbation_655ebe52_1:
 
     # p "{i}(That was so hot.)"
     p "{i}(Bu çok sıcaktı.)"
+
+# TODO: Translation updated at 2025-01-16 14:22
+
+# game/day05.rpy:902
+translate turkish day05_restaurant_main_course_choices_f2477d6c:
+
+    # "{i}(You finish the main course. [l_name] complains she's too full for anything else, so you just order coffee.)"
+    "{i}(Ana yemeği bitiriyorsunuz. [l_name] başka bir şey için çok tok olduğundan şikayet ediyor, bu yüzden sadece kahve sipariş ediyorsunuz)"
 

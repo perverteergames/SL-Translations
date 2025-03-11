@@ -2242,7 +2242,7 @@ translate turkish day10_dwayne_visit_9950618b:
 translate turkish day10_p_room_evening_choices_48002b7b:
 
     # p "{i}([b_name] is still awake.)"
-    p "{i}([b_adı] hala uyanık.)"
+    p "{i}([b_name] hala uyanık.)"
 
 # game/day10.rpy:626
 translate turkish day10_p_room_evening_choices_55df98a2:
@@ -2392,7 +2392,7 @@ translate turkish day10_p_room_evening_choices_77563a50:
 translate turkish day10_p_room_evening_choices_48002b7b_1:
 
     # p "{i}([b_name] is still awake.)"
-    p "{i}([b_adı] hala uyanık.)"
+    p "{i}([b_name] hala uyanık.)"
 
 # game/day10.rpy:663
 translate turkish day10_p_room_evening_choices_f55a0c3e:
@@ -2902,13 +2902,13 @@ translate turkish day10_p_room_evening_choices_5a97828e:
 translate turkish day10_p_room_evening_choices_a1c1c56f:
 
     # p "{i}(Going out with [b_name] is a nice development, she's really opening up to me, it seems.)"
-    p "{i} ([b_adı] ile çıkmak güzel bir gelişme, bana gerçekten açılıyor, öyle görünüyor.)"
+    p "{i} ([b_name] ile çıkmak güzel bir gelişme, bana gerçekten açılıyor, öyle görünüyor.)"
 
 # game/day10.rpy:849
 translate turkish day10_p_room_evening_choices_5f2a72d7:
 
     # p "{i}(Going out with [b_name] is going to be exciting. She's reacting so intensely to my ministrations..."
-    p "{i}([b_adı] ile çıkmak heyecan verici olacak. Benim bakımlarıma o kadar yoğun tepki veriyor ki..."
+    p "{i}([b_name] ile çıkmak heyecan verici olacak. Benim bakımlarıma o kadar yoğun tepki veriyor ki..."
 
 # game/day10.rpy:850
 translate turkish day10_p_room_evening_choices_99f54a1b:

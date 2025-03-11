@@ -208,7 +208,7 @@ translate turkish day26_ffef9bec:
 translate turkish day26_62f02e4b:
 
     # p "{i}I wonder what [b_name] is up to, she wasn't home last night."
-    p "{i}[b_adı]'nın ne yaptığını merak ediyorum, dün gece evde değildi."
+    p "{i}[b_name]'nın ne yaptığını merak ediyorum, dün gece evde değildi."
 
 # game/day26.rpy:87
 translate turkish day26_2bb4cc3e:
@@ -2092,7 +2092,7 @@ translate turkish day26_evening_post_311f2cca:
 translate turkish day26_evening_choices_6ecba1e5:
 
     # p "{i}(Normally [b_name] comes to my room for the night, but I guess I'll have to go to hers.)"
-    p "{i}(Normalde [b_adı] gece için benim odama gelir, ama sanırım onunkine gitmem gerekecek.)"
+    p "{i}(Normalde [b_name] gece için benim odama gelir, ama sanırım onunkine gitmem gerekecek.)"
 
 # game/day26.rpy:584
 translate turkish day26_evening_choices_9afd3d02:
@@ -3016,7 +3016,7 @@ translate turkish day26_b_club_5f092d87:
 translate turkish day26_b_club_7e06f2f2:
 
     # "{i}To help [b_name] overcome her shyness, you kiss her shoulder and neck."
-    "{i} [b_adı]'nın utangaçlığını yenmesine yardımcı olmak için omzunu ve boynunu öpüyorsun."
+    "{i} [b_name]'nın utangaçlığını yenmesine yardımcı olmak için omzunu ve boynunu öpüyorsun."
 
 # game/day26.rpy:825
 translate turkish day26_b_club_d03e8220:
@@ -3808,7 +3808,7 @@ translate turkish day26_b_club_045e7de9:
 translate turkish day26_b_club_76544474:
 
     # p "{i}(Now, [b_name] and here I thought you didn't want me here...)"
-    p "{i}(Şimdi, [b_adı] ve ben beni burada istemediğini sanıyordum...)"
+    p "{i}(Şimdi, [b_name] ve ben beni burada istemediğini sanıyordum...)"
 
 # game/day26.rpy:1021
 translate turkish day26_b_club_ddd07606:

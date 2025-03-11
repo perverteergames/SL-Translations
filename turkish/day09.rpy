@@ -2392,7 +2392,7 @@ translate turkish day09_r_l_shopping_choices_f2139cd8:
 translate turkish day09_r_l_shopping_choices_85e866cf:
 
     # p "{i}(I don't know why [r_name] is so tense all of a sudden, but I'm not sure I like this woman.)"
-    p "{i}(Neden [r_adı] birdenbire bu kadar gerildi bilmiyorum ama bu kadından hoşlandığımdan emin değilim.)"
+    p "{i}(Neden [r_name] birdenbire bu kadar gerildi bilmiyorum ama bu kadından hoşlandığımdan emin değilim.)"
 
 # game/day09.rpy:738
 translate turkish day09_r_l_shopping_choices_d042551b:
@@ -2812,7 +2812,7 @@ translate turkish day09_p_room_evening_d363a2ca:
 translate turkish day09_p_room_evening_3eb5f296:
 
     # p "No, [b_name]."
-    p "Hayır, [b_adı]."
+    p "Hayır, [b_name]."
 
 # game/day09.rpy:875
 translate turkish day09_p_room_evening_15447a85:
@@ -3850,7 +3850,7 @@ translate turkish day09_r_kisses_lower_e4731492:
 translate turkish day09_r_kisses_lower_8e46b584:
 
     # p "{i}(Where is [b_name]?!)"
-    p "{i}(Nerede [b_adı]?!)"
+    p "{i}(Nerede [b_name]?!)"
 
 # game/day09.rpy:1215
 translate turkish day09_r_kisses_lower_23d45a9e:
@@ -3868,7 +3868,7 @@ translate turkish day09_r_kisses_lower_c250a9c3:
 translate turkish day09_r_kisses_lower_7da25a4c:
 
     # p "{i}(That's weird, it seems [b_name] didn't come home.)"
-    p "{i}(Bu garip, görünüşe göre [b_adı] eve gelmemiş.)"
+    p "{i}(Bu garip, görünüşe göre [b_name] eve gelmemiş.)"
 
 # game/day09.rpy:1220
 translate turkish day09_r_kisses_lower_60634291:
@@ -3880,7 +3880,7 @@ translate turkish day09_r_kisses_lower_60634291:
 translate turkish day09_r_kisses_lower_04429e58:
 
     # p "{i}([b_name] probably went to a party and is sleeping at some friends house.)"
-    p "{i}([b_adı] muhtemelen bir partiye gitti ve bazı arkadaşlarının evinde uyuyor.)"
+    p "{i}([b_name] muhtemelen bir partiye gitti ve bazı arkadaşlarının evinde uyuyor.)"
 
 # game/day09.rpy:1228
 translate turkish day09_r_kisses_lower_db88974a:

@@ -400,7 +400,7 @@ translate turkish day18_choices_c01b5f37:
 translate turkish day18_choices_23654c05:
 
     # "{i}You shoot the ball with some force in [r_name]'s direction. Your sister lunges for it, misses and falls in the water."
-    "{i}Topu [r_adı]'na doğru biraz kuvvetle fırlatıyorsun. Kız kardeşin topa doğru hamle yapıyor, ıskalıyor ve suya düşüyor."
+    "{i}Topu [r_name]'na doğru biraz kuvvetle fırlatıyorsun. Kız kardeşin topa doğru hamle yapıyor, ıskalıyor ve suya düşüyor."
 
 # game/day18.rpy:135
 translate turkish day18_choices_c2ca176c:
@@ -1666,7 +1666,7 @@ translate turkish day18_m_walking_choices_547ab894:
 translate turkish day18_m_walking_choices_3c27812e:
 
     # p "{i}(Plenty still remain, [m_name]...)"
-    p "{i}(Bol miktarda kaldı, [m_adı]...)"
+    p "{i}(Bol miktarda kaldı, [m_name]...)"
 
 # game/day18.rpy:502
 translate turkish day18_m_walking_choices_957990ab_1:
@@ -1708,7 +1708,7 @@ translate turkish day18_m_walking_choices_acd8405d:
 translate turkish day18_m_walking_choices_3c27812e_1:
 
     # p "{i}(Plenty still remain, [m_name]...)"
-    p "{i}(Bol miktarda kaldı, [m_adı]...)"
+    p "{i}(Bol miktarda kaldı, [m_name]...)"
 
 # game/day18.rpy:512
 translate turkish day18_m_walking_choices_9c6b5ad8:
@@ -2422,7 +2422,7 @@ translate turkish day18_m_walking_choices_d640b5c8:
 translate turkish day18_m_walking_choices_d69ee8f6:
 
     # "{i}[b_name] doesn't move when you pull down your pants."
-    "{i}[b_adı] pantolonunu indirdiğinde hareket etmiyor."
+    "{i}[b_name] pantolonunu indirdiğinde hareket etmiyor."
 
 # game/day18.rpy:692
 translate turkish day18_m_walking_choices_89912316:
@@ -2967,7 +2967,7 @@ translate turkish day18_b_bj_d640b5c8:
 translate turkish day18_b_bj_d69ee8f6:
 
     # "{i}[b_name] doesn't move when you pull down your pants."
-    "{i}[b_adı] pantolonunu indirdiğinde hareket etmiyor."
+    "{i}[b_name] pantolonunu indirdiğinde hareket etmiyor."
 
 # game/day18.rpy:670
 translate turkish day18_b_bj_89912316:

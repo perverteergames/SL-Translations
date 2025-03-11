@@ -1282,7 +1282,7 @@ translate turkish day31_choices_7e3e43d4_1:
 translate turkish day31_choices_86982768:
 
     # p "{i}(I heard [r_name] go out just a while ago.)"
-    p "{i}(Az önce [r_adı]'nın dışarı çıktığını duydum.)"
+    p "{i}(Az önce [r_name]'nın dışarı çıktığını duydum.)"
 
 # game/day31.rpy:346
 translate turkish day31_choices_648b89d1_1:
@@ -2758,7 +2758,7 @@ translate turkish day31_evening_choices_300701d2:
 translate turkish day31_evening_choices_a3c6230b:
 
     # p "[b_name]?"
-    p "[b_adı]?"
+    p "[b_name]?"
 
 # game/day31.rpy:771
 translate turkish day31_evening_choices_f10504ea:
@@ -2824,7 +2824,7 @@ translate turkish day31_evening_choices_d191b303:
 translate turkish day31_evening_choices_deb2e26f:
 
     # "{i}[b_name] is still sitting in the same position, too stunned to act otherwise, as you leave her room."
-    "{i}[b_adı] hala aynı pozisyonda oturuyor, siz odasından çıkarken başka türlü davranamayacak kadar sersemlemiş durumda."
+    "{i}[b_name] hala aynı pozisyonda oturuyor, siz odasından çıkarken başka türlü davranamayacak kadar sersemlemiş durumda."
 
 # game/day31.rpy:788
 translate turkish day31_evening_choices_c20ee99e:

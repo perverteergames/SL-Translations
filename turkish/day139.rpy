@@ -16,7 +16,7 @@ translate turkish day139_c0a978c6:
 translate turkish day139_56902ad1:
 
     # "{i}After a good night's sleep in [b_name]'s bed you awaken and notice that she's no longer lying next to you."
-    "{i}[b_adı]'nın yatağında güzel bir gece uykusundan sonra uyandınız ve artık yanınızda yatmadığını fark ettiniz."
+    "{i}[b_name]'nın yatağında güzel bir gece uykusundan sonra uyandınız ve artık yanınızda yatmadığını fark ettiniz."
 
 # game/day139.rpy:89
 translate turkish day139_5c830195:
@@ -2830,7 +2830,7 @@ translate turkish day139_evening_choices_607a0d57_1:
 translate turkish day139_evening_choices_f6cce7fa:
 
     # "{i}You send [b_name] a very dirty text about having sex with her on the couch this very moment."
-    "{i}Sen [b_adı]'na tam şu anda kanepede onunla seks yapmakla ilgili çok müstehcen bir mesaj gönderdin."
+    "{i}Sen [b_name]'na tam şu anda kanepede onunla seks yapmakla ilgili çok müstehcen bir mesaj gönderdin."
 
 # game/day139.rpy:883
 translate turkish day139_evening_choices_a3ee9053:
@@ -5776,7 +5776,7 @@ translate turkish day139_b_me_54bc7a76:
 translate turkish day139_b_me_31f44485:
 
     # "{i}You are about to go to [b_name]'s room, when there's a soft knock on your door."
-    "{i} [b_adı]'nın odasına gitmek üzereyken kapınız hafifçe çalındı."
+    "{i} [b_name]'nın odasına gitmek üzereyken kapınız hafifçe çalındı."
 
 # game/day139.rpy:1639
 translate turkish day139_b_me_a75a996d:
@@ -6520,7 +6520,7 @@ translate turkish day139_b_me_soft_54bc7a76:
 translate turkish day139_b_me_soft_31f44485:
 
     # "{i}You are about to go to [b_name]'s room, when there's a soft knock on your door."
-    "{i}[b_adı]'nın odasına gitmek üzereyken kapınız yumuşak bir şekilde çalındı."
+    "{i}[b_name]'nın odasına gitmek üzereyken kapınız yumuşak bir şekilde çalındı."
 
 # game/day139.rpy:1849
 translate turkish day139_b_me_soft_1e4c9c0d:

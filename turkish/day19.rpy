@@ -652,7 +652,7 @@ translate turkish day19_choices_d6839736:
 translate turkish day19_choices_4f959a95:
 
     # p "Good, I'll go and tell [b_name] the news."
-    p "Güzel, gidip [b_adı]'na haberleri vereceğim."
+    p "Güzel, gidip [b_name]'na haberleri vereceğim."
 
 # game/day19.rpy:187
 translate turkish day19_choices_cdbb0334:
@@ -3328,7 +3328,7 @@ translate turkish day19_evening_choices_aa4b2ca1:
 translate turkish day19_evening_choices_3432a76b:
 
     # "{i}You hear [b_name] slide from the bed and unclasp her bra."
-    "{i} [b_adı]'nın yataktan kaydığını ve sütyenini açtığını duyuyorsun."
+    "{i} [b_name]'nın yataktan kaydığını ve sütyenini açtığını duyuyorsun."
 
 # game/day19.rpy:838
 translate turkish day19_evening_choices_74c6eaa9:
@@ -5475,7 +5475,7 @@ translate turkish day19_l_handjob_3043c321:
 translate turkish day19_b_handjob_3432a76b:
 
     # "{i}You hear [b_name] slide from the bed and unclasp her bra."
-    "{i} [b_adı]'nın yataktan kaydığını ve sütyenini açtığını duyuyorsun."
+    "{i} [b_name]'nın yataktan kaydığını ve sütyenini açtığını duyuyorsun."
 
 # game/day19.rpy:1078
 translate turkish day19_b_handjob_74c6eaa9:

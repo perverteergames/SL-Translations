@@ -730,7 +730,7 @@ translate turkish day30_choices_1c55bb60_1:
 translate turkish day30_choices_1ccb4cb9:
 
     # p "{i}([b_name] doesn't seem to think so.)"
-    p "{i}([b_adı] öyle düşünmüyor gibi görünüyor.)"
+    p "{i}([b_name] öyle düşünmüyor gibi görünüyor.)"
 
 # game/day30.rpy:195
 translate turkish day30_choices_f8405158:
@@ -2092,7 +2092,7 @@ translate turkish day30_choices_c041406a:
 translate turkish day30_choices_2d6c765f:
 
     # "{i}When [b_name] returns, the burgers are already on the table."
-    "{i}[b_adı] döndüğünde hamburgerler çoktan masadaydı."
+    "{i}[b_name] döndüğünde hamburgerler çoktan masadaydı."
 
 # game/day30.rpy:527
 translate turkish day30_choices_ca6b4df4:
@@ -2122,7 +2122,7 @@ translate turkish day30_choices_bd5dda55:
 translate turkish day30_choices_2d6c765f_1:
 
     # "{i}When [b_name] returns, the burgers are already on the table."
-    "{i}[b_adı] döndüğünde hamburgerler çoktan masadaydı."
+    "{i}[b_name] döndüğünde hamburgerler çoktan masadaydı."
 
 # game/day30.rpy:534
 translate turkish day30_choices_ca6b4df4_1:
@@ -2200,7 +2200,7 @@ translate turkish day30_choices_7527a716:
 translate turkish day30_choices_2ff4100a:
 
     # p "{i}(Fuck! [b_name] is going to notice!)"
-    p "{i}(Kahretsin! [b_adı] fark edecek!)"
+    p "{i}(Kahretsin! [b_name] fark edecek!)"
 
 # game/day30.rpy:562
 translate turkish day30_choices_22679f04:
@@ -2920,7 +2920,7 @@ translate turkish day30_evening_choices_039e366f:
 translate turkish day30_evening_choices_7e7d6602:
 
     # p "Also the only boy in the house, [m_name]."
-    p "Ayrıca evdeki tek çocuk, [m_adı]."
+    p "Ayrıca evdeki tek çocuk, [m_name]."
 
 # game/day30.rpy:738
 translate turkish day30_evening_choices_1c7cf916:
@@ -3052,7 +3052,7 @@ translate turkish day30_evening_choices_ac474e0f:
 translate turkish day30_evening_choices_04741f99:
 
     # p "And I've gone bowling with [r_name] and [b_name]."
-    p "Ve [r_adı] ve [b_adı] ile bowling oynamaya gittim."
+    p "Ve [r_name] ve [b_name] ile bowling oynamaya gittim."
 
 # game/day30.rpy:772
 translate turkish day30_evening_choices_5f61949b:
@@ -3076,7 +3076,7 @@ translate turkish day30_evening_choices_f6285c93:
 translate turkish day30_evening_choices_08470858:
 
     # p "And did you know [b_name] is a bowling pro?"
-    p "Ve [b_adı]'nın bir bowling profesyoneli olduğunu biliyor muydunuz?"
+    p "Ve [b_name]'nın bir bowling profesyoneli olduğunu biliyor muydunuz?"
 
 # game/day30.rpy:776
 translate turkish day30_evening_choices_8fbe2773:
@@ -3220,7 +3220,7 @@ translate turkish day30_evening_choices_1fdb8866:
 translate turkish day30_evening_choices_5ef8abfd:
 
     # "{i}After you brush your teeth and take a leak, you walk down the hallway and slip into [b_name]'s room."
-    "{i}Dişlerini fırçaladıktan ve çişini yaptıktan sonra koridorda yürüyüp [b_adı]'nın odasına giriyorsun."
+    "{i}Dişlerini fırçaladıktan ve çişini yaptıktan sonra koridorda yürüyüp [b_name]'nın odasına giriyorsun."
 
 # game/day30.rpy:826
 translate turkish day30_evening_choices_036106c6:
@@ -4702,7 +4702,7 @@ translate turkish day30_r_discovery_6aae59b0:
 translate turkish day30_r_discovery_b3c1ae6c:
 
     # r "{i}([b_name]'s light was on just a while ago, maybe he's talking to her.)"
-    r "{i}([b_adı]'nın ışığı az önce yanıyordu, belki onunla konuşuyordur.)"
+    r "{i}([b_name]'nın ışığı az önce yanıyordu, belki onunla konuşuyordur.)"
 
 # game/day30.rpy:1222
 translate turkish day30_r_discovery_190cd53e:
@@ -4819,7 +4819,7 @@ translate turkish day30_r_handjob_7527a716:
 translate turkish day30_r_handjob_2ff4100a:
 
     # p "{i}(Fuck! [b_name] is going to notice!)"
-    p "{i}(Kahretsin! [b_adı] fark edecek!)"
+    p "{i}(Kahretsin! [b_name] fark edecek!)"
 
 # game/day30.rpy:1042
 translate turkish day30_r_handjob_22679f04:

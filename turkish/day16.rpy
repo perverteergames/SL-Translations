@@ -2464,7 +2464,7 @@ translate turkish day16_evening_choices_c6267234:
 translate turkish day16_evening_choices_058e8959:
 
     # "{i}A lump gets stuck in your throat as [b_name] touches your hand affectionately. The look in your sister's eyes goes far beyond familial affection, it's more like a longing adoration."
-    "{i}[b_adı] elinize sevgiyle dokunduğunda boğazınıza bir yumru takılıyor. Kız kardeşinizin gözlerindeki bakış aile sevgisinin çok ötesinde, daha çok özlem dolu bir hayranlık gibi."
+    "{i}[b_name] elinize sevgiyle dokunduğunda boğazınıza bir yumru takılıyor. Kız kardeşinizin gözlerindeki bakış aile sevgisinin çok ötesinde, daha çok özlem dolu bir hayranlık gibi."
 
 # game/day16.rpy:713
 translate turkish day16_evening_choices_33ff551d:
@@ -2962,7 +2962,7 @@ translate turkish day16_b_restaurant_choices_soft_94eb89ef:
 translate turkish day16_b_restaurant_choices_soft_465d2f33:
 
     # p "[b_name]..."
-    p "[b_adı]..."
+    p "[b_name]..."
 
 # game/day16.rpy:839
 translate turkish day16_b_restaurant_choices_soft_9cda5c0e:
@@ -5100,4 +5100,18 @@ translate turkish day16_l_fingering_fdb98df6:
 
     # p "Good night, my darling [l_name]."
     p "İyi geceler, sevgilim [l_name]."
+
+# TODO: Translation updated at 2025-01-22 10:45
+
+# game/day16.rpy:70
+translate turkish day16_choices_ebde02f1:
+
+    # p "In other words: they're trying to set up a network of people willing to snitch for free on their neighbors..."
+    p "Başka bir deyişle: komşularını bedavaya ispiyonlayacak insanlardan oluşan bir ağ kurmaya çalışıyorlar..."
+
+# game/day16.rpy:754
+translate turkish day16_b_restaurant_choices_soft_6dc0b879:
+
+    # "{i}[b_name] breathes deeply and seems to have completely forgotten her surroundings. You feel the smooth curves of her body beneath your hands. The smell of her perfume is exhilarating."
+    "[b_name] derin nefes alıyor ve çevresini tamamen unutmuş gibi görünüyor. Vücudunun pürüzsüz kıvrımlarını ellerinizin altında hissediyorsunuz. Parfümünün kokusu heyecan verici."
 

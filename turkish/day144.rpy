@@ -112,7 +112,7 @@ translate turkish day144_choices_87e72f5a:
 translate turkish day144_choices_c58d6e5d:
 
     # "{i}In your haste to hold [b_name] in your arms, you nearly forget to slide the ring on her finger."
-    "{i}[b_adı]'nı kollarına almak için acele ederken, neredeyse yüzüğü parmağına geçirmeyi unutuyordun."
+    "{i}[b_name]'nı kollarına almak için acele ederken, neredeyse yüzüğü parmağına geçirmeyi unutuyordun."
 
 # game/day144.rpy:82
 translate turkish day144_choices_78db7449:
@@ -436,7 +436,7 @@ translate turkish day144_choices_134b9655:
 translate turkish day144_choices_4d02b9f5:
 
     # p "{i}([r_name]? Will you marry me?)"
-    p "{i}([r_adı]? Benimle evlenir misin?)"
+    p "{i}([r_name]? Benimle evlenir misin?)"
 
 # game/day144.rpy:168
 translate turkish day144_choices_50c7a83d:
@@ -904,7 +904,7 @@ translate turkish day144_choices_956690f2:
 translate turkish day144_choices_a0c8292e:
 
     # l "But what about [b_name], are you going to ask her too?"
-    l "Peki ya [b_adı], ona da soracak mısın?"
+    l "Peki ya [b_name], ona da soracak mısın?"
 
 # game/day144.rpy:322
 translate turkish day144_choices_995c0549:
@@ -1996,7 +1996,7 @@ translate turkish day144_choices_7122ff63:
 translate turkish day144_choices_d4fcde6e:
 
     # "{i}Your phone starts vibrating, [b_name] is calling you."
-    "{i}Telefonunuz titremeye başladı, [b_adı] sizi arıyor."
+    "{i}Telefonunuz titremeye başladı, [b_name] sizi arıyor."
 
 # game/day144.rpy:645
 translate turkish day144_choices_0373d0ac:
@@ -2524,7 +2524,7 @@ translate turkish day144_m_ir_sex_d4f64870:
 translate turkish day144_m_ir_sex_36e4da3e:
 
     # p "{i}(That might be [m_name] and Iris...)"
-    p "{i}(Bu [m_adı] ve Iris olabilir...)"
+    p "{i}(Bu [m_name] ve Iris olabilir...)"
 
 # game/day144.rpy:823
 translate turkish day144_m_ir_sex_319942aa:
@@ -2602,7 +2602,7 @@ translate turkish day144_m_ir_sex_de0b1b02:
 translate turkish day144_m_ir_sex_19dca156:
 
     # p "{i}([m_name] suddenly sounds a lot less drunk, interesting...)"
-    p "{i}([m_adı] aniden kulağa daha az sarhoş, ilginç geliyor...)"
+    p "{i}([m_name] aniden kulağa daha az sarhoş, ilginç geliyor...)"
 
 # game/day144.rpy:843
 translate turkish day144_m_ir_sex_eb6b5c02:
@@ -3124,7 +3124,7 @@ translate turkish day144_b_sex_0562a7fb:
 translate turkish day144_b_sex_b98666ae:
 
     # "{i}It takes a while before [b_name] has parsed the implications of your request."
-    "{i}[b_adı]'nın isteğinizin sonuçlarını ayrıştırması biraz zaman alıyor."
+    "{i}[b_name]'nın isteğinizin sonuçlarını ayrıştırması biraz zaman alıyor."
 
 # game/day144.rpy:1009
 translate turkish day144_b_sex_08522956:
@@ -4066,7 +4066,7 @@ translate turkish day144_marriage_proposals_a8b78438:
 translate turkish day144_marriage_proposals_9a04f533:
 
     # "{i}When you reach [b_name], you carefully slide off the ring you gave her before and put it on her right-hand finger."
-    "{i}[b_adı]'na ulaştığınızda, ona daha önce verdiğiniz yüzüğü dikkatlice kaydırarak çıkarın ve sağ parmağına takın."
+    "{i}[b_name]'na ulaştığınızda, ona daha önce verdiğiniz yüzüğü dikkatlice kaydırarak çıkarın ve sağ parmağına takın."
 
 # game/day144.rpy:1435
 translate turkish day144_marriage_proposals_9f4de1de:
@@ -4654,7 +4654,7 @@ translate turkish day144_marriage_proposals_87e72f5a:
 translate turkish day144_marriage_proposals_c58d6e5d:
 
     # "{i}In your haste to hold [b_name] in your arms, you nearly forget to slide the ring on her finger."
-    "{i}[b_adı]'nı kollarına almak için acele ederken, neredeyse yüzüğü parmağına geçirmeyi unutuyordun."
+    "{i}[b_name]'nı kollarına almak için acele ederken, neredeyse yüzüğü parmağına geçirmeyi unutuyordun."
 
 # game/day144.rpy:1644
 translate turkish day144_marriage_proposals_78db7449:
@@ -4774,7 +4774,7 @@ translate turkish day144_marriage_proposals_f28eb216:
 translate turkish day144_marriage_proposals_717996ab:
 
     # "{i}After handing [b_name] the white box she opens it to reveal the wedding dress [b_name] chose several months ago."
-    "{i}[b_adı]'na beyaz kutuyu verdikten sonra, [b_adı]'nın birkaç ay önce seçtiği gelinliği ortaya çıkarmak için kutuyu açar."
+    "{i}[b_name]'na beyaz kutuyu verdikten sonra, [b_name]'nın birkaç ay önce seçtiği gelinliği ortaya çıkarmak için kutuyu açar."
 
 # game/day144.rpy:1670
 translate turkish day144_marriage_proposals_11ee4667:

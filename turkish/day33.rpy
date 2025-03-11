@@ -1762,7 +1762,7 @@ translate turkish day33_0e6863ed:
 translate turkish day33_eab7335a:
 
     # r "Would this be the kind of thing you want from [b_name] and me..."
-    r "Bu [b_adı] ve benden istediğin türden bir şey mi..."
+    r "Bu [b_name] ve benden istediğin türden bir şey mi..."
 
 # game/day33.rpy:488
 translate turkish day33_da5f26f4:
@@ -1798,7 +1798,7 @@ translate turkish day33_e20b347b:
 translate turkish day33_830e09a7:
 
     # p "{i}(I'm not going to ask her about [b_name] now, but I sure as hell like to know why Valentina is different.)"
-    p "{i}(Şimdi ona [b_adı] hakkında soru sormayacağım, ama Valentina'nın neden farklı olduğunu bilmek istediğimden eminim.)"
+    p "{i}(Şimdi ona [b_name] hakkında soru sormayacağım, ama Valentina'nın neden farklı olduğunu bilmek istediğimden eminim.)"
 
 # game/day33.rpy:496
 translate turkish day33_968211d6:
@@ -2068,7 +2068,7 @@ translate turkish day33_choices_77cf443a:
 translate turkish day33_choices_9f816ab3:
 
     # "{i}[b_name] sobs uncontrollably as you leave her."
-    "{i}[b_adı] siz onu terk ederken kontrolsüzce hıçkırıyor."
+    "{i}[b_name] siz onu terk ederken kontrolsüzce hıçkırıyor."
 
 # game/day33.rpy:581
 translate turkish day33_choices_fa141bc6:
@@ -2800,7 +2800,7 @@ translate turkish day33_evening_choices_a11e42f8:
 translate turkish day33_evening_choices_b5b0c156:
 
     # p "{i}(I know for a fact [b_name] does it.)"
-    p "{i}(Bunu [b_adı]'nın yaptığını biliyorum.)"
+    p "{i}(Bunu [b_name]'nın yaptığını biliyorum.)"
 
 # game/day33.rpy:768
 translate turkish day33_evening_choices_c86bd702:
@@ -2854,7 +2854,7 @@ translate turkish day33_evening_choices_353c624e:
 translate turkish day33_evening_choices_cfe645ec:
 
     # l "Did you know [b_name] can do it?"
-    l "[b_adı]'nın bunu yapabildiğini biliyor muydunuz?"
+    l "[b_name]'nın bunu yapabildiğini biliyor muydunuz?"
 
 # game/day33.rpy:782
 translate turkish day33_evening_choices_14298fba:

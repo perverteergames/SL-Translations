@@ -28,7 +28,7 @@ translate turkish day28_19500b05:
 translate turkish day28_54be2ef8:
 
     # p "{i}([m_name]! That means...)"
-    p "{i}([m_adı]! Bu demek oluyor ki...)"
+    p "{i}([m_name]! Bu demek oluyor ki...)"
 
 # game/day28.rpy:30
 translate turkish day28_33bea938:
@@ -2392,13 +2392,13 @@ translate turkish day28_r_visit_post_b4c865ef:
 translate turkish day28_r_visit_post_8e2992a3:
 
     # "{i}In the hallway, you think you hear voices coming from [b_name]'s room, but you're in too much of a hurry to listen closely."
-    "{i} Koridorda, [b_adı]'nın odasından gelen sesler duyduğunu düşünüyorsun, ama yakından dinleyemeyecek kadar acelen var."
+    "{i} Koridorda, [b_name]'nın odasından gelen sesler duyduğunu düşünüyorsun, ama yakından dinleyemeyecek kadar acelen var."
 
 # game/day28.rpy:678
 translate turkish day28_r_visit_post_a124e598:
 
     # "{i}You think you hear voices coming from [b_name]'s room, but you're too exhausted to listen closely."
-    "{i}[b_adı]'nın odasından gelen sesler duyduğunu düşünüyorsun ama yakından dinleyemeyecek kadar yorgunsun."
+    "{i}[b_name]'nın odasından gelen sesler duyduğunu düşünüyorsun ama yakından dinleyemeyecek kadar yorgunsun."
 
 # game/day28.rpy:688
 translate turkish day28_m_room_8f920773:

@@ -286,7 +286,7 @@ translate turkish day17_choices_b918277b:
 translate turkish day17_choices_a3c6230b:
 
     # p "[b_name]?"
-    p "[b_adı]?"
+    p "[b_name]?"
 
 # game/day17.rpy:106
 translate turkish day17_choices_37437689:
@@ -304,7 +304,7 @@ translate turkish day17_choices_c5633ed4:
 translate turkish day17_choices_a3c6230b_1:
 
     # p "[b_name]?"
-    p "[b_adı]?"
+    p "[b_name]?"
 
 # game/day17.rpy:113
 translate turkish day17_choices_de7cf8c2:
@@ -4862,4 +4862,24 @@ translate turkish day17_r_blowjob_7c9bff09:
 
     # "{i}[r_name] leaves you on the couch and silently climbs the stairs, back to Nia's bedroom."
     "{i}[r_name] sizi kanepede bırakır ve sessizce Nia'nın yatak odasına giden merdivenleri tırmanır"
+
+# TODO: Translation updated at 2025-01-22 10:45
+
+# game/day17.rpy:67
+translate turkish day17_8a0fadda:
+
+    # p "{i}(I'm more interested in what [r_name] is planning on doing with Nia. Maybe I could come with.)xR"
+    p "{i}Ben daha çok [r_name]'in Nia ile ne yapmayı planladığıyla ilgileniyorum. Belki ben de gelebilirim."
+
+# game/day17.rpy:740
+translate turkish day17_r_blowjob_86103bbb:
+
+    # "{i}[r_name]'s mouth softly wraps around the tip of your cock and the film of precum is soon mixed with her saliva as she sucks and licks the tip. The first motions of her mouth on your dick are a bit awkward, but her look of concentration and willingness to learn makes it even hotter."
+    "{i}[r_name]'in ağzı yumuşak bir şekilde sikinin ucunu sarıyor ve ucunu emip yalarken kısa süre içinde prekum tabakası tükürüğüyle karışıyor. Ağzının sikinin üzerindeki ilk hareketleri biraz garip ama konsantrasyon ve öğrenme isteği bunu daha da ateşli hale getiriyor."
+
+# game/day17.rpy:1033
+translate turkish day17_n_sex_226c23ee:
+
+    # "{i}She blows you with the same great technique you experienced earlier this night. Her tongue is making rapid movements over your swollen head and you proceed to do the same with her pussy and clitoris."
+    "{i}Seni bu gece daha önce deneyimlediğin aynı harika teknikle üflüyor. Dili şişmiş başınızın üzerinde hızlı hareketler yapıyor ve siz de aynısını onun amı ve klitorisiyle yapmaya devam ediyorsunuz."
 

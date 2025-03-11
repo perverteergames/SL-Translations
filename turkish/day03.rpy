@@ -28,7 +28,7 @@ translate turkish day03_p_room_choices_9f09a4e9:
 translate turkish day03_p_room_choices_5f51b201:
 
     # p "{i}(He wants to meet at the place where [b_name] works.)"
-    p "{i}([b_adı]'nın çalıştığı yerde buluşmak istiyor.)"
+    p "{i}([b_name]'nın çalıştığı yerde buluşmak istiyor.)"
 
 # game/day03.rpy:34
 translate turkish day03_p_room_choices_bccf8332:
@@ -304,7 +304,7 @@ translate turkish day03_day_conversation_9f09a4e9:
 translate turkish day03_day_conversation_5f51b201:
 
     # p "{i}(He wants to meet at the place where [b_name] works.)"
-    p "{i}([b_adı]'nın çalıştığı yerde buluşmak istiyor.)"
+    p "{i}([b_name]'nın çalıştığı yerde buluşmak istiyor.)"
 
 # game/day03.rpy:149
 translate turkish day03_day_conversation_bccf8332:
@@ -724,7 +724,7 @@ translate turkish day03_drinks_cb5ae421:
 translate turkish day03_drinks_81b908a4:
 
     # j "Shit man, it's [b_name], didn't think she would be working today."
-    j "Kahretsin dostum, bu [b_adı], bugün çalışacağını düşünmemiştim."
+    j "Kahretsin dostum, bu [b_name], bugün çalışacağını düşünmemiştim."
 
 # game/day03.rpy:319
 translate turkish day03_drinks_af47e256:
@@ -910,7 +910,7 @@ translate turkish day03_ana_hj_4eb9386e:
 translate turkish day03_ana_hj_0572833d:
 
     # p "{i}(Luckily, the cafe is half empty. But what if [b_name] comes back?)"
-    p "{i}(Neyse ki kafenin yarısı boş. Ama ya [b_adı] geri gelirse?)"
+    p "{i}(Neyse ki kafenin yarısı boş. Ama ya [b_name] geri gelirse?)"
 
 # game/day03.rpy:381
 translate turkish day03_ana_hj_460ff8ec:
@@ -1210,7 +1210,7 @@ translate turkish day03_dinner_10ee48bf:
 translate turkish day03_dinner_26f8e1b2:
 
     # p "{i}(There's some stuff in the fridge, according to the note [m_name] left.)"
-    p "{i}(Buzdolabında [m_adı]'nın bıraktığı nota göre bazı şeyler var.)"
+    p "{i}(Buzdolabında [m_name]'nın bıraktığı nota göre bazı şeyler var.)"
 
 # game/day03.rpy:490
 translate turkish day03_dinner_db11d454:
@@ -1318,7 +1318,7 @@ translate turkish day03_dinner_00b16873:
 translate turkish day03_dinner_3f8d958c:
 
     # r "Ana said you were at the cafe where [b_name] works."
-    r "Ana, [b_adı]'nın çalıştığı kafede olduğunu söyledi."
+    r "Ana, [b_name]'nın çalıştığı kafede olduğunu söyledi."
 
 # game/day03.rpy:511
 translate turkish day03_dinner_39b6d41b:

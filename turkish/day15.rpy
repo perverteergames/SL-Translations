@@ -694,7 +694,7 @@ translate turkish day15_choices_176bc4ef:
 translate turkish day15_choices_b1cb59ce:
 
     # r "I don't understand why [b_name] and [m_name] don't come in as well!"
-    r "Neden [b_adı] ve [m_adı]'nın da gelmediğini anlamıyorum!"
+    r "Neden [b_name] ve [m_name]'nın da gelmediğini anlamıyorum!"
 
 # game/day15.rpy:198
 translate turkish day15_choices_c4abb14e:
@@ -772,7 +772,7 @@ translate turkish day15_choices_153c4045:
 translate turkish day15_choices_987169be:
 
     # "{i}When you lift [r_name] out of the water, you're face to face with her."
-    "{i}[r_adı]'nı sudan çıkardığınızda, onunla yüz yüze gelirsiniz."
+    "{i}[r_name]'nı sudan çıkardığınızda, onunla yüz yüze gelirsiniz."
 
 # game/day15.rpy:223
 translate turkish day15_choices_36a0fcfb:
@@ -1204,7 +1204,7 @@ translate turkish day15_choices_b16156b9:
 translate turkish day15_choices_b05942ab:
 
     # p "{i}(Time to let [b_name] know what I've done for her.)"
-    p "{i}([b_adı]'na onun için ne yaptığımı bildirme zamanı.)"
+    p "{i}([b_name]'na onun için ne yaptığımı bildirme zamanı.)"
 
 # game/day15.rpy:332
 translate turkish day15_choices_0700ab99:
@@ -2224,7 +2224,7 @@ translate turkish day15_blackmail_12fe8dc3:
 translate turkish day15_blackmail_cb451c17:
 
     # m "Why are you still wearing your bikini [b_name]?"
-    m "Neden hala bikinini giyiyorsun [b_adı]?"
+    m "Neden hala bikinini giyiyorsun [b_name]?"
 
 # game/day15.rpy:604
 translate turkish day15_blackmail_c028a342:
@@ -2536,7 +2536,7 @@ translate turkish day15_blackmail_eb4a1551:
 translate turkish day15_blackmail_e0e77af2:
 
     # "{i}You enter the restroom and look for [b_name]."
-    "{i}Tuvalete giriyorsun ve [b_adı]'nı arıyorsun."
+    "{i}Tuvalete giriyorsun ve [b_name]'nı arıyorsun."
 
 # game/day15.rpy:690
 translate turkish day15_blackmail_c1930656:
@@ -4331,7 +4331,7 @@ translate turkish day15_restaurant_b_sex_eb4a1551:
 translate turkish day15_restaurant_b_sex_e0e77af2:
 
     # "{i}You enter the restroom and look for [b_name]."
-    "{i}Tuvalete giriyorsun ve [b_adı]'nı arıyorsun."
+    "{i}Tuvalete giriyorsun ve [b_name]'nı arıyorsun."
 
 # game/day15.rpy:1014
 translate turkish day15_restaurant_b_sex_c1930656:
@@ -4902,4 +4902,12 @@ translate turkish day15_r_licking_22e9f436:
 
     # p "I love you too!"
     p "Ben de seni seviyorum!"
+
+# TODO: Translation updated at 2025-01-22 10:45
+
+# game/day15.rpy:316
+translate turkish day15_choices_35adcdd5:
+
+    # r "Thank you for talking to me. I'm feeling more confident already."
+    r "Benimle konuştuğunuz için teşekkür ederim. Şimdiden kendime daha çok güveniyorum."
 

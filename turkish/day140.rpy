@@ -640,7 +640,7 @@ translate turkish day140_choices_041d9f22:
 translate turkish day140_choices_c0a2c5b2:
 
     # p "Especially [b_name]..."
-    p "Özellikle [b_adı]..."
+    p "Özellikle [b_name]..."
 
 # game/day140.rpy:242
 translate turkish day140_choices_dd296d8a:
@@ -1984,7 +1984,7 @@ translate turkish day140_evening_choices_2ca58b70:
 translate turkish day140_evening_choices_c01cb832:
 
     # ju "You're with child, [l_name], do you know who the father is?"
-    ju "Çocuğunuz var, [l_adı], babasının kim olduğunu biliyor musunuz?"
+    ju "Çocuğunuz var, [l_name], babasının kim olduğunu biliyor musunuz?"
 
 # game/day140.rpy:626
 translate turkish day140_evening_choices_8574054e:
@@ -3616,7 +3616,7 @@ translate turkish day140_evening_choices_d8a6ddcd_1:
 translate turkish day140_evening_choices_a179891b:
 
     # ri "But only if [b_name] is okay with us."
-    ri "Ama sadece [b_adı] bizim için uygunsa."
+    ri "Ama sadece [b_name] bizim için uygunsa."
 
 # game/day140.rpy:1011
 translate turkish day140_evening_choices_537c0548_1:
@@ -4636,7 +4636,7 @@ translate turkish day140_evening_choices_b5927bb1:
 translate turkish day140_evening_choices_64e6273c:
 
     # ri "[b_name] and [m_name]."
-    ri "[b_adı] ve [m_adı]."
+    ri "[b_name] ve [m_name]."
 
 # game/day140.rpy:1253
 translate turkish day140_evening_choices_7962a061:

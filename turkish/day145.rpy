@@ -6178,7 +6178,7 @@ translate turkish day145_wedding_night_44db0fcd:
 translate turkish day145_wedding_night_f0fdeacf:
 
     # "{i}You help unbutton [b_name]'s dress and let it fall to the ground."
-    "{i} [b_adı]'nın elbisesinin düğmelerini açmasına yardım et ve yere düşmesine izin ver."
+    "{i} [b_name]'nın elbisesinin düğmelerini açmasına yardım et ve yere düşmesine izin ver."
 
 # game/day145.rpy:2360
 translate turkish day145_wedding_night_3501041c:
@@ -6346,7 +6346,7 @@ translate turkish day145_wedding_night_44db0fcd_1:
 translate turkish day145_wedding_night_f0fdeacf_1:
 
     # "{i}You help unbutton [b_name]'s dress and let it fall to the ground."
-    "{i} [b_adı]'nın elbisesinin düğmelerini açmasına yardım et ve yere düşmesine izin ver."
+    "{i} [b_name]'nın elbisesinin düğmelerini açmasına yardım et ve yere düşmesine izin ver."
 
 # game/day145.rpy:2392
 translate turkish day145_wedding_night_3501041c_2:
@@ -6532,7 +6532,7 @@ translate turkish day145_wedding_night_44db0fcd_2:
 translate turkish day145_wedding_night_f0fdeacf_2:
 
     # "{i}You help unbutton [b_name]'s dress and let it fall to the ground."
-    "{i} [b_adı]'nın elbisesinin düğmelerini açmasına yardım et ve yere düşmesine izin ver."
+    "{i} [b_name]'nın elbisesinin düğmelerini açmasına yardım et ve yere düşmesine izin ver."
 
 # game/day145.rpy:2428
 translate turkish day145_wedding_night_6784a196:
@@ -6718,7 +6718,7 @@ translate turkish day145_wedding_night_f4355326:
 translate turkish day145_wedding_night_f0fdeacf_3:
 
     # "{i}You help unbutton [b_name]'s dress and let it fall to the ground."
-    "{i} [b_adı]'nın elbisesinin düğmelerini açmasına yardım et ve yere düşmesine izin ver."
+    "{i} [b_name]'nın elbisesinin düğmelerini açmasına yardım et ve yere düşmesine izin ver."
 
 # game/day145.rpy:2464
 translate turkish day145_wedding_night_c8d7a5fe_1:

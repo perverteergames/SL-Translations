@@ -1414,7 +1414,7 @@ translate turkish day32_06b16769:
 translate turkish day32_a224c875:
 
     # "{i}When you want to go downstairs and walk past [b_name]'s room, her door opens."
-    "{i}Aşağıya inmek ve [b_adı]'nın odasının önünden geçmek istediğinizde, kapısı açılır."
+    "{i}Aşağıya inmek ve [b_name]'nın odasının önünden geçmek istediğinizde, kapısı açılır."
 
 # game/day32.rpy:360
 translate turkish day32_169d59b4:
@@ -1996,7 +1996,7 @@ translate turkish day32_a0120a29:
 translate turkish day32_3044692f:
 
     # p "I'm sorry, [b_name]."
-    p "Özür dilerim, [b_adı]."
+    p "Özür dilerim, [b_name]."
 
 # game/day32.rpy:490
 translate turkish day32_80326ff2:

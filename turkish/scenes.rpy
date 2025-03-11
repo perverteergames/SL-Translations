@@ -134,3 +134,11 @@ translate turkish strings:
     old "Day 139 - 145"
     new "Gün 139 - 145"
 
+# TODO: Translation updated at 2025-01-22 10:45
+
+translate turkish strings:
+
+    # game/scenes.rpy:3
+    old "Extra #7: Riley"
+    new "Ekstra #7: Riley"
+

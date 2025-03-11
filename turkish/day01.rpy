@@ -1012,7 +1012,7 @@ translate turkish day01_b_talk_521bd564:
 translate turkish day01_b_talk_8474ea5a:
 
     # p "{i}(Could be [b_name] or burglars. Better go check it out.)"
-    p "{i}([b_adı] veya hırsız olabilir. Gidip kontrol etsen iyi olur.)"
+    p "{i}([b_name] veya hırsız olabilir. Gidip kontrol etsen iyi olur.)"
 
 # game/day01.rpy:531
 translate turkish day01_b_talk_557646e1:

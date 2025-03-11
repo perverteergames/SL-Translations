@@ -2284,7 +2284,7 @@ translate turkish extra_scene_09_3a9d24a8:
 translate turkish extra_scene_10_f0341b4e:
 
     # p "My, [b_name], what are you doing here?"
-    p "Benim, [b_adı], burada ne yapıyorsun?"
+    p "Benim, [b_name], burada ne yapıyorsun?"
 
 # game/extras.rpy:737
 translate turkish extra_scene_10_f3b41dd0:
@@ -2662,7 +2662,7 @@ translate turkish extra_scene_11_ad6b0b5b:
 translate turkish extra_scene_11_05c9c407:
 
     # l "{i}(Focus, [l_name], you were just going to masturbate.)"
-    l "{i}(Odaklan, [l_adı], az önce mastürbasyon yapacaktın.)"
+    l "{i}(Odaklan, [l_name], az önce mastürbasyon yapacaktın.)"
 
 # game/extras.rpy:867
 translate turkish extra_scene_11_8642f4c4:
@@ -7059,3 +7059,17 @@ translate turkish strings:
     # game/extras.rpy:2078
     old "Creampie Sabine"
     new "Sabine'ye boşal"
+# TODO: Translation updated at 2025-01-22 10:45
+
+# game/extras.rpy:629
+translate turkish extra_scene_06_ingame_0ee38222:
+
+    # "{i}Rebeca angles herself in a certain way that maximizes the pleasure she receives from your dick, and slides up and down. Her warm, wet box massages your penis and takes you ever closer to the edge."
+    "{i}Rebeca, aletinizden aldığı zevki en üst düzeye çıkaracak şekilde kendini açıyor ve yukarı ve aşağı kayıyor. Sıcak, ıslak kutusu penisinize masaj yapar ve sizi kenara daha da yaklaştırır."
+
+# game/extras.rpy:632
+translate turkish extra_scene_06_ingame_73e79060:
+
+    # "{i}She stares right into your eyes with unbridled lust, and you feel she's close to orgasm again. You grab her hips and pull her down hard each time she starts her downstroke, ramming the entire length of your cock inside of her."
+    "{i}Gözlerinin içine dizginlenemez bir şehvetle bakıyor ve tekrar orgazma yaklaştığını hissediyorsun. Kalçalarını kavrıyorsun ve her inişinde onu sertçe aşağı çekiyorsun, horozunun tüm uzunluğunu onun içine sokuyorsun."
+

@@ -1600,7 +1600,7 @@ translate turkish day24_choices_038eeb83:
 translate turkish day24_choices_7b3f982b:
 
     # "{i}As you glance at [b_name], you see a smile cross her face."
-    "{i} [b_adı]'na bakarken yüzünde bir gülümseme görüyorsunuz."
+    "{i} [b_name]'na bakarken yüzünde bir gülümseme görüyorsunuz."
 
 # game/day24.rpy:422
 translate turkish day24_choices_505e98ae:
@@ -2152,7 +2152,7 @@ translate turkish day24_choices_2e2634f0:
 translate turkish day24_choices_81225bf2:
 
     # "{i}You select the images of [b_name] and delete them from your hard drive."
-    "{i} [b_adı]'nın resimlerini seçiyor ve sabit diskinizden siliyorsunuz."
+    "{i} [b_name]'nın resimlerini seçiyor ve sabit diskinizden siliyorsunuz."
 
 # game/day24.rpy:619
 translate turkish day24_choices_0002599c:
@@ -2566,7 +2566,7 @@ translate turkish day24_evening_choices_5c282617:
 translate turkish day24_evening_choices_bc73cc6f:
 
     # p "{i}(I haven't spoken to [r_name] all day. Let's change that.)"
-    p "{i}(Bütün gün [r_adı] ile konuşmadım. Bunu değiştirelim.)"
+    p "{i}(Bütün gün [r_name] ile konuşmadım. Bunu değiştirelim.)"
 
 # game/day24.rpy:727
 translate turkish day24_evening_choices_c5b27efe:
@@ -3312,7 +3312,7 @@ translate turkish day24_b_cinema_blowjob_038eeb83:
 translate turkish day24_b_cinema_blowjob_7b3f982b:
 
     # "{i}As you glance at [b_name], you see a smile cross her face."
-    "{i} [b_adı]'na bakarken yüzünde bir gülümseme görüyorsunuz."
+    "{i} [b_name]'na bakarken yüzünde bir gülümseme görüyorsunuz."
 
 # game/day24.rpy:608
 translate turkish day24_b_cinema_blowjob_505e98ae:

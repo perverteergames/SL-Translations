@@ -1360,7 +1360,7 @@ translate turkish day142_choices_21521161:
 translate turkish day142_choices_ee3bd2a3:
 
     # p "I haven't asked [b_name] yet."
-    p "Henüz [b_adı]'na sormadım."
+    p "Henüz [b_name]'na sormadım."
 
 # game/day142.rpy:403
 translate turkish day142_choices_eadde63e:
@@ -1396,13 +1396,13 @@ translate turkish day142_choices_34284dd2_1:
 translate turkish day142_choices_6fb4d04e:
 
     # p "I haven't asked [b_name] and [l_name] yet."
-    p "Henüz [b_adı] ve [l_adı]'na sormadım."
+    p "Henüz [b_name] ve [l_name]'na sormadım."
 
 # game/day142.rpy:415
 translate turkish day142_choices_ee3bd2a3_1:
 
     # p "I haven't asked [b_name] yet."
-    p "Henüz [b_adı]'na sormadım."
+    p "Henüz [b_name]'na sormadım."
 
 # game/day142.rpy:417
 translate turkish day142_choices_4d54b20a_2:
@@ -1420,13 +1420,13 @@ translate turkish day142_choices_6b473847_1:
 translate turkish day142_choices_e477c8c3:
 
     # p "I haven't asked [b_name] and [m_name] yet."
-    p "Henüz [b_adı] ve [m_adı]'na sormadım."
+    p "Henüz [b_name] ve [m_name]'na sormadım."
 
 # game/day142.rpy:423
 translate turkish day142_choices_ee3bd2a3_2:
 
     # p "I haven't asked [b_name] yet."
-    p "Henüz [b_adı]'na sormadım."
+    p "Henüz [b_name]'na sormadım."
 
 # game/day142.rpy:425
 translate turkish day142_choices_ba4c1624_3:
@@ -1654,7 +1654,7 @@ translate turkish day142_choices_32d56047:
 translate turkish day142_choices_dd0b6135:
 
     # p "I already spoke with [b_name] and she's coming with."
-    p "Zaten [b_adı] ile konuştum ve o da geliyor."
+    p "Zaten [b_name] ile konuştum ve o da geliyor."
 
 # game/day142.rpy:494
 translate turkish day142_choices_6aa72f3a:
@@ -1912,7 +1912,7 @@ translate turkish day142_choices_473e6013_1:
 translate turkish day142_choices_b620b64e:
 
     # m "You're the father of [b_name]'s child!"
-    m "Sen [b_adı]'nın çocuğunun babasısın!"
+    m "Sen [b_name]'nın çocuğunun babasısın!"
 
 # game/day142.rpy:558
 translate turkish day142_choices_473e6013_2:
@@ -2866,7 +2866,7 @@ translate turkish day142_choices_34284dd2_4:
 translate turkish day142_choices_2c41adc3:
 
     # p "I haven't asked [b_name] or [r_name] yet."
-    p "Henüz [b_adı] veya [r_adı]'na sormadım."
+    p "Henüz [b_name] veya [r_name]'na sormadım."
 
 # game/day142.rpy:811
 translate turkish day142_choices_f2deb560:
@@ -4192,7 +4192,7 @@ translate turkish day142_choices_78b269ee_1:
 translate turkish day142_choices_39913519:
 
     # a "James told me a little about you leaving the country with [b_name]."
-    a "James bana [b_adı] ile ülkeyi terk etmenizden biraz bahsetti."
+    a "James bana [b_name] ile ülkeyi terk etmenizden biraz bahsetti."
 
 # game/day142.rpy:1144
 translate turkish day142_choices_0e695868:

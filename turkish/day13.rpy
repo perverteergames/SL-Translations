@@ -436,7 +436,7 @@ translate turkish day13_choices_a1de1d19:
 translate turkish day13_choices_9422a7a3:
 
     # "{i}You head a bit deeper into the park and find the ice cream truck [b_name] mentioned."
-    "{i}Parkın biraz daha derinliklerine gidiyorsunuz ve [b_adı]'nın bahsettiği dondurma kamyonunu buluyorsunuz."
+    "{i}Parkın biraz daha derinliklerine gidiyorsunuz ve [b_name]'nın bahsettiği dondurma kamyonunu buluyorsunuz."
 
 # game/day13.rpy:162
 translate turkish day13_choices_60a6cfc4:
@@ -508,7 +508,7 @@ translate turkish day13_choices_78e09bbf:
 translate turkish day13_choices_9fe9c6f0:
 
     # p "{i}([b_name]'s clearly been thinking about it too.)"
-    p "{i}([b_adı] da belli ki bu konuyu düşünüyor.)"
+    p "{i}([b_name] da belli ki bu konuyu düşünüyor.)"
 
 # game/day13.rpy:175
 translate turkish day13_choices_a55c5f05:
@@ -3898,4 +3898,20 @@ translate turkish day13_b_dildo_8dfab9e0:
 
     # "{i}[b_name] is too exhausted to even speak with you. The violence of her orgasm has pushed the dildo out of her asshole. You think you see a little smile around the corners of her mouth."
     "{i}[b_name] seninle konuşamayacak kadar bitkin. Orgazmının şiddeti dildoyu göt deliğinden dışarı itti. Ağzının kenarlarında küçük bir gülümseme gördüğünü sanıyorsun."
+
+# TODO: Translation updated at 2025-01-16 14:11
+
+# game/day13.rpy:457
+translate turkish day13_choices_3fcda002:
+
+    # l "It sounds so dirty when you say it like that."
+    l "Böyle söyleyince kulağa çok pis geliyor."
+
+# TODO: Translation updated at 2025-01-20 09:57
+
+# game/day13.rpy:661
+translate turkish day13_evening_choices_4107fb43:
+
+    # p "It's going to be a point of view type thing."
+    p "Bakış açısı türünde bir şey olacak."
 

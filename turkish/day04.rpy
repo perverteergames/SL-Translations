@@ -496,7 +496,7 @@ translate turkish day04_p_room_choices_menu_56ff4ccf:
 translate turkish day04_p_room_choices_menu_2a7b790d:
 
     # r "So I'm meeting [b_name] today for lunch."
-    r "Bugün öğle yemeği için [b_adı] ile buluşacağım."
+    r "Bugün öğle yemeği için [b_name] ile buluşacağım."
 
 # game/day04.rpy:218
 translate turkish day04_p_room_choices_menu_76971445_1:
@@ -1840,7 +1840,7 @@ translate turkish day04_evening_choices_a20cefa7:
 translate turkish day04_evening_choices_0cf9c63a:
 
     # "{i}[b_name] is on the phone with someone."
-    "{i}[b_adı] telefonda biriyle konuşuyor."
+    "{i}[b_name] telefonda biriyle konuşuyor."
 
 # game/day04.rpy:786
 translate turkish day04_evening_choices_00121564:
@@ -2476,7 +2476,7 @@ translate turkish day04_night_visit_choices_52109522:
 translate turkish day04_night_visit_choices_734f31fc:
 
     # p "{i}(Guess [b_name] kept her waiting...)"
-    p "{i}(Sanırım [b_adı] onu bekletti...)"
+    p "{i}(Sanırım [b_name] onu bekletti...)"
 
 # game/day04.rpy:1048
 translate turkish day04_night_visit_choices_abdbd905:

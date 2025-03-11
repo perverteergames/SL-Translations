@@ -2692,7 +2692,7 @@ translate turkish day38_r_m_forest_conversation_69c99618:
 translate turkish day38_r_m_forest_conversation_d3aadee0:
 
     # "{i}Your words have an immediate effect on [b_name], she closes the door silently and sits down on your bed."
-    "{i}Sözleriniz [b_adı] üzerinde anında etki yaratıyor, kapıyı sessizce kapatıyor ve yatağınıza oturuyor."
+    "{i}Sözleriniz [b_name] üzerinde anında etki yaratıyor, kapıyı sessizce kapatıyor ve yatağınıza oturuyor."
 
 # game/day38.rpy:686
 translate turkish day38_r_m_forest_conversation_67951ff9:
