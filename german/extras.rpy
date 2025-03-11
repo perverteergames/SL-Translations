@@ -7788,3 +7788,17 @@ translate german extra_scene_14_ed6a4c98:
 
     # "{i}Your desire fuels the deep thrusts, and after a sensuous beginning, you fuck her harder than ever before."
     "{i}Deine Lust treibt die tiefen Stöße an und nach einem sinnlichen Anfang fickst du sie härter als je zuvor."
+# TODO: Translation updated at 2025-01-22 10:37
+
+# game/extras.rpy:629
+translate german extra_scene_06_ingame_0ee38222:
+
+    # "{i}Rebeca angles herself in a certain way that maximizes the pleasure she receives from your dick, and slides up and down. Her warm, wet box massages your penis and takes you ever closer to the edge."
+    "{i}Rebeca positioniert sich in einem bestimmten Winkel, welcher das Vergnügen, dass sie von ihrem Schwanz erhält, maximiert und gleitet nach oben und unten. Ihre warme, nasse Box massiert deinen Penis und bringt dich immer näher an den Rand."
+
+# game/extras.rpy:632
+translate german extra_scene_06_ingame_73e79060:
+
+    # "{i}She stares right into your eyes with unbridled lust, and you feel she's close to orgasm again. You grab her hips and pull her down hard each time she starts her downstroke, ramming the entire length of your cock inside of her."
+    "{i}Sie starrt dir mit unbändiger Lust direkt in die Augen und du spürst, dass sie wieder kurz vor dem Orgasmus steht. Du packst ihre Hüften und ziehst sie jedes Mal hart nach unten, wenn sie ihren Abwärtshub beginnt und rammst die gesamte Länge deines Schwanzes in sie hinein."
+

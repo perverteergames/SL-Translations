@@ -4026,3 +4026,11 @@ translate german day05_masturbation_655ebe52_1:
     # p "{i}(That was so hot.)"
     p "{i}(Das war so heiß)"
 
+# TODO: Translation updated at 2025-01-16 14:25
+
+# game/day05.rpy:902
+translate german day05_restaurant_main_course_choices_f2477d6c:
+
+    # "{i}(You finish the main course. [l_name] complains she's too full for anything else, so you just order coffee.)"
+    "{i}(Ihr beendest den Hauptgang. [l_name] beklagt sich, dass sie zu satt für noch irgendetwas ist, also bestellt ihr nur Kaffee.)"
+

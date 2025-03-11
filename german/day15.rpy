@@ -5107,3 +5107,11 @@ translate german day15_r_licking_22e9f436:
     # p "I love you too!"
     p "Ich liebe dich auch!"
 
+# TODO: Translation updated at 2025-01-22 10:37
+
+# game/day15.rpy:316
+translate german day15_choices_35adcdd5:
+
+    # r "Thank you for talking to me. I'm feeling more confident already."
+    r "Danke, dass du mit mir gesprochen hast. Ich fühle mich schon viel selbstsicherer."
+

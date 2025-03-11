@@ -134,3 +134,11 @@ translate german strings:
     old "Day 139 - 145"
     new "Tag 139 - 145"
 
+# TODO: Translation updated at 2025-01-22 10:37
+
+translate german strings:
+
+    # game/scenes.rpy:3
+    old "Extra #7: Riley"
+    new "Extra #7: Riley"
+

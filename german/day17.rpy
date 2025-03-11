@@ -5285,3 +5285,23 @@ translate german day17_r_blowjob_7c9bff09:
     "{i}[r_name] lässt dich auf der Couch liegen und steigt leise die Treppe zu Nias Schlafzimmer hinauf"
 
 
+# TODO: Translation updated at 2025-01-22 10:37
+
+# game/day17.rpy:67
+translate german day17_8a0fadda:
+
+    # p "{i}(I'm more interested in what [r_name] is planning on doing with Nia. Maybe I could come with.)xR"
+    p "{i}Ich bin mehr daran interessiert, was [r_name] mit Nia vorhat. Vielleicht könnte ich mitkommen."
+
+# game/day17.rpy:740
+translate german day17_r_blowjob_86103bbb:
+
+    # "{i}[r_name]'s mouth softly wraps around the tip of your cock and the film of precum is soon mixed with her saliva as she sucks and licks the tip. The first motions of her mouth on your dick are a bit awkward, but her look of concentration and willingness to learn makes it even hotter."
+    "{i}[r_name]s Mund umschließt sanft die Spitze deines Schwanzes und der Film aus Lusttropfen vermischt sich bald mit ihrem Speichel, während sie an der Spitze saugt und leckt. Die ersten Bewegungen ihres Mundes an deinem Schwanz sind etwas unbeholfen, aber ihr konzentrierter Blick und ihre Bereitschaft zu lernen machen es noch heißer."
+
+# game/day17.rpy:1033
+translate german day17_n_sex_226c23ee:
+
+    # "{i}She blows you with the same great technique you experienced earlier this night. Her tongue is making rapid movements over your swollen head and you proceed to do the same with her pussy and clitoris."
+    "{i}Sie bläst dich mit der gleichen großartigen Technik, die du schon früher in dieser Nacht erlebt hast. Ihre Zunge macht schnelle Bewegungen über deine geschwollene Eichel und du fährst fort, dasselbe mit ihrer Muschi und ihrem Kitzler zu tun."
+
