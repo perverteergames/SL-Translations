@@ -3502,4 +3502,11 @@ translate italian day07_p_room_evening_choices_d717ed3d:
 translate italian day07_p_room_evening_choices_34eda4f8:
 
     # r "Now I'm intrigued! Bring it on, mister!"
-    r "Ora sono incuriosito! Fatti sotto, mister!"
+    r "Ora sono incuriosito! Fatti sotto, mister!"# TODO: Translation updated at 2025-01-16 13:54
+
+# game/day07.rpy:694
+translate italian day07_p_room_choices_00e111d8:
+
+    # ri "Cool! Just send an email with your personal details to this address."
+    ri "Bene! Basta inviare un'e-mail con i dettagli personali a questo indirizzo."
+

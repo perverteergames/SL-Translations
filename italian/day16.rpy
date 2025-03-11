@@ -5361,3 +5361,17 @@ translate italian day16_l_fingering_fdb98df6:
     # p "Good night, my darling [l_name]."
     p "Buona notte, mio caro [l_name]."
 
+# TODO: Translation updated at 2025-01-22 10:41
+
+# game/day16.rpy:70
+translate italian day16_choices_ebde02f1:
+
+    # p "In other words: they're trying to set up a network of people willing to snitch for free on their neighbors..."
+    p "In altre parole: stanno cercando di creare una rete di persone disposte a sgattaiolare gratis sui loro vicini."
+
+# game/day16.rpy:754
+translate italian day16_b_restaurant_choices_soft_6dc0b879:
+
+    # "{i}[b_name] breathes deeply and seems to have completely forgotten her surroundings. You feel the smooth curves of her body beneath your hands. The smell of her perfume is exhilarating."
+    "[b_name] respira profondamente e sembra aver completamente dimenticato l'ambiente circostante. Senti le curve morbide del suo corpo sotto le tue mani. L'odore del suo profumo e' esaltante."
+

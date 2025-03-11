@@ -5155,3 +5155,11 @@ translate italian day15_r_licking_22e9f436:
     # p "I love you too!"
     p "Anch'io ti amo!"
 
+# TODO: Translation updated at 2025-01-22 10:41
+
+# game/day15.rpy:316
+translate italian day15_choices_35adcdd5:
+
+    # r "Thank you for talking to me. I'm feeling more confident already."
+    r "Grazie per aver parlato con me. Sono gia' piu' fiducioso."
+

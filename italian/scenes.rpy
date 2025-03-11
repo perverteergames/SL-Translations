@@ -134,3 +134,11 @@ translate italian strings:
     old "Day 139 - 145"
     new "Giorno 139 - 145"
 
+# TODO: Translation updated at 2025-01-22 10:41
+
+translate italian strings:
+
+    # game/scenes.rpy:3
+    old "Extra #7: Riley"
+    new "Extra #7: Riley"
+

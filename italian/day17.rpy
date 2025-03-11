@@ -5075,3 +5075,23 @@ translate italian day17_r_blowjob_7c9bff09:
     # "{i}[r_name] leaves you on the couch and silently climbs the stairs, back to Nia's bedroom."
     "{i}[r_nome] ti lascia sul divano e sale silenziosamente le scale per tornare nella camera di Nia."
 
+# TODO: Translation updated at 2025-01-22 10:41
+
+# game/day17.rpy:67
+translate italian day17_8a0fadda:
+
+    # p "{i}(I'm more interested in what [r_name] is planning on doing with Nia. Maybe I could come with.)xR"
+    p "{i} Sono piu' interessato a cio' che [r_name] sta pianificando di fare con Nia. Forse potrei venire con. {/i}"
+
+# game/day17.rpy:740
+translate italian day17_r_blowjob_86103bbb:
+
+    # "{i}[r_name]'s mouth softly wraps around the tip of your cock and the film of precum is soon mixed with her saliva as she sucks and licks the tip. The first motions of her mouth on your dick are a bit awkward, but her look of concentration and willingness to learn makes it even hotter."
+    "{i} La bocca di [r_name] si avvolge dolcemente intorno alla punta del tuo cazzo e il film di pre sperma si mescola presto con la sua saliva mentre succhia e lecca la punta. I primi movimenti della sua bocca sul tuo cazzo sono un po' imbarazzanti, ma il suo aspetto di concentrazione e volonta' di imparare lo rende ancora piu' caldo. {/i}"
+
+# game/day17.rpy:1033
+translate italian day17_n_sex_226c23ee:
+
+    # "{i}She blows you with the same great technique you experienced earlier this night. Her tongue is making rapid movements over your swollen head and you proceed to do the same with her pussy and clitoris."
+    "{i} Ti soffia con la stessa grande tecnica che hai sperimentato all'inizio di questa notte. La sua lingua fa rapidi movimenti sopra la testa gonfia e tu procedi nello stesso modo con la figa e il clitoride. {/i}"
+

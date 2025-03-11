@@ -4136,3 +4136,19 @@ translate italian day13_b_dildo_8dfab9e0:
     # "{i}[b_name] is too exhausted to even speak with you. The violence of her orgasm has pushed the dildo out of her asshole. You think you see a little smile around the corners of her mouth."
     "{i}La violenza del suo orgasmo ha spinto il dildo fuori dal suo buco del culo. Ti sembra di vedere un piccolo sorriso agli angoli della sua bocca."
 
+# TODO: Translation updated at 2025-01-16 13:54
+
+# game/day13.rpy:457
+translate italian day13_choices_3fcda002:
+
+    # l "It sounds so dirty when you say it like that."
+    l "Sembra cosi' sporco quando lo dici cosi'."
+
+# TODO: Translation updated at 2025-01-20 09:54
+
+# game/day13.rpy:661
+translate italian day13_evening_choices_4107fb43:
+
+    # p "It's going to be a point of view type thing."
+    p "Sta andando a un punto di vista tipo di cosa."
+

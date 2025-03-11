@@ -72,5 +72,5 @@ translate italian strings:
 
     # game/lovense.rpy:422
     old "{b}NOTE:{/b} If you make a purchase by clicking the button above, I may earn a small commission at no extra cost to you. I only recommend products I personally use and trust."
-    new "{Se fate un acquisto cliccando sul pulsante qui sopra, potrei guadagnare una piccola commissione senza alcun costo aggiuntivo per voi. Raccomando solo prodotti che uso personalmente e di cui mi fido."
+    new "{b}Nota:{/b} Se fate un acquisto cliccando sul pulsante qui sopra, potrei guadagnare una piccola commissione senza alcun costo aggiuntivo per voi. Raccomando solo prodotti che uso personalmente e di cui mi fido."
 
