@@ -5788,7 +5788,7 @@ translate german day33_v_sex_668456bc:
 translate german day33_v_sex_50ff9e62:
 
     # "{i}You're treated to a glorious display of lesbian love while [r_name] still goes down on your throbbing cock."
-    "{i}Du wirst mit einer glorreichen Darstellung lesbischer Liebe verwöhnt, während [r_Name] immer noch deinen pochenden Schwanz leckt"
+    "{i}Du wirst mit einer glorreichen Darstellung lesbischer Liebe verwöhnt, während [r_name] immer noch deinen pochenden Schwanz leckt"
 
 # game/day33.rpy:1135
 translate german day33_v_sex_8f899fcd:
@@ -5912,7 +5912,7 @@ translate german day33_v_sex_cadedab3:
 translate german day33_v_sex_e8879a21:
 
     # "{i}You shake your head slightly, and [r_name] takes the cue."
-    "{i}Du schüttelst leicht den Kopf und [r_Name] übernimmt das Stichwort"
+    "{i}Du schüttelst leicht den Kopf und [r_name] übernimmt das Stichwort"
 
 # game/day33.rpy:1170
 translate german day33_v_sex_4963dd83:
@@ -5990,7 +5990,7 @@ translate german day33_v_sex_9a45cbcc:
 translate german day33_v_sex_0404ad17:
 
     # "{i}At first, you thought [r_name] would be too weirded out by all of it, but she actually seems to relish in soiling her idol."
-    "{i}Zuerst dachtest du, [r_Name] würde sich zu sehr darüber aufregen, aber sie scheint es tatsächlich zu genießen, ihr Idol zu beschmutzen."
+    "{i}Zuerst dachtest du, [r_name] würde sich zu sehr darüber aufregen, aber sie scheint es tatsächlich zu genießen, ihr Idol zu beschmutzen."
 # game/day33.rpy:1201
 translate german day33_v_sex_ebe86168:
 
@@ -6013,7 +6013,7 @@ translate german day33_v_sex_b3f5862b:
 translate german day33_v_sex_4ecb9db6:
 
     # "{i}Valentina is now lying in a puddle of [r_name]'s piss, almost bathing in the warm liquid and wearing a content smile on her face."
-    "{i}Valentina liegt jetzt in einer Pfütze aus [r_Name]'s Pisse, badet fast in der warmen Flüssigkeit und trägt ein zufriedenes Lächeln im Gesicht."
+    "{i}Valentina liegt jetzt in einer Pfütze aus [r_name]'s Pisse, badet fast in der warmen Flüssigkeit und trägt ein zufriedenes Lächeln im Gesicht."
 # game/day33.rpy:1212
 translate german day33_v_sex_b4e76810:
 
@@ -6066,7 +6066,7 @@ translate german day33_v_sex_440312bf:
 translate german day33_v_sex_461e6ed3:
 
     # "{i}You were hoping [r_name] would join you in preparing Valentina, but she's waiting her turn, maybe a little shy all of a sudden."
-    "{i}Du hattest gehofft, dass [r_Name] dich bei der Vorbereitung von Valentina unterstützt, aber sie wartet darauf, dass sie an der Reihe ist, vielleicht ist sie plötzlich etwas schüchtern."
+    "{i}Du hattest gehofft, dass [r_name] dich bei der Vorbereitung von Valentina unterstützt, aber sie wartet darauf, dass sie an der Reihe ist, vielleicht ist sie plötzlich etwas schüchtern."
 # game/day33.rpy:1232
 translate german day33_v_sex_3b0b3bf1:
 
@@ -6100,7 +6100,7 @@ translate german day33_v_sex_4ba1675f:
 translate german day33_v_sex_cbcac673:
 
     # "{i}Her body is still slick with [r_name]'s piss and you smell the musk of your sister mixed with Valentina's perfume."
-    "{i}Ihr Körper ist noch glitschig von [r_Name]'s Pisse und du riechst den Moschus deiner Schwester gemischt mit Valentina's Parfüm"
+    "{i}Ihr Körper ist noch glitschig von [r_name]'s Pisse und du riechst den Moschus deiner Schwester gemischt mit Valentina's Parfüm"
 
 # game/day33.rpy:1247
 translate german day33_v_sex_eefa7325:
@@ -6146,7 +6146,7 @@ translate german day33_v_sex_348a1b48:
 translate german day33_v_sex_bf974413:
 
     # va "K-keep d-doing that, [r_name]!"
-    va "K-Weiter d-tun, dass [r_Name]!"
+    va "K-Weiter d-tun, dass [r_name]!"
 
 # game/day33.rpy:1269
 translate german day33_v_sex_51ffaecb:
@@ -6181,7 +6181,7 @@ translate german day33_v_sex_19f1857e:
 translate german day33_v_sex_95ccc29e:
 
     # "{i}Proud of what [r_name] accomplished, you develop an overwhelming desire to fuck her instead of Valentina."
-    "{i}Stolz auf das, was [r_Name] erreicht hat, entwickelst du ein überwältigendes Verlangen, sie anstelle von Valentina zu ficken."
+    "{i}Stolz auf das, was [r_name] erreicht hat, entwickelst du ein überwältigendes Verlangen, sie anstelle von Valentina zu ficken."
 
 # game/day33.rpy:1281
 translate german day33_v_sex_56ca903e:
@@ -6246,7 +6246,7 @@ translate german day33_v_sex_d18906e1:
 translate german day33_v_sex_003579aa:
 
     # "{i}After you sit down on the couch, [r_name] climbs on your lap, and together you guide your cock inside her wet tunnel."
-    "{i}Nachdem du dich auf die Couch gesetzt hast, klettert [r_Name] auf deinen Schoß und ihr führt gemeinsam deinen Schwanz in ihren feuchten Tunnel"
+    "{i}Nachdem du dich auf die Couch gesetzt hast, klettert [r_name] auf deinen Schoß und ihr führt gemeinsam deinen Schwanz in ihren feuchten Tunnel"
 
 # game/day33.rpy:1300
 translate german day33_v_sex_0e191745:
@@ -6276,7 +6276,7 @@ translate german day33_v_sex_9338afcc:
 translate german day33_v_sex_64f0ac46:
 
     # "{i}Despite the frequency with which you've made love to [r_name], she still needs to adjust to your girth each time."
-    "{i}Trotz der Häufigkeit, mit der du mit [r_Name] geschlafen hast, muss sie sich jedes Mal an deinen Umfang gewöhnen"
+    "{i}Trotz der Häufigkeit, mit der du mit [r_name] geschlafen hast, muss sie sich jedes Mal an deinen Umfang gewöhnen"
 
 # game/day33.rpy:1305
 translate german day33_v_sex_415e760c:
@@ -6391,12 +6391,12 @@ translate german day33_v_sex_ec9a579e:
 translate german day33_v_sex_3ec55a3a:
 
     # "{i}It's becoming harder and harder to hold off your orgasm, especially since Valentina has turned her attention to licking your balls and parts of your shaft that are exposed when you begin each thrust inside [r_name]'s pussy."
-    "{i}Es wird immer schwieriger, deinen Orgasmus zurückzuhalten, besonders seit Valentina ihre Aufmerksamkeit darauf gerichtet hat, deine Eier und die Teile deines Schafts zu lecken, die bei jedem Stoß in [r_Name]'s Pussy freigelegt werden."
+    "{i}Es wird immer schwieriger, deinen Orgasmus zurückzuhalten, besonders seit Valentina ihre Aufmerksamkeit darauf gerichtet hat, deine Eier und die Teile deines Schafts zu lecken, die bei jedem Stoß in [r_name]'s Pussy freigelegt werden."
 # game/day33.rpy:1347
 translate german day33_v_sex_b57c5774:
 
     # "{i}You lift [r_name] from your cock and stand up from the couch, brushing Valentina's eager head aside."
-    "{i}Du hebst [r_Name] von deinem Schwanz und stehst von der Couch auf, wobei du Valentinas begierigen Kopf zur Seite streichst."
+    "{i}Du hebst [r_name] von deinem Schwanz und stehst von der Couch auf, wobei du Valentinas begierigen Kopf zur Seite streichst."
 # game/day33.rpy:1348
 translate german day33_v_sex_e1c2eb60:
 
@@ -6446,7 +6446,7 @@ translate german day33_v_sex_49da5a30:
 translate german day33_v_sex_b57c5774_1:
 
     # "{i}You lift [r_name] from your cock and stand up from the couch, brushing Valentina's eager head aside."
-    "{i}Du hebst [r_Name] von deinem Schwanz und stehst von der Couch auf, wobei du Valentinas begierigen Kopf zur Seite streichst."
+    "{i}Du hebst [r_name] von deinem Schwanz und stehst von der Couch auf, wobei du Valentinas begierigen Kopf zur Seite streichst."
 # game/day33.rpy:1379
 translate german day33_v_sex_e1c2eb60_1:
 

@@ -3579,7 +3579,7 @@ translate german day12_evening_choices_a64f798d:
 translate german day12_evening_choices_51ce02de:
 
     # "{i}It's late in the evening when you go to [l_name]'s room to collect her for your night out."
-    "{i}Es ist spät am Abend, als du zu [l_Name] gehst, um sie für deinen Abend abzuholen"
+    "{i}Es ist spät am Abend, als du zu [l_name] gehst, um sie für deinen Abend abzuholen"
 
 # game/day12.rpy:324
 translate german day12_evening_choices_d781c9ca:
@@ -3853,7 +3853,7 @@ translate german day12_r_touching_ba6928df:
 translate german day12_r_touching_35555a4c:
 
     # "{i}Her orgasm is long and powerful, [r_name]'s body shudders as she holds your hand against her sex."
-    "{i}Ihr Orgasmus ist lang und kraftvoll, [r_Name]'s Körper zittert, während sie deine Hand an ihr Geschlecht drückt."
+    "{i}Ihr Orgasmus ist lang und kraftvoll, [r_name]'s Körper zittert, während sie deine Hand an ihr Geschlecht drückt."
 # game/day12.rpy:756
 translate german day12_r_touching_212359af:
 

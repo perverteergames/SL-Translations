@@ -4203,7 +4203,7 @@ translate german day24_r_sex_c53373d1:
 translate german day24_r_sex_565a891e:
 
     # "{i}You put your hands on her shoulders and massage her back. [r_name] closes her eyes in pleasure."
-    "{i}Du legst deine Hände auf ihre Schultern und massierst ihren Rücken [r_Name] schließt genüsslich die Augen"
+    "{i}Du legst deine Hände auf ihre Schultern und massierst ihren Rücken [r_name] schließt genüsslich die Augen"
 
 # game/day24.rpy:932
 translate german day24_r_sex_37fe5aac:
@@ -4563,7 +4563,7 @@ translate german day24_r_sex_306b895b:
 translate german day24_r_sex_0ba03374:
 
     # "{i}You rinse your sister's body with your hands, getting rid of all the soap suds and giving you an excuse to touch her as you please. Not that [r_name] complains."
-    "{i}Du spülst den Körper deiner Schwester mit den Händen ab, damit du die Seifenlauge loswirst und sie nach Belieben anfassen kannst, ohne dass [r_Name] sich beschwert."
+    "{i}Du spülst den Körper deiner Schwester mit den Händen ab, damit du die Seifenlauge loswirst und sie nach Belieben anfassen kannst, ohne dass [r_name] sich beschwert."
 # game/day24.rpy:1035
 translate german day24_r_sex_c8affe1d:
 
@@ -4626,7 +4626,7 @@ translate german day24_r_sex_8a7c140b:
 translate german day24_r_sex_69f4a87e:
 
     # "{i}Afraid you'll fall, you let [r_name] rest her hand against the wall, so you can fuck her without restraint."
-    "{i}Aus Angst zu fallen, lässt du [r_Name] ihre Hand an die Wand lehnen, damit du sie ungehindert ficken kannst"
+    "{i}Aus Angst zu fallen, lässt du [r_name] ihre Hand an die Wand lehnen, damit du sie ungehindert ficken kannst"
 
 # game/day24.rpy:1059
 translate german day24_r_sex_488f2b52:
@@ -4709,4 +4709,4 @@ translate german day24_r_sex_3e62347d:
 translate german day24_r_sex_21a88cd7:
 
     # "{i}You keep [r_name] close as the remnants of your coupling wash away. Afterwards, you kiss each other goodnight and leave the bathroom separately."
-    "{i}Du hältst [r_Name] dicht bei dir, während die Überreste eures Paares weggespült werden. Danach gebt ihr euch einen Gutenachtkuss und verlasst getrennt das Badezimmer."
+    "{i}Du hältst [r_name] dicht bei dir, während die Überreste eures Paares weggespült werden. Danach gebt ihr euch einen Gutenachtkuss und verlasst getrennt das Badezimmer."

@@ -2755,7 +2755,7 @@ translate german day04_e348b6db:
 translate german day04_3a3111de:
 
     # a "I asked [r_name] earlier, before visiting you, but she can't come."
-    a "Ich habe [r_Name] vor dem Besuch bei Ihnen gefragt, aber sie kann nicht kommen"
+    a "Ich habe [r_name] vor dem Besuch bei Ihnen gefragt, aber sie kann nicht kommen"
 
 # game/day04.rpy:63
 translate german day04_382b0ab2:

@@ -6406,13 +6406,13 @@ translate german day21_r_sex_3ed13e97:
 translate german day21_r_sex_10ab6a76:
 
     # "{i}Your dick slides further inside her wet slit without much effort. [r_name] just moans, every thought of pain forgotten."
-    "{i}Dein Schwanz gleitet ohne große Anstrengung weiter in ihren feuchten Schlitz [r_Name] stöhnt nur jeden Gedanken an Schmerz vergessen"
+    "{i}Dein Schwanz gleitet ohne große Anstrengung weiter in ihren feuchten Schlitz [r_name] stöhnt nur jeden Gedanken an Schmerz vergessen"
 
 # game/day21.rpy:1157
 translate german day21_r_sex_062dbcb2:
 
     # "{i}You establish a slow rhythm, keeping your attention focused on [r_name]'s firm breasts. Her hands are in your hair and on your back, touching, feeling, clawing. Her voice is a nearly inaudible whisper in your ear."
-    "{i}Du gibst einen langsamen Rhythmus vor und konzentrierst dich auf die festen Brüste von [r_Name] Ihre Hände sind in deinen Haaren und auf deinem Rücken und berühren dich, fühlen sich kratzend an Ihre Stimme ist ein fast unhörbares Flüstern in deinem Ohr"
+    "{i}Du gibst einen langsamen Rhythmus vor und konzentrierst dich auf die festen Brüste von [r_name] Ihre Hände sind in deinen Haaren und auf deinem Rücken und berühren dich, fühlen sich kratzend an Ihre Stimme ist ein fast unhörbares Flüstern in deinem Ohr"
 
 # game/day21.rpy:1158
 translate german day21_r_sex_5739fba5:
@@ -6442,7 +6442,7 @@ translate german day21_r_sex_4ef40ea8:
 translate german day21_r_sex_06a44c8d:
 
     # "{i}When you pull out, [r_name] seems temporarily disappointed. Wordlessly, as if your bodies are perfectly attuned to each other, you change positions, kissing passionately."
-    "{i}Als du dich zurückziehst, scheint [r_Name] vorübergehend enttäuscht zu sein. Wortlos, als ob eure Körper perfekt aufeinander abgestimmt wären, wechselt ihr die Positionen und küsst euch leidenschaftlich"
+    "{i}Als du dich zurückziehst, scheint [r_name] vorübergehend enttäuscht zu sein. Wortlos, als ob eure Körper perfekt aufeinander abgestimmt wären, wechselt ihr die Positionen und küsst euch leidenschaftlich"
 
 # game/day21.rpy:1174
 translate german day21_r_sex_4aefab26:
@@ -6459,7 +6459,7 @@ translate german day21_r_sex_5d8513af:
 translate german day21_r_sex_6e94723b:
 
     # "{i}This time, your dick doesn't encounter any resistance and slips into the tight confines of her vulva. It's soon inside her to the root. [r_name] is still fingering herself and lets out a muffled moan in the bedsheets."
-    "{i}Diesmal stößt dein Schwanz auf keinen Widerstand und gleitet in die Enge ihrer Schamlippen Er ist bald bis zur Wurzel in ihr drin [r_Name] fingert sich immer noch selbst und lässt ein gedämpftes Stöhnen in die Bettlaken fallen"
+    "{i}Diesmal stößt dein Schwanz auf keinen Widerstand und gleitet in die Enge ihrer Schamlippen Er ist bald bis zur Wurzel in ihr drin [r_name] fingert sich immer noch selbst und lässt ein gedämpftes Stöhnen in die Bettlaken fallen"
 
 # game/day21.rpy:1178
 translate german day21_r_sex_06fa7ad7:
@@ -6471,7 +6471,7 @@ translate german day21_r_sex_06fa7ad7:
 translate german day21_r_sex_1871e2db:
 
     # "{i}You grab [r_name]'s body tightly and fuck her with deep short thrusts. Her breathing is ragged and she has stopped masturbating, completely mesmerized by your cock inside her little pussy."
-    "{i}Du packst [r_Name]'s Körper fest und fickst sie mit tiefen, kurzen Stößen. Ihr Atem geht rasend schnell und sie hat aufgehört zu masturbieren, völlig hypnotisiert von deinem Schwanz in ihrer kleinen Muschi"
+    "{i}Du packst [r_name]'s Körper fest und fickst sie mit tiefen, kurzen Stößen. Ihr Atem geht rasend schnell und sie hat aufgehört zu masturbieren, völlig hypnotisiert von deinem Schwanz in ihrer kleinen Muschi"
 
 # game/day21.rpy:1181
 translate german day21_r_sex_a5f809cf:
@@ -6523,7 +6523,7 @@ translate german day21_r_sex_b965a711:
 translate german day21_r_sex_01df82f5:
 
     # "{i}After a last few desperate thrusts, you pull out of [r_name]'s shivering body and spray a fountain of cum on her ass and back. Your sister gathers some on her fingers and licks absentmindedly at the salty wetness."
-    "{i}Nach ein paar letzten verzweifelten Stößen ziehst du dich aus [r_Name]'s zitterndem Körper zurück und verspritzt eine Fontäne Sperma auf ihren Arsch und Rücken Deine Schwester sammelt etwas davon auf ihren Fingern und leckt geistesabwesend an der salzigen Nässe."
+    "{i}Nach ein paar letzten verzweifelten Stößen ziehst du dich aus [r_name]'s zitterndem Körper zurück und verspritzt eine Fontäne Sperma auf ihren Arsch und Rücken Deine Schwester sammelt etwas davon auf ihren Fingern und leckt geistesabwesend an der salzigen Nässe."
 # game/day21.rpy:1208
 translate german day21_r_sex_0ceb8f41:
 
@@ -6534,7 +6534,7 @@ translate german day21_r_sex_0ceb8f41:
 translate german day21_r_sex_e09afb67:
 
     # "{i}After a last few desperate thrusts, you pull out of [r_name]'s shivering body and spray a fountain of cum in her gasping mouth. Your sister is too far out to notice the droplets of cum spattering her face and swallows your salty gift with a heavenly smile on her face."
-    "{i}Nach ein paar letzten verzweifelten Stößen ziehst du dich aus [r_Name]'s zitterndem Körper zurück und spritzt eine Fontäne Sperma in ihren keuchenden Mund Deine Schwester ist zu weit weg, um die Tropfen zu bemerken, die ihr Gesicht bespritzen und schluckt dein salziges Geschenk mit einem himmlischen Lächeln auf ihrem Gesicht"
+    "{i}Nach ein paar letzten verzweifelten Stößen ziehst du dich aus [r_name]'s zitterndem Körper zurück und spritzt eine Fontäne Sperma in ihren keuchenden Mund Deine Schwester ist zu weit weg, um die Tropfen zu bemerken, die ihr Gesicht bespritzen und schluckt dein salziges Geschenk mit einem himmlischen Lächeln auf ihrem Gesicht"
 
 # game/day21.rpy:1226
 translate german day21_r_sex_a6b2abd2:
@@ -6546,12 +6546,12 @@ translate german day21_r_sex_a6b2abd2:
 translate german day21_r_sex_b1afa108:
 
     # "{i}After a last few desperate thrusts, you hold [r_name]'s shivering body tightly and spray a fountain of cum inside her sweet little cherry. Your sister is too far out to notice the stream of cum eventually leaking from her slit and just holds you with a heavenly smile on her face."
-    "{i}Nach ein paar letzten verzweifelten Stößen hältst du [r_Name]'s zitternden Körper fest und spritzt eine Fontäne Sperma in ihre süße kleine Kirsche Deine Schwester ist zu weit weg, um den Strom von Sperma zu bemerken, der schließlich aus ihrem Schlitz läuft und hält dich einfach mit einem himmlischen Lächeln auf ihrem Gesicht."
+    "{i}Nach ein paar letzten verzweifelten Stößen hältst du [r_name]'s zitternden Körper fest und spritzt eine Fontäne Sperma in ihre süße kleine Kirsche Deine Schwester ist zu weit weg, um den Strom von Sperma zu bemerken, der schließlich aus ihrem Schlitz läuft und hält dich einfach mit einem himmlischen Lächeln auf ihrem Gesicht."
 # game/day21.rpy:1244
 translate german day21_r_sex_70843b19:
 
     # "{i}After a last few desperate thrusts, you hold [r_name]'s shivering body tightly and spray a fountain of cum inside her sweet little cherry. [r_name] is too far out to notice the stream of cum eventually leaking from her slit and just holds you with a heavenly smile on her face."
-    "{i}Nach ein paar letzten verzweifelten Stössen hältst Du [r_Name]'s zitternden Körper fest und spritzt eine Fontäne Sperma in ihre süsse kleine Kirsche [r_Name] ist zu weit draussen, um den Spermastrom zu bemerken, der schliesslich aus ihrem Schlitz tropft und hält Dich einfach mit einem himmlischen Lächeln im Gesicht fest."
+    "{i}Nach ein paar letzten verzweifelten Stössen hältst Du [r_name]'s zitternden Körper fest und spritzt eine Fontäne Sperma in ihre süsse kleine Kirsche [r_name] ist zu weit draussen, um den Spermastrom zu bemerken, der schliesslich aus ihrem Schlitz tropft und hält Dich einfach mit einem himmlischen Lächeln im Gesicht fest."
 
 # game/day21.rpy:1255
 translate german day21_r_sex_00e851ae:

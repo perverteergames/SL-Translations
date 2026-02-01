@@ -4734,7 +4734,7 @@ translate german day29_l_masturbation_ea527966:
 translate german day29_l_masturbation_298d3e54:
 
     # "{i}After you both undress, you hold [l_name] in your arms. Her skin feels soft and cold on yours."
-    "{i}Nachdem ihr euch beide ausgezogen habt, nimmst du [l_Name] in den Arm Ihre Haut fühlt sich weich und kalt auf deiner an"
+    "{i}Nachdem ihr euch beide ausgezogen habt, nimmst du [l_name] in den Arm Ihre Haut fühlt sich weich und kalt auf deiner an"
 
 # game/day29.rpy:1088
 translate german day29_l_masturbation_947fcb87:
@@ -4770,12 +4770,12 @@ translate german day29_l_masturbation_99085df3:
 translate german day29_l_masturbation_600802e7:
 
     # "{i}After you place a hand on your sister's shoulder, you massage her arms and back. [l_name] closes her eyes."
-    "{i}Nachdem du eine Hand auf die Schulter deiner Schwester gelegt hast, massierst du ihre Arme und ihren Rücken und [l_Name] schließt ihre Augen."
+    "{i}Nachdem du eine Hand auf die Schulter deiner Schwester gelegt hast, massierst du ihre Arme und ihren Rücken und [l_name] schließt ihre Augen."
 # game/day29.rpy:1100
 translate german day29_l_masturbation_7e21322b:
 
     # "{i}After you place a hand on your friend's shoulder, you massage her arms and back. [l_name] closes her eyes."
-    "{i}Nachdem du eine Hand auf die Schulter deiner Freundin gelegt und ihre Arme und ihren Rücken massiert hast, schließt [l_Name] die Augen."
+    "{i}Nachdem du eine Hand auf die Schulter deiner Freundin gelegt und ihre Arme und ihren Rücken massiert hast, schließt [l_name] die Augen."
 # game/day29.rpy:1101
 translate german day29_l_masturbation_77ba347f:
 
@@ -5125,7 +5125,7 @@ translate german day29_l_masturbation_7bfa6ff2:
 translate german day29_l_masturbation_cb14584f:
 
     # "{i}Half an hour passes, and [l_name] just sighs in your arms and absentmindedly strokes your chest."
-    "{i}Eine halbe Stunde vergeht und [l_Name] seufzt nur in deinen Armen und streichelt geistesabwesend deine Brust"
+    "{i}Eine halbe Stunde vergeht und [l_name] seufzt nur in deinen Armen und streichelt geistesabwesend deine Brust"
 
 # game/day29.rpy:1194
 translate german day29_l_masturbation_8be67411:

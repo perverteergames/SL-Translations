@@ -4274,7 +4274,7 @@ translate german day17_n_r_sex_ef34156c:
 translate german day17_n_r_sex_1dc344f3:
 
     # "{i}Nia's words spur [r_name] to really give herself over to sucking your cock with abandon, and pretty soon the room is filled with the sounds of her slobbering on your penis. Meanwhile, Nia massages your balls and strokes your thighs, and occasionally slides up the couch to kiss you wantonly."
-    "{i}Nias Worte spornen [r_Name] dazu an, deinen Schwanz wirklich hingebungsvoll zu lutschen, und schon bald ist der Raum erfüllt von den Geräuschen ihres Sabberns auf deinem Penis, während Nia deine Eier massiert und deine Schenkel streichelt und gelegentlich auf die Couch rutscht, um dich wollüstig zu küssen."
+    "{i}Nias Worte spornen [r_name] dazu an, deinen Schwanz wirklich hingebungsvoll zu lutschen, und schon bald ist der Raum erfüllt von den Geräuschen ihres Sabberns auf deinem Penis, während Nia deine Eier massiert und deine Schenkel streichelt und gelegentlich auf die Couch rutscht, um dich wollüstig zu küssen."
 # game/day17.rpy:854
 translate german day17_n_r_sex_e0607cfc:
 
@@ -4437,7 +4437,7 @@ translate german day17_n_sex_16403a37:
 translate german day17_n_sex_d72995b3:
 
     # n "I really liked what [r_name] and I did earlier. But..."
-    n "Mir hat sehr gut gefallen, was [r_Name] und ich vorhin gemacht haben, aber"
+    n "Mir hat sehr gut gefallen, was [r_name] und ich vorhin gemacht haben, aber"
 
 # game/day17.rpy:939
 translate german day17_n_sex_703f80cf:

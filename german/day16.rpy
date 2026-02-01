@@ -4952,7 +4952,7 @@ translate german day16_l_fingering_dfa7f157:
 translate german day16_l_fingering_e746ddcb:
 
     # "{i}[l_name] obediently does what you're saying, but she still looks uneasy."
-    "{i}[l_Name] tut gehorsam, was du sagst, aber sie sieht immer noch unruhig aus."
+    "{i}[l_name] tut gehorsam, was du sagst, aber sie sieht immer noch unruhig aus."
 # game/day16.rpy:1157
 translate german day16_l_fingering_1fb57e6a:
 
@@ -5112,7 +5112,7 @@ translate german day16_l_fingering_49062072:
 translate german day16_l_fingering_cc354b51:
 
     # "{i}After a short while, [l_name]'s soft moans of pleasure slow down and then stop completely. She's no longer enjoying herself and appears to have reverted back to stiff and pleasure-less grinding."
-    "{i}Nach einer kurzen Weile wird das leise Stöhnen von [l_Name] langsamer und hört dann ganz auf. Sie genießt es nicht mehr und scheint sich wieder steif und lustlos zu reiben."
+    "{i}Nach einer kurzen Weile wird das leise Stöhnen von [l_name] langsamer und hört dann ganz auf. Sie genießt es nicht mehr und scheint sich wieder steif und lustlos zu reiben."
     
 # game/day16.rpy:1189
 translate german day16_l_fingering_2daad4de:
@@ -5276,7 +5276,7 @@ translate german day16_l_fingering_58781776:
 translate german day16_l_fingering_8d0c9317:
 
     # "{i}It takes quite a while for [l_name] to recover from her orgasm, and she seems unable to speak for some time after."
-    "{i}Es dauert eine ganze Weile, bis sich [l_Name] von ihrem Orgasmus erholt hat, und sie scheint danach eine Zeit lang nicht sprechen zu können."
+    "{i}Es dauert eine ganze Weile, bis sich [l_name] von ihrem Orgasmus erholt hat, und sie scheint danach eine Zeit lang nicht sprechen zu können."
 # game/day16.rpy:1234
 translate german day16_l_fingering_e0004e3f:
 

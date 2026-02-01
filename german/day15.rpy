@@ -4717,13 +4717,13 @@ translate german day15_r_licking_559e1462:
 translate german day15_r_licking_0e0d34d3:
 
     # "{i}You rush over and give [r_name] a passionate kiss. Her tongue eagerly seeks yours, and you can't help but touch your sister's small breasts in the heat of the moment. [r_name] gasps at your touch and embraces you tightly."
-    "{i}Du stürzt hinüber und gibst [r_Name] einen leidenschaftlichen Kuss Ihre Zunge sucht eifrig nach deiner und du kannst nicht anders, als im Eifer des Gefechts die kleinen Brüste deiner Schwester zu berühren [r_Name] keucht bei deiner Berührung und umarmt dich fest"
+    "{i}Du stürzt hinüber und gibst [r_name] einen leidenschaftlichen Kuss Ihre Zunge sucht eifrig nach deiner und du kannst nicht anders, als im Eifer des Gefechts die kleinen Brüste deiner Schwester zu berühren [r_name] keucht bei deiner Berührung und umarmt dich fest"
 
 # game/day15.rpy:1088
 translate german day15_r_licking_d9a8ccdb:
 
     # "{i}You rush over and give [r_name] a passionate kiss. Her tongue eagerly seeks yours and you can't help but touch her small breasts in the heat of the moment. [r_name] gasps at your touch and embraces you tightly."
-    "{i}Du eilst herbei und küsst [r_Name] leidenschaftlich Ihre Zunge sucht begierig nach deiner und du kannst nicht anders, als ihre kleinen Brüste in der Hitze des Gefechts zu berühren [r_Name] keucht bei deiner Berührung und umarmt dich fest"
+    "{i}Du eilst herbei und küsst [r_name] leidenschaftlich Ihre Zunge sucht begierig nach deiner und du kannst nicht anders, als ihre kleinen Brüste in der Hitze des Gefechts zu berühren [r_name] keucht bei deiner Berührung und umarmt dich fest"
 
 # game/day15.rpy:1089
 translate german day15_r_licking_6497c849:
@@ -4764,7 +4764,7 @@ translate german day15_r_licking_8589d79b:
 translate german day15_r_licking_79731387:
 
     # "{i}You pull a giggling [r_name] on your lap and give her buttocks a very light spanking."
-    "{i}Du ziehst eine kichernde [r_Name] auf deinen Schoß und verpasst ihr einen leichten Klaps auf den Hintern."
+    "{i}Du ziehst eine kichernde [r_name] auf deinen Schoß und verpasst ihr einen leichten Klaps auf den Hintern."
 # game/day15.rpy:1107
 translate german day15_r_licking_82145657:
 
@@ -5010,7 +5010,7 @@ translate german day15_r_licking_bff9574e:
 translate german day15_r_licking_f8c8b2a5:
 
     # "{i}All of your sister's muscles tighten in anticipation of a glorious release. [r_name] wriggles her lower body to position her pussy optimally beneath your lapping tongue."
-    "{i}Alle Muskeln deiner Schwester spannen sich in Erwartung einer glorreichen Befreiung an [r_Name] windet ihren Unterkörper, um ihre Muschi optimal unter deiner leckenden Zunge zu positionieren"
+    "{i}Alle Muskeln deiner Schwester spannen sich in Erwartung einer glorreichen Befreiung an [r_name] windet ihren Unterkörper, um ihre Muschi optimal unter deiner leckenden Zunge zu positionieren"
 
 # game/day15.rpy:1173
 translate german day15_r_licking_db796e7a:

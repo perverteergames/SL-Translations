@@ -4818,7 +4818,7 @@ translate german day37_r_b_sex_a73c0f44:
 translate german day37_r_b_sex_941b354c:
 
     # "{i}She then whispers something in [r_name]'s ear, who begins the giggle and lets your cock slip out of her."
-    "{i}Sie flüstert dann etwas in [r_Name]'s Ohr, die zu kichern beginnt und deinen Schwanz aus ihr herausgleiten lässt"
+    "{i}Sie flüstert dann etwas in [r_name]'s Ohr, die zu kichern beginnt und deinen Schwanz aus ihr herausgleiten lässt"
 
 # game/day37.rpy:787
 translate german day37_r_b_sex_d88cb631:
@@ -4873,12 +4873,12 @@ translate german day37_r_b_sex_304d226c:
 translate german day37_r_b_sex_f3a8c47c:
 
     # "{i}You push your cock against [r_name]'s wet pussy, to resume fucking her while she eats out her own sister."
-    "{i}Du drückst deinen Schwanz gegen [r_Name]'s feuchte Muschi, um sie weiter zu ficken, während sie ihre eigene Schwester vernascht."
+    "{i}Du drückst deinen Schwanz gegen [r_name]'s feuchte Muschi, um sie weiter zu ficken, während sie ihre eigene Schwester vernascht."
 # game/day37.rpy:815
 translate german day37_r_b_sex_fe691908:
 
     # "{i}You push your cock against [r_name]'s wet pussy, to resume fucking her while she eats out her dear friend."
-    "{i}Du drückst deinen Schwanz gegen [r_Name]'s feuchte Muschi, um sie weiter zu ficken, während sie ihre liebe Freundin vernascht."
+    "{i}Du drückst deinen Schwanz gegen [r_name]'s feuchte Muschi, um sie weiter zu ficken, während sie ihre liebe Freundin vernascht."
 # game/day37.rpy:816
 translate german day37_r_b_sex_9182261a:
 
@@ -4889,7 +4889,7 @@ translate german day37_r_b_sex_9182261a:
 translate german day37_r_b_sex_18a8fab2:
 
     # "{i}Not wanting to disturb [r_name], you start out with gentle thrusts, feeling every inch of her love tunnel."
-    "{i}Um [r_Name] nicht zu stören, beginnst du mit sanften Stößen und spürst jeden Zentimeter ihres Liebestunnels."
+    "{i}Um [r_name] nicht zu stören, beginnst du mit sanften Stößen und spürst jeden Zentimeter ihres Liebestunnels."
 # game/day37.rpy:819
 translate german day37_r_b_sex_55bc6403:
 
@@ -6100,7 +6100,7 @@ translate german day37_r_b_sex_hard_ca08e60c:
 translate german day37_r_b_sex_hard_2e86761d:
 
     # "{i}Satisfied, you focus your attention on [r_name]'s pussy again, her clit in particular."
-    "{i}Befriedigt richtest du deine Aufmerksamkeit auf [r_Name]'s Pussy, insbesondere auf ihren Kitzler."
+    "{i}Befriedigt richtest du deine Aufmerksamkeit auf [r_name]'s Pussy, insbesondere auf ihren Kitzler."
 # game/day37.rpy:1412
 translate german day37_r_b_sex_hard_d00807f1:
 
@@ -6159,12 +6159,12 @@ translate german day37_r_b_sex_hard_c3c6b9c4:
 translate german day37_r_b_sex_hard_e5a9c664:
 
     # "{i}Despite the brave look on her face, [b_name]'s movements are a little hesitant, probably because she still isn't used to the sight of you fingering her youngest sister."
-    "{i}Trotz des mutigen Gesichtsausdrucks sind [b_Name]'s Bewegungen ein wenig zögerlich, wahrscheinlich weil sie noch nicht an den Anblick gewöhnt ist, dass du ihre jüngste Schwester befummelst."
+    "{i}Trotz des mutigen Gesichtsausdrucks sind [b_name]'s Bewegungen ein wenig zögerlich, wahrscheinlich weil sie noch nicht an den Anblick gewöhnt ist, dass du ihre jüngste Schwester befummelst."
 # game/day37.rpy:1432
 translate german day37_r_b_sex_hard_aa5b107d:
 
     # "{i}Despite the brave look on her face, [b_name]'s movements are a little hesitant, probably because she still isn't used to the sight of you fingering her younger friend."
-    "{i}Trotz des mutigen Gesichtsausdrucks sind [b_Name]'s Bewegungen ein wenig zögerlich, wahrscheinlich weil sie noch nicht an den Anblick gewöhnt ist, dass du ihre jüngere Freundin befummelst."
+    "{i}Trotz des mutigen Gesichtsausdrucks sind [b_name]'s Bewegungen ein wenig zögerlich, wahrscheinlich weil sie noch nicht an den Anblick gewöhnt ist, dass du ihre jüngere Freundin befummelst."
 # game/day37.rpy:1437
 translate german day37_r_b_sex_hard_c72aedeb:
 
@@ -6377,7 +6377,7 @@ translate german day37_r_b_sex_hard_989e44bf:
 translate german day37_r_b_sex_hard_bcb391ab:
 
     # "{i}Hugging her you fuck her pussy hard, taking [r_name]'s breath away as she moans and exhales at the same time."
-    "{i}Du umarmst sie und fickst ihre Muschi hart, was [r_Name] den Atem raubt, während sie gleichzeitig stöhnt und ausatmet."
+    "{i}Du umarmst sie und fickst ihre Muschi hart, was [r_name] den Atem raubt, während sie gleichzeitig stöhnt und ausatmet."
 
 # game/day37.rpy:1512
 translate german day37_r_b_sex_hard_6a984c9c:

@@ -5773,7 +5773,7 @@ translate german day19_l_handjob_fafff477:
 translate german day19_l_handjob_619fe197:
 
     # "{i}While you're talking, [l_name] unconsciously reaches for the wet confines of her pussy again and absentmindedly slides a finger inside herself, just like you taught her on the beach."
-    "{i}Während du sprichst, greift [l_Name] unbewusst wieder in die feuchte Enge ihrer Muschi und schiebt abwesend einen Finger in sich hinein, so wie du es ihr am Strand beigebracht hast"
+    "{i}Während du sprichst, greift [l_name] unbewusst wieder in die feuchte Enge ihrer Muschi und schiebt abwesend einen Finger in sich hinein, so wie du es ihr am Strand beigebracht hast"
 
 # game/day19.rpy:958
 translate german day19_l_handjob_a6bbccf2:

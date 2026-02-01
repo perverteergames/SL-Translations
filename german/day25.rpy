@@ -4065,7 +4065,7 @@ translate german day25_iris_meeting_b829791f:
 translate german day25_r_sex_250f8300:
 
     # "{i}As soon as you enter the deserted classroom, [r_name] grabs your face and her lips are on yours. Mad with lust, you feel the swell of her small breasts against the palms of your hands."
-    "{i}Sobald du das verlassene Klassenzimmer betrittst, greift [r_Name] nach deinem Gesicht und ihre Lippen liegen auf deinen, verrückt vor Lust, du spürst die Schwellung ihrer kleinen Brüste an deinen Handflächen."
+    "{i}Sobald du das verlassene Klassenzimmer betrittst, greift [r_name] nach deinem Gesicht und ihre Lippen liegen auf deinen, verrückt vor Lust, du spürst die Schwellung ihrer kleinen Brüste an deinen Handflächen."
 # game/day25.rpy:945
 translate german day25_r_sex_08d3f5ac:
 
@@ -4262,7 +4262,7 @@ translate german day25_l_fingering_b58df64f:
 translate german day25_l_fingering_a1db61e1:
 
     # "{i}You watch as [l_name] tries the water first with her toes and admire her naked body. A smile graces her face when she notices that the water is indeed still warm."
-    "{i}Du beobachtest, wie [l_Name] das Wasser zuerst mit den Zehen probiert und bewunderst ihren nackten Körper Ein Lächeln ziert ihr Gesicht, als sie merkt, dass das Wasser tatsächlich noch warm ist"
+    "{i}Du beobachtest, wie [l_name] das Wasser zuerst mit den Zehen probiert und bewunderst ihren nackten Körper Ein Lächeln ziert ihr Gesicht, als sie merkt, dass das Wasser tatsächlich noch warm ist"
 
 # game/day25.rpy:1036
 translate german day25_l_fingering_15f142cd:
@@ -4351,7 +4351,7 @@ translate german day25_l_fingering_ec6cf6d6:
 translate german day25_l_fingering_81aea3f3:
 
     # "{i}Without waiting for her reply, your hand dips below the waterline and slips between her legs. You hear [l_name] holding her breath."
-    "{i}Ohne ihre Antwort abzuwarten, taucht deine Hand unter die Wasserlinie und gleitet zwischen ihre Beine Du hörst, wie [l_Name] den Atem anhält"
+    "{i}Ohne ihre Antwort abzuwarten, taucht deine Hand unter die Wasserlinie und gleitet zwischen ihre Beine Du hörst, wie [l_name] den Atem anhält"
 
 # game/day25.rpy:1060
 translate german day25_l_fingering_3329c202:
@@ -4379,7 +4379,7 @@ translate german day25_l_fingering_c9056500:
 translate german day25_l_fingering_a333d905:
 
     # "{i}When you start massaging her clit, [l_name] lets out a small moan and her hand tousles your hair."
-    "{i}Als du anfängst, ihre Klitoris zu massieren, stöhnt [l_Name] leise auf und ihre Hand streichelt dein Haar"
+    "{i}Als du anfängst, ihre Klitoris zu massieren, stöhnt [l_name] leise auf und ihre Hand streichelt dein Haar"
 
 # game/day25.rpy:1068
 translate german day25_l_fingering_0a90328c:

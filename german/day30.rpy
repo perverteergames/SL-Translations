@@ -5117,7 +5117,7 @@ translate german day30_r_handjob_7b0a7b75:
 translate german day30_r_handjob_61873aa8:
 
     # "{i}Afraid the movements of her arm might give her away, [r_name] resorts to massaging your shaft with extra care. Her fingers explore the entirety of your cock, lingering on the sensitive areas of your glans."
-    "{i}Aus Angst, die Bewegungen ihres Arms könnten sie verraten, massiert [r_Name] deinen Schaft mit besonderer Sorgfalt. Ihre Finger erkunden den gesamten Schwanz und verweilen an den empfindlichen Stellen deiner Eichel"
+    "{i}Aus Angst, die Bewegungen ihres Arms könnten sie verraten, massiert [r_name] deinen Schaft mit besonderer Sorgfalt. Ihre Finger erkunden den gesamten Schwanz und verweilen an den empfindlichen Stellen deiner Eichel"
 
 # game/day30.rpy:1049
 translate german day30_r_handjob_34b6f0cb:
@@ -5201,7 +5201,7 @@ translate german day30_r_handjob_73ba43ad:
 translate german day30_r_handjob_76ed38e2:
 
     # b "Are you okay down there, [r_name]?"
-    b "Geht es dir gut da unten [r_Name]?"
+    b "Geht es dir gut da unten [r_name]?"
 
 # game/day30.rpy:1072
 translate german day30_r_handjob_68a35dbb:
@@ -5248,7 +5248,7 @@ translate german day30_r_handjob_0f85b111:
 translate german day30_r_handjob_254e46c4:
 
     # "{i}With a teasing lick of her tongue, you feel [r_name] disengaging from your cock."
-    "{i}Mit einem neckischen Lecken ihrer Zunge spürst du, wie [r_Name] sich von deinem Schwanz löst"
+    "{i}Mit einem neckischen Lecken ihrer Zunge spürst du, wie [r_name] sich von deinem Schwanz löst"
 
 # game/day30.rpy:1087
 translate german day30_r_handjob_deee9a1b:

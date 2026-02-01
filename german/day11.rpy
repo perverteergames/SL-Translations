@@ -4799,7 +4799,7 @@ translate german day11_b_conversation_soft_b74be4e8:
 translate german day11_b_conversation_soft_a43614bd:
 
     # "{i}You fall asleep with [r_name] next to you. Your swollen member pushes gently against her soft butt, but she doesn't seem to mind, judging by her quiet content murmuring."
-    "{i}Du schläfst mit [r_Name] neben dir ein Dein geschwollenes Glied stößt sanft gegen ihren weichen Hintern, aber es scheint ihr nichts auszumachen, wenn man ihr leises, zufriedenes Murmeln hört"
+    "{i}Du schläfst mit [r_name] neben dir ein Dein geschwollenes Glied stößt sanft gegen ihren weichen Hintern, aber es scheint ihr nichts auszumachen, wenn man ihr leises, zufriedenes Murmeln hört"
 
 # game/day11.rpy:1202
 translate german day11_b_conversation_soft_4b50cbe1:
