@@ -4397,7 +4397,7 @@ translate german day25_l_fingering_ab687a69:
 translate german day25_l_fingering_6eeb5756:
 
     # "{i}Two fingers slip inside her pussy as you keep stimulating her clitoris with your thumb. [l_name]'s breathing is ragged and she seems close to orgasm."
-    "{i}Zwei Finger gleiten in ihre Muschi, während du mit deinem Daumen ihre Klitoris stimulierst. [Name] atmet schwer und scheint kurz vor dem Orgasmus zu stehen."
+    "{i}Zwei Finger gleiten in ihre Muschi, während du mit deinem Daumen ihre Klitoris stimulierst. [l_name] atmet schwer und scheint kurz vor dem Orgasmus zu stehen."
 # game/day25.rpy:1072
 translate german day25_l_fingering_82a4e302:
 

@@ -5095,3 +5095,11 @@ translate russian day17_n_sex_226c23ee:
     # "{i}She blows you with the same great technique you experienced earlier this night. Her tongue is making rapid movements over your swollen head and you proceed to do the same with her pussy and clitoris."
     "{i}Она поразит тебя той же великолепной техникой, которую ты испытал ранее этой ночью. Ее язык совершает быстрые движения по опухшей головке, а ты продолжаешь работать с ее киской и клитором."
 
+# TODO: Translation updated at 2026-02-06 13:58
+
+# game/day17.rpy:67
+translate russian day17_61aee043:
+
+    # p "{i}(I'm more interested in what [r_name] is planning on doing with Nia. Maybe I could come with.)"
+    p "{i}Меня больше интересует, что [r_name] планирует делать с Нией. Может, я смогу пойти с ним."
+

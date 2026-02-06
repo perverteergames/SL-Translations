@@ -5094,3 +5094,11 @@ translate spanish day17_n_sex_226c23ee:
     # "{i}She blows you with the same great technique you experienced earlier this night. Her tongue is making rapid movements over your swollen head and you proceed to do the same with her pussy and clitoris."
     "{i}Te golpea con la misma gran técnica que experimentaste antes esa noche. Su lengua hace movimientos rápidos sobre tu hinchada cabeza y tú haces lo mismo con su coño y su clítoris."
 
+# TODO: Translation updated at 2026-02-06 14:04
+
+# game/day17.rpy:67
+translate spanish day17_61aee043:
+
+    # p "{i}(I'm more interested in what [r_name] is planning on doing with Nia. Maybe I could come with.)"
+    p "{i}Estoy más interesado en lo que [r_name] está planeando hacer con Nia. Quizás podría ir."
+

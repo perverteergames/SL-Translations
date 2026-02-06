@@ -4923,7 +4923,7 @@ translate german day16_l_fingering_8df2348b:
 translate german day16_l_fingering_65757b42:
 
     # "{i}Your hand is on her naked belly and [l_name] is taking deep breaths, looking at you expectantly."
-    "{i}Deine Hand liegt auf ihrem nackten Bauch und [Name_I] atmet tief ein und schaut dich erwartungsvoll an."
+    "{i}Deine Hand liegt auf ihrem nackten Bauch und [l_name] atmet tief ein und schaut dich erwartungsvoll an."
 # game/day16.rpy:1152
 translate german day16_l_fingering_0df3a880:
 

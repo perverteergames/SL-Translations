@@ -4686,7 +4686,7 @@ translate german day27_evening_choices_9ccd518d:
 translate german day27_evening_choices_a0e5c17e:
 
     # "{i}You kiss the top of her head as she sighs softly, and you just sit in silence before [l_name] retires to bed."
-    "{i}Du küsst sie auf den Kopf, während sie leise seufzt, und ihr sitzt schweigend da, bevor [Name] sich ins Bett zurückzieht."
+    "{i}Du küsst sie auf den Kopf, während sie leise seufzt, und ihr sitzt schweigend da, bevor [l_name] sich ins Bett zurückzieht."
 
 # game/day27.rpy:937
 translate german day27_evening_choices_22ecfb2e:

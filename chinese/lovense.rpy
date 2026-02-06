@@ -74,3 +74,11 @@ translate chinese strings:
     old "{b}NOTE:{/b} If you make a purchase by clicking the button above, I may earn a small commission at no extra cost to you. I only recommend products I personally use and trust."
     new "{b}注：{/b}如果您点击上面的按钮进行购买，我可能会赚取少量佣金，您无需支付额外费用。我只推荐我个人使用和信任的产品。"
 
+# TODO: Translation updated at 2026-02-06 13:56
+
+translate chinese strings:
+
+    # game/lovense.rpy:374
+    old "Test Device"
+    new "测试设备"
+

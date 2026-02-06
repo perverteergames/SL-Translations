@@ -5167,3 +5167,11 @@ translate french day17_n_sex_226c23ee:
     # "{i}She blows you with the same great technique you experienced earlier this night. Her tongue is making rapid movements over your swollen head and you proceed to do the same with her pussy and clitoris."
     "{i}Nia vous suce avec la même technique que vous avez expérimenté plus tôt dans la soirée. Sa langue fait des mouvements rapides sur votre gland et vous faites la même chose avec sa chatte et son clitoris."
 
+# TODO: Translation updated at 2026-02-06 13:56
+
+# game/day17.rpy:67
+translate french day17_61aee043:
+
+    # p "{i}(I'm more interested in what [r_name] is planning on doing with Nia. Maybe I could come with.)"
+    p "{i}(Je suis plus intéressé par ce que [r_name] compte faire avec Nia. Je pourrais peut-être aller avec elle.)"
+

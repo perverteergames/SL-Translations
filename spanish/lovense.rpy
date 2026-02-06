@@ -74,3 +74,11 @@ translate spanish strings:
     old "{b}NOTE:{/b} If you make a purchase by clicking the button above, I may earn a small commission at no extra cost to you. I only recommend products I personally use and trust."
     new "{b}NOTA:{/b} Si haces una compra haciendo clic en el botón de arriba, puede que gane una pequeña comisión sin coste adicional para ti. Solo recomiendo productos que uso personalmente y en los que confío."
 
+# TODO: Translation updated at 2026-02-06 14:04
+
+translate spanish strings:
+
+    # game/lovense.rpy:374
+    old "Test Device"
+    new "Dispositivo de prueba"
+

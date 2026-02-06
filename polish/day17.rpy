@@ -5011,3 +5011,11 @@ translate polish day17_n_sex_226c23ee:
     # "{i}She blows you with the same great technique you experienced earlier this night. Her tongue is making rapid movements over your swollen head and you proceed to do the same with her pussy and clitoris."
     "{i}Obciąga Ci z tą samą perfekcyjną techniką, której doświadczyłeś wcześniej tej nocy. Jej język okrąża szybkimi ruchami nabrzmiałą główkę Twojego penisa, Ty robisz to samo, liżąc jej cipkę i łechtaczkę."
 
+# TODO: Translation updated at 2026-02-06 13:57
+
+# game/day17.rpy:67
+translate polish day17_61aee043:
+
+    # p "{i}(I'm more interested in what [r_name] is planning on doing with Nia. Maybe I could come with.)"
+    p "{i}(Bardziej interesuje mnie to co Rachel zamierza robić z Nią. Może mógłbym się do nich przyłączyć.)"
+

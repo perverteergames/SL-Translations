@@ -5305,3 +5305,11 @@ translate german day17_n_sex_226c23ee:
     # "{i}She blows you with the same great technique you experienced earlier this night. Her tongue is making rapid movements over your swollen head and you proceed to do the same with her pussy and clitoris."
     "{i}Sie bläst dich mit der gleichen großartigen Technik, die du schon früher in dieser Nacht erlebt hast. Ihre Zunge macht schnelle Bewegungen über deine geschwollene Eichel und du fährst fort, dasselbe mit ihrer Muschi und ihrem Kitzler zu tun."
 
+# TODO: Translation updated at 2026-02-06 13:56
+
+# game/day17.rpy:67
+translate german day17_61aee043:
+
+    # p "{i}(I'm more interested in what [r_name] is planning on doing with Nia. Maybe I could come with.)"
+    p "{i}Ich bin mehr daran interessiert, was [r_name] mit Nia vorhat. Vielleicht könnte ich mitkommen."
+

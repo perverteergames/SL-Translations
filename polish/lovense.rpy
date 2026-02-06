@@ -74,3 +74,11 @@ translate polish strings:
     old "{b}NOTE:{/b} If you make a purchase by clicking the button above, I may earn a small commission at no extra cost to you. I only recommend products I personally use and trust."
     new "{b}UWAGA:{/b} Jeśli dokonasz zakupu, klikając powyższy przycisk, mogę otrzymać niewielką prowizję bez dodatkowych kosztów. Polecam tylko produkty, których osobiście używam i którym ufam."
 
+# TODO: Translation updated at 2026-02-06 13:57
+
+translate polish strings:
+
+    # game/lovense.rpy:374
+    old "Test Device"
+    new "Urządzenie testowe"
+

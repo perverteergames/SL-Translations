@@ -5095,3 +5095,11 @@ translate italian day17_n_sex_226c23ee:
     # "{i}She blows you with the same great technique you experienced earlier this night. Her tongue is making rapid movements over your swollen head and you proceed to do the same with her pussy and clitoris."
     "{i} Ti soffia con la stessa grande tecnica che hai sperimentato all'inizio di questa notte. La sua lingua fa rapidi movimenti sopra la testa gonfia e tu procedi nello stesso modo con la figa e il clitoride. {/i}"
 
+# TODO: Translation updated at 2026-02-06 13:57
+
+# game/day17.rpy:67
+translate italian day17_61aee043:
+
+    # p "{i}(I'm more interested in what [r_name] is planning on doing with Nia. Maybe I could come with.)"
+    p "{i} Sono piu' interessato a cio' che [r_name] sta pianificando di fare con Nia. Forse potrei venire con. {/i}"
+

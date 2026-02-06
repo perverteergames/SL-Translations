@@ -5097,3 +5097,11 @@ translate brazilian day17_n_sex_226c23ee:
     # "{i}She blows you with the same great technique you experienced earlier this night. Her tongue is making rapid movements over your swollen head and you proceed to do the same with her pussy and clitoris."
     "{i}Ela te chupa com a mesma ótima técnica que você experienciou mais cedo essa noite. A língua dela fazendo movimentos rápidos por cima da sua cabeça inchada e você procede para fazer o mesmo com a boceta e clitóris dela."
 
+# TODO: Translation updated at 2026-02-06 13:54
+
+# game/day17.rpy:67
+translate brazilian day17_61aee043:
+
+    # p "{i}(I'm more interested in what [r_name] is planning on doing with Nia. Maybe I could come with.)"
+    p "{i}Eu estou mais interessado no que a [r_name] está planejando fazer com a Nia. Talvez eu possa ir com ela."
+

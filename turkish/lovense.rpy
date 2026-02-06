@@ -74,3 +74,11 @@ translate turkish strings:
     old "{b}NOTE:{/b} If you make a purchase by clicking the button above, I may earn a small commission at no extra cost to you. I only recommend products I personally use and trust."
     new "{b}NOT:{/b} Yukarıdaki düğmeye tıklayarak bir satın alma işlemi yaparsanız, size ekstra bir ücret ödemeden küçük bir komisyon kazanabilirim. Sadece şahsen kullandığım ve güvendiğim ürünleri tavsiye ediyorum."
 
+# TODO: Translation updated at 2026-02-06 14:04
+
+translate turkish strings:
+
+    # game/lovense.rpy:374
+    old "Test Device"
+    new "Test Cihazı"
+

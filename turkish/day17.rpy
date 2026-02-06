@@ -4883,3 +4883,11 @@ translate turkish day17_n_sex_226c23ee:
     # "{i}She blows you with the same great technique you experienced earlier this night. Her tongue is making rapid movements over your swollen head and you proceed to do the same with her pussy and clitoris."
     "{i}Seni bu gece daha önce deneyimlediğin aynı harika teknikle üflüyor. Dili şişmiş başınızın üzerinde hızlı hareketler yapıyor ve siz de aynısını onun amı ve klitorisiyle yapmaya devam ediyorsunuz."
 
+# TODO: Translation updated at 2026-02-06 14:04
+
+# game/day17.rpy:67
+translate turkish day17_61aee043:
+
+    # p "{i}(I'm more interested in what [r_name] is planning on doing with Nia. Maybe I could come with.)"
+    p "{i}Ben daha çok [r_name]'in Nia ile ne yapmayı planladığıyla ilgileniyorum. Belki ben de gelebilirim."
+
